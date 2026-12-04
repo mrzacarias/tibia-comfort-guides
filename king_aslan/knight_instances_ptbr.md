@@ -3,16 +3,16 @@
 O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas**: cópias privadas de hunts reais, um menu por faixa de level. Ninguém divide o respawn com você. Este guia estima quanto um knight solo faz em cada uma, de 50 em 50 levels, com o mesmo modelo dos [guias públicos de knight](../README.md), calibrado com uma hunt testada (veja Hunts testadas). Mais hunts testadas deixam os números melhores.
 
 ## Resumo
-- Melhor XP crua por hora entre as instâncias que o knight típico aguenta com segurança: 50: 167k (Cyclop Edron); 100: 599k (Ravenous Lava Lurker); 150: 1,32M (Hero Fortress); 200: 1,64M (Hero Fortress); 250: 1,69M (Hero Fortress); 300: 1,77M (Hero Fortress); 400: 2,03M (Asura Mirror); 500: 3,49M (Asura Mirror); 600: 3,62M (Asura Mirror); 800: 4,37M (Asura Mirror); 1000: 5,72M (Winter Court).
+- Melhor Raw XP por hora entre as instâncias que o knight típico aguenta com segurança: 50: 167k (Cyclop Edron); 100: 599k (Ravenous Lava Lurker); 150: 1,32M (Hero Fortress); 200: 1,64M (Hero Fortress); 250: 1,69M (Hero Fortress); 300: 1,77M (Hero Fortress); 400: 2,03M (Asura Mirror); 500: 3,49M (Asura Mirror); 600: 3,62M (Asura Mirror); 800: 4,37M (Asura Mirror); 1000: 5,72M (Winter Court).
 - **Perigo:** muitas instâncias batem mais forte do que o knight típico da faixa aguenta. Elas continuam nas tabelas, marcadas como **Difícil** ou **Mortal**: um set melhor, imbuements de proteção, mais levels ou um time resolvem.
 - **O macro que os números usam** (o macro helper do King Aslan):
   - Dois ou mais monstros: `exori gran` > `exori scu` > `exori min`. Abaixo do level 90 (sem `exori gran` ainda) o `exori` entra no lugar.
   - Um monstro: `exori ico scu` > `exori gran ico`.
   - Cura: `exura ico` com 90% de vida, `exura gran ico` com 70%, great health potion com 50%, great mana potion com 60% de mana. As magias saem assim que ficam prontas e as potions pagam o resto, sem limite, então **o Lucro/h pode ser negativo**.
-- **O Blood Rage (`utito tempo`) não entra nos números.** Na hunt de Heroes testada ele deu uns **15% a mais de kills e XP crua** e **uns 25% a mais de lucro** (as lutas acabam antes, então menos magias e mana potions por kill), mas **uns 50% a mais de cura**: você leva 15% a mais de dano. Ligue enquanto a cura estiver confortável; troque para o Protector (`utamo tempo`) quando um box der errado.
+- **O Blood Rage (`utito tempo`) não entra nos números.** Na hunt de Heroes testada ele deu uns **15% a mais de kills e Raw XP** e **uns 25% a mais de lucro** (as lutas acabam antes, então menos magias e mana potions por kill), mas **uns 50% a mais de cura**: você leva 15% a mais de dano. Ligue enquanto a cura estiver confortável; troque para o Protector (`utamo tempo`) quando um box der errado.
 - **O loot conta só o preço de NPC.** O Market do King Aslan é pequeno e os preços são bem diferentes dos do Global, então só conta o que os NPCs pagam. Itens que nenhum NPC compra contam zero: vendê-los no Market aumenta o Lucro/h. O King Aslan dropa **o dobro** do loot do Global, e o Loot/h conta isso.
 - **Calibrado com uma hunt real:** o knight típico do modelo matou 2,3 vezes mais devagar que um knight level 235 testado (o macro soltando magia a cada 2 segundos, loot em área, instância privada cheia), então kills, XP, loot e supplies por hora são 2,3 vezes os do modelo, até onde o respawn deixa. Os supplies por kill já batiam.
-- **XP crua** é a experiência base dos monstros, antes da rate de experiência do King Aslan e de qualquer bônus.
+- **Raw XP** é a experiência base dos monstros, antes da rate de experiência do King Aslan e de qualquer bônus.
 
 ## Como os números são feitos
 - **A instância** é modelada como a hunt real que ela copia: monstros e spawns do mapa open-source do Canary, com link no tibiamaps.io em cada nome. A cópia do King Aslan pode ter só uma parte dela; as Notas dizem os monstros principais, então confira no jogo.
@@ -32,14 +32,14 @@ O level que cada instância mostra no menu é um mínimo sugerido, não um limit
 - A partir do level 800: Crypt PT, Crypt Solo, Ebb and Flow, Gnomprona Crystal Enigma, Gnomprona Monster Graveyard, Gnomprona Sparkling Pools, Mirrored Nightmare, Rotten Blood - Darklight Core, Rotten Blood - Gloom Pillars, Rotten Blood - Jaded Roots, Rotten Blood - Putrefactory, Rotten Wasteland.
 
 ## Hunts testadas
-- **Hero Fortress** (a instância de Heroes), level 235, sword 91, 10 minutos, dezembro de 2026: 256 kills (Hero 98, Vicious Squire 95, Renegade Knight 37, Vile Grandmaster 24, Lich 2) = 1.526 por hora, **1,70M de XP crua por hora** (a XP crua do Hunt Analyser é exatamente os kills vezes a experiência do TibiaWiki), 234k de supplies e 288k de cura por hora; o loot valeu 124k em preço de NPC nesses 10 minutos (uns 740k por hora; o Hunt Analyser disse 800k com os preços dele). O modelo antes da calibração, no 235: 668 kills, 728k de XP crua, 110k de supplies por hora. Esta hunt define o fator 2,3; a faixa de level da instância (0–150) não impediu um knight 235.
-- **Hero Fortress com Blood Rage** (`utito tempo`), o mesmo knight logo depois, 10 minutos: 305 kills = 1.760 por hora, **1,96M de XP crua por hora**, 208k de supplies e 433k de cura por hora; o loot valeu 147k em preço de NPC (uns 845k por hora, lucro de uns 640k contra 510k sem a stance). XP crua por ponto de cura: 4,5, contra 6,0 sem ela.
+- **Hero Fortress** (a instância de Heroes), level 235, sword 91, 10 minutos, dezembro de 2026: 256 kills (Hero 98, Vicious Squire 95, Renegade Knight 37, Vile Grandmaster 24, Lich 2) = 1.526 por hora, **1,70M de Raw XP por hora** (a Raw XP do Hunt Analyser é exatamente os kills vezes a experiência do TibiaWiki), 234k de supplies e 288k de cura por hora; o loot valeu 124k em preço de NPC nesses 10 minutos (uns 740k por hora; o Hunt Analyser disse 800k com os preços dele). O modelo antes da calibração, no 235: 668 kills, 728k de Raw XP, 110k de supplies por hora. Esta hunt define o fator 2,3; a faixa de level da instância (0–150) não impediu um knight 235.
+- **Hero Fortress com Blood Rage** (`utito tempo`), o mesmo knight logo depois, 10 minutos: 305 kills = 1.760 por hora, **1,96M de Raw XP por hora**, 208k de supplies e 433k de cura por hora; o loot valeu 147k em preço de NPC (uns 845k por hora, lucro de uns 640k contra 510k sem a stance). Raw XP por ponto de cura: 4,5, contra 6,0 sem ela.
 
 ## Levels 50–100
 
 Melhor XP segura: Cyclop Edron (167k). Melhor lucro seguro: Cyclop Edron (21k).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 0 | Seguro (27%) | 167k | 51k | 30k | 21k | 1,6 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 0 | Difícil (45%) | 379k | 0 | 125k | -125k | 1 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki) |
@@ -54,7 +54,7 @@ Sem números aqui: Gazer Spectre.
 
 Melhor XP segura: Ravenous Lava Lurker (599k). Melhor lucro seguro: Cyclop Edron (27k).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 0 | Seguro (21%) | 599k | 0 | 69k | -69k | 1 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki) |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 0 | Seguro (29%) | 269k | 82k | 71k | 11k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
@@ -69,7 +69,7 @@ Sem números aqui: Gazer Spectre.
 
 Melhor XP segura: Hero Fortress (1,32M). Melhor lucro seguro: Hero Fortress (399k).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (40%) | 1,32M | 695k | 296k | 399k | 3,5 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 0 | Seguro (36%) | 626k | 321k | 130k | 191k | 3,0 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
@@ -86,7 +86,7 @@ Sem números aqui: Burster Spectre.
 
 Melhor XP segura: Hero Fortress (1,64M). Melhor lucro seguro: Hero Fortress (599k).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (38%) | 1,64M | 865k | 266k | 599k | 4,5 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 0 | Seguro (37%) | 753k | 541k | 74k | 467k | 3,3 | Stonerefiner 100% |
@@ -103,7 +103,7 @@ Sem números aqui: Burster Spectre.
 
 Melhor XP segura: Hero Fortress (1,69M). Melhor lucro seguro: Iksupan (934k).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (34%) | 1,69M | 890k | 247k | 643k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (40%) | 1,58M | 1,23M | 295k | 934k | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
@@ -129,7 +129,7 @@ Melhor XP segura: Hero Fortress (1,69M). Melhor lucro seguro: Iksupan (934k).
 
 Melhor XP segura: Hero Fortress (1,77M). Melhor lucro seguro: Iksupan (1,01M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (28%) | 1,77M | 935k | 223k | 712k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (33%) | 1,64M | 1,28M | 268k | 1,01M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
@@ -155,7 +155,7 @@ Melhor XP segura: Hero Fortress (1,77M). Melhor lucro seguro: Iksupan (1,01M).
 
 Melhor XP segura: Hero Fortress (1,93M). Melhor lucro seguro: Iksupan (1,14M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (24%) | 1,93M | 1,01M | 222k | 793k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (28%) | 1,81M | 1,41M | 270k | 1,14M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
@@ -181,7 +181,7 @@ Melhor XP segura: Hero Fortress (1,93M). Melhor lucro seguro: Iksupan (1,14M).
 
 Melhor XP segura: Asura Mirror (2,03M). Melhor lucro seguro: Iksupan (1,20M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (37%) | 2,03M | 859k | 277k | 581k | 1,9 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (21%) | 1,95M | 1,03M | 209k | 820k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
@@ -207,7 +207,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (2,93M). Melhor lucro seguro: Iksupan (1,22M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (40%) | 2,93M | 1,24M | 416k | 820k | 2,4 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 0 | Seguro (19%) | 1,96M | 1,04M | 200k | 835k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
@@ -233,7 +233,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (3,49M). Melhor lucro seguro: Iksupan (1,36M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (39%) | 3,49M | 1,47M | 349k | 1,12M | 2,9 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (40%) | 2,63M | 1,59M | 542k | 1,05M | 1,9 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
@@ -259,7 +259,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (3,51M). Melhor lucro seguro: Iksupan (1,37M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (35%) | 3,51M | 1,48M | 339k | 1,14M | 2,9 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (37%) | 2,72M | 1,64M | 517k | 1,12M | 1,9 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
@@ -285,7 +285,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (3,62M). Melhor lucro seguro: Roshamuul (1,43M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (32%) | 3,62M | 1,53M | 323k | 1,21M | 2,9 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (35%) | 2,82M | 1,84M | 402k | 1,43M | 2,7 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
@@ -311,7 +311,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (3,97M). Melhor lucro seguro: Were Lions (1,54M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (38%) | 3,97M | 1,68M | 307k | 1,37M | 3,5 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (39%) | 3,37M | 1,67M | 418k | 1,26M | 2,3 | Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
@@ -337,7 +337,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (4,03M). Melhor lucro seguro: Were Lions (1,87M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (35%) | 4,03M | 1,70M | 297k | 1,41M | 3,5 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (36%) | 3,41M | 1,69M | 399k | 1,30M | 2,3 | Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
@@ -363,7 +363,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (4,24M). Melhor lucro seguro: Were Lions (1,90M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (40%) | 4,24M | 1,79M | 262k | 1,53M | 4,0 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (40%) | 3,77M | 1,27M | 663k | 606k | 2,0 | Sphinx 56%, Crypt Warden 44% |
@@ -389,7 +389,7 @@ Sem números aqui: Pumin Seal, Undead Seal.
 
 Melhor XP segura: Asura Mirror (4,37M). Melhor lucro seguro: Were Lions (1,91M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (40%) | 4,37M | 1,85M | 246k | 1,60M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (68%) | 5,25M | 3,12M | 1,03M | 2,08M | 3,7 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
@@ -413,7 +413,7 @@ Sem números aqui: Crypt PT, Crypt Solo.
 
 Melhor XP segura: Winter Court (5,25M). Melhor lucro seguro: Winter Court (1,98M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (40%) | 5,25M | 2,60M | 616k | 1,98M | 4,3 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (37%) | 4,40M | 1,86M | 237k | 1,62M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
@@ -437,7 +437,7 @@ Sem números aqui: Crypt PT, Crypt Solo.
 
 Melhor XP segura: Winter Court (5,61M). Melhor lucro seguro: Winter Court (2,14M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (39%) | 5,61M | 2,78M | 638k | 2,14M | 4,4 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (39%) | 4,73M | 2,35M | 486k | 1,86M | 3,5 | Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
@@ -461,7 +461,7 @@ Sem números aqui: Crypt PT, Crypt Solo.
 
 Melhor XP segura: Winter Court (5,70M). Melhor lucro seguro: Winter Court (2,22M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (37%) | 5,70M | 2,82M | 603k | 2,22M | 4,4 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (78%) | 7,08M | 2,83M | 1,60M | 1,23M | 6,2 | **mais de uma potion por segundo: não dá para caçar assim**; Naga Warrior 45%, Makara 33%, Naga Archer 22% |
@@ -485,7 +485,7 @@ Sem números aqui: Crypt PT, Crypt Solo.
 
 Melhor XP segura: Winter Court (5,72M). Melhor lucro seguro: Winter Court (2,27M).
 
-| Instância | A partir do level | Perigo | XP crua/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
+| Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (35%) | 5,72M | 2,83M | 556k | 2,27M | 4,4 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (40%) | 5,07M | 1,71M | 793k | 917k | 2,9 | Sphinx 56%, Crypt Warden 44% |

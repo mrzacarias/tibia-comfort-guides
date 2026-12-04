@@ -6,7 +6,7 @@ Os números vêm do mesmo modelo desses guias, conferido com hunts de box testad
 
 ## Resumindo
 - A melhor XP de box por hora, crua, com poção: uns **114k no 90, 120k no 100, 608k no 200, 710k no 300, 754k no 400, 1,1M no 500, 1,1M no 600, 1,6M no 800**. As melhores hunts normais, sem poção, fazem uns 105k no 90, 111k no 100, 322k no 300, 666k no 500, 897k no 800.
-- **Poção em todas as listas:** health e mana potions, no máximo um quarto do loot; cada tabela mostra quanto elas custam (Supplies/h) e o que sobra (Lucro/h). Testado: um knight level 494 no andar -4 da Edron Vampire Crypt fez 501k de XP crua por hora e ficou com uns 180k por hora depois de 31k de poções.
+- **Poção em todas as listas:** health e mana potions, no máximo um quarto do loot; cada tabela mostra quanto elas custam (Supplies/h) e o que sobra (Lucro/h). Testado: um knight level 494 no andar -4 da Edron Vampire Crypt fez 501k de Raw XP por hora e ficou com uns 180k por hora depois de 31k de poções.
 - O botão de área: **`exori scu` > `exori` > `exori min`** (Shield Slam, Berserk, Front Sweep). O Shield Slam é o mais barato (90 de mana), acerta os oito sqm em volta de você e corta pela metade o próximo golpe de cada monstro que ele acerta, então vem primeiro; a maioria dos boxes morre depois de um ou dois usos, então a primeira magia faz a maior parte do trabalho. Sem `exori gran`: com 360 de mana por uso, ele custa bem mais poção do que o dano que soma.
 - O kit: **Basic Vampirism e dois Basic Void** (helmet e arma), uns 6k por hora. O segundo Void economiza mana potion.
 - A Wheel: **augment I do Front Sweep** primeiro (level 100), depois **Combat Mastery** (level 300).
@@ -59,7 +59,7 @@ Sem box: [guia principal, Level 80–100](guide_ptbr.md#level-80100-60-horas-at�
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | Liberty Bay 82 / ~20 s | 1 | 114k–120k | 119k–125k | 29k | 90k | Monstros: [Corym Charlatan](https://tibia.fandom.com/wiki/Corym_Charlatan), [Corym Skirmisher](https://tibia.fandom.com/wiki/Corym_Skirmisher), [Corym Vanguard](https://tibia.fandom.com/wiki/Corym_Vanguard), [Bat](https://tibia.fandom.com/wiki/Bat), [Cave Rat](https://tibia.fandom.com/wiki/Cave_Rat), [Orc Berserker](https://tibia.fandom.com/wiki/Orc_Berserker), [Amazon](https://tibia.fandom.com/wiki/Amazon), [Wild Warrior](https://tibia.fandom.com/wiki/Wild_Warrior), [Minotaur Guard](https://tibia.fandom.com/wiki/Minotaur_Guard), [Lizard Sentinel](https://tibia.fandom.com/wiki/Lizard_Sentinel), [Kongra](https://tibia.fandom.com/wiki/Kongra), [Forest Fury](https://tibia.fandom.com/wiki/Forest_Fury), [Minotaur Mage](https://tibia.fandom.com/wiki/Minotaur_Mage), [Priestess](https://tibia.fandom.com/wiki/Priestess), [Tarantula](https://tibia.fandom.com/wiki/Tarantula), [Witch](https://tibia.fandom.com/wiki/Witch). Pulls de uns 3,2 (até 4). |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 2 | 110k–114k | 226k–235k | 38k | 188k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). Pulls de uns 3,5 (até 4). |
@@ -69,7 +69,7 @@ Sem box: [guia principal, Level 80–100](guide_ptbr.md#level-80100-60-horas-at�
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 98k | 451k | 22k | 430k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (exigida antes da Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (primeira missão). Svargrond 182 / ~46 s | 0 | 13k | 211k | 3k | 207k | Monstros: [Penguin](https://tibia.fandom.com/wiki/Penguin), [Winter Wolf](https://tibia.fandom.com/wiki/Winter_Wolf), [Polar Bear](https://tibia.fandom.com/wiki/Polar_Bear), [Silver Rabbit](https://tibia.fandom.com/wiki/Silver_Rabbit), [Husky](https://tibia.fandom.com/wiki/Husky), [Chakoya Tribewarden](https://tibia.fandom.com/wiki/Chakoya_Tribewarden). Pulls de uns 4,5 (até 6). |
@@ -82,7 +82,7 @@ Sem box: [Hunt confortável solo no 100+, Level 100–150](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | Liberty Bay 82 / ~20 s | 1 | 120k–132k | 125k–138k | 24k | 101k | Monstros: [Corym Charlatan](https://tibia.fandom.com/wiki/Corym_Charlatan), [Corym Skirmisher](https://tibia.fandom.com/wiki/Corym_Skirmisher), [Corym Vanguard](https://tibia.fandom.com/wiki/Corym_Vanguard), [Bat](https://tibia.fandom.com/wiki/Bat), [Cave Rat](https://tibia.fandom.com/wiki/Cave_Rat), [Orc Berserker](https://tibia.fandom.com/wiki/Orc_Berserker), [Amazon](https://tibia.fandom.com/wiki/Amazon), [Wild Warrior](https://tibia.fandom.com/wiki/Wild_Warrior), [Minotaur Guard](https://tibia.fandom.com/wiki/Minotaur_Guard), [Lizard Sentinel](https://tibia.fandom.com/wiki/Lizard_Sentinel), [Kongra](https://tibia.fandom.com/wiki/Kongra), [Forest Fury](https://tibia.fandom.com/wiki/Forest_Fury), [Minotaur Mage](https://tibia.fandom.com/wiki/Minotaur_Mage), [Priestess](https://tibia.fandom.com/wiki/Priestess), [Tarantula](https://tibia.fandom.com/wiki/Tarantula), [Witch](https://tibia.fandom.com/wiki/Witch). Pulls de uns 3,5 (até 6). |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 2 | 114k–129k | 235k–265k | 34k | 201k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). Pulls de uns 4,1 (até 5). |
@@ -92,7 +92,7 @@ Sem box: [Hunt confortável solo no 100+, Level 100–150](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 98k–107k | 451k–495k | 21k | 431k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (exigida antes da Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (primeira missão). Svargrond 182 / ~46 s | 0 | 13k–14k | 211k–229k | 3k | 208k | Monstros: [Penguin](https://tibia.fandom.com/wiki/Penguin), [Winter Wolf](https://tibia.fandom.com/wiki/Winter_Wolf), [Polar Bear](https://tibia.fandom.com/wiki/Polar_Bear), [Silver Rabbit](https://tibia.fandom.com/wiki/Silver_Rabbit), [Husky](https://tibia.fandom.com/wiki/Husky), [Chakoya Tribewarden](https://tibia.fandom.com/wiki/Chakoya_Tribewarden). Pulls de uns 4,5 (até 6). |
@@ -105,7 +105,7 @@ Sem box: [Hunt confortável solo no 100+, Level 150–200](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Ramoa](https://tibiamaps.io/map#31931,32567,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte de Ramoa: level 35, depois da parte do vulcão de Goroma (Spellbook of Dragha e três corpos frescos)). Liberty Bay 85 / ~21 s, Jack Fate's boat to Goroma, then the teleport to Ramoa | 1 | 263k–290k | 115k–127k | 24k | 90k | Monstros: [Scorpion](https://tibia.fandom.com/wiki/Scorpion), [Demon Skeleton](https://tibia.fandom.com/wiki/Demon_Skeleton), [Bonebeast](https://tibia.fandom.com/wiki/Bonebeast), [Ghost](https://tibia.fandom.com/wiki/Ghost), [Water Elemental](https://tibia.fandom.com/wiki/Water_Elemental), [Giant Spider](https://tibia.fandom.com/wiki/Giant_Spider). Pulls de uns 4,0 (até 5). |
 | [Forbidden Lands (-1 a -3)](https://tibiamaps.io/map#32973,32549,8:2) | Port Hope 563 / ~2.3 min | 1 | 240k–260k | 86k–93k | 20k | 66k | Monstros: [Tarantula](https://tibia.fandom.com/wiki/Tarantula), [Carniphila](https://tibia.fandom.com/wiki/Carniphila), [Behemoth](https://tibia.fandom.com/wiki/Behemoth), [Giant Spider](https://tibia.fandom.com/wiki/Giant_Spider), [Hydra](https://tibia.fandom.com/wiki/Hydra), [Spit Nettle](https://tibia.fandom.com/wiki/Spit_Nettle), [Slime](https://tibia.fandom.com/wiki/Slime). Pulls de uns 3,4 (até 5). |
@@ -115,7 +115,7 @@ Sem box: [Hunt confortável solo no 100+, Level 150–200](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 107k–121k | 495k–558k | 21k | 474k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Forbidden Temple (Ankrahmun, -3 a -4)](https://tibiamaps.io/map#33315,32675,10:2) | Ankrahmun 351 / ~1.5 min | 3 | 204k–238k | 338k–393k | 52k | 286k | Monstros: [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Enlightened of the Cult](https://tibia.fandom.com/wiki/Enlightened_of_the_Cult), [Lizard Templar](https://tibia.fandom.com/wiki/Lizard_Templar), [Lizard Snakecharmer](https://tibia.fandom.com/wiki/Lizard_Snakecharmer), [Cobra](https://tibia.fandom.com/wiki/Cobra). Pulls de uns 3,4 (até 3). |
@@ -128,7 +128,7 @@ Sem box: [Hunt confortável solo no 100+, Level 200–250](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 608k–629k | 429k–444k | 85k | 344k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 4). |
 | [Spider Caves (-3)](https://tibiamaps.io/map#32844,32871,10:2) | Port Hope 421 / ~1.8 min | 2 | 485k–492k | 181k–184k | 45k | 136k | Monstros: [Giant Spider](https://tibia.fandom.com/wiki/Giant_Spider), [Tarantula](https://tibia.fandom.com/wiki/Tarantula). Pulls de uns 3,3 (até 5). |
@@ -138,7 +138,7 @@ Sem box: [Hunt confortável solo no 100+, Level 200–250](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 121k | 558k | 19k | 538k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Horestis Tomb (Ankrahmun, -4 a -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 2 | 390k–400k | 408k–419k | 47k | 362k | Monstros: [Sandstone Scorpion](https://tibia.fandom.com/wiki/Sandstone_Scorpion), [Elder Mummy](https://tibia.fandom.com/wiki/Elder_Mummy), [Larva](https://tibia.fandom.com/wiki/Larva), [Grave Guard](https://tibia.fandom.com/wiki/Grave_Guard), [Death Priest](https://tibia.fandom.com/wiki/Death_Priest), [Clay Guardian](https://tibia.fandom.com/wiki/Clay_Guardian), [Sacred Spider](https://tibia.fandom.com/wiki/Sacred_Spider). Pulls de uns 3,6 (até 6). |
@@ -151,7 +151,7 @@ Sem box: [Hunt confortável solo no 100+, Level 250–300](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2) | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s | 2 | 705k–710k | 275k–277k | 38k | 237k | Monstros: [Werewolf](https://tibia.fandom.com/wiki/Werewolf), [War Wolf](https://tibia.fandom.com/wiki/War_Wolf). Pulls de uns 3,0 (até 4). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 629k–680k | 444k–479k | 81k | 363k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -161,7 +161,7 @@ Sem box: [Hunt confortável solo no 100+, Level 250–300](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 121k–130k | 558k–599k | 18k | 539k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Horestis Tomb (Ankrahmun, -4 a -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 2 | 400k–416k | 419k–436k | 43k | 376k | Monstros: [Sandstone Scorpion](https://tibia.fandom.com/wiki/Sandstone_Scorpion), [Elder Mummy](https://tibia.fandom.com/wiki/Elder_Mummy), [Larva](https://tibia.fandom.com/wiki/Larva), [Grave Guard](https://tibia.fandom.com/wiki/Grave_Guard), [Death Priest](https://tibia.fandom.com/wiki/Death_Priest), [Clay Guardian](https://tibia.fandom.com/wiki/Clay_Guardian), [Sacred Spider](https://tibia.fandom.com/wiki/Sacred_Spider). Pulls de uns 3,6 (até 6). |
@@ -174,7 +174,7 @@ Sem box: [Hunt confortável solo no 100+, Level 300–350](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2) | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s | 2 | 710k–738k | 277k–288k | 32k | 244k | Monstros: [Werewolf](https://tibia.fandom.com/wiki/Werewolf), [War Wolf](https://tibia.fandom.com/wiki/War_Wolf). O respawn é o limite. Pulls de uns 3,0 (até 4). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 680k–726k | 479k–512k | 74k | 406k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -184,7 +184,7 @@ Sem box: [Hunt confortável solo no 100+, Level 300–350](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 130k | 599k | 6k | 593k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). Pulls de uns 3,0 (até 4). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 680k–726k | 479k–512k | 74k | 406k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -197,7 +197,7 @@ Sem box: [Hunt confortável solo no 100+, Level 350–400](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2) | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s | 2 | 738k | 288k | 28k | 260k | Monstros: [Werewolf](https://tibia.fandom.com/wiki/Werewolf), [War Wolf](https://tibia.fandom.com/wiki/War_Wolf). Pulls de uns 3,0 (até 2). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 726k–754k | 512k–532k | 72k | 439k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -207,7 +207,7 @@ Sem box: [Hunt confortável solo no 100+, Level 350–400](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Forbidden Temple (Ankrahmun, -3 a -4)](https://tibiamaps.io/map#33315,32675,10:2) | Ankrahmun 351 / ~1.5 min | 3 | 294k–297k | 485k–490k | 33k | 452k | Monstros: [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Enlightened of the Cult](https://tibia.fandom.com/wiki/Enlightened_of_the_Cult), [Lizard Templar](https://tibia.fandom.com/wiki/Lizard_Templar), [Lizard Snakecharmer](https://tibia.fandom.com/wiki/Lizard_Snakecharmer), [Cobra](https://tibia.fandom.com/wiki/Cobra). Pulls de uns 5,1 (até 6). |
 | [Horestis Tomb (Ankrahmun, -4 a -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 1 | 455k–465k | 477k–488k | 37k | 440k | Monstros: [Sandstone Scorpion](https://tibia.fandom.com/wiki/Sandstone_Scorpion), [Elder Mummy](https://tibia.fandom.com/wiki/Elder_Mummy), [Larva](https://tibia.fandom.com/wiki/Larva), [Grave Guard](https://tibia.fandom.com/wiki/Grave_Guard), [Death Priest](https://tibia.fandom.com/wiki/Death_Priest), [Clay Guardian](https://tibia.fandom.com/wiki/Clay_Guardian), [Sacred Spider](https://tibia.fandom.com/wiki/Sacred_Spider). Pulls de uns 3,6 (até 6). |
@@ -220,7 +220,7 @@ Sem box: [Hunt confortável solo no 100+, Level 400–450](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 754k–785k | 532k–553k | 69k | 463k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
 | [Dragon Lairs (Goroma, +1 a +3)](https://tibiamaps.io/map#32063,32607,6:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte de Goroma: level 20, 30 madeiras e dinheiro da viagem, para o barco do Jack Fate). Liberty Bay, Jack Fate's boat to Goroma | 1 | 650k | 119k | 29k | 90k | Monstros: [Fire Elemental](https://tibia.fandom.com/wiki/Fire_Elemental), [Dragon Lord](https://tibia.fandom.com/wiki/Dragon_Lord), [Dragon](https://tibia.fandom.com/wiki/Dragon), [Fire Devil](https://tibia.fandom.com/wiki/Fire_Devil). Pulls de uns 4,9 (até 6). |
@@ -230,7 +230,7 @@ Sem box: [Hunt confortável solo no 100+, Level 400–450](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 754k–785k | 532k–553k | 69k | 463k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
 | [Forbidden Temple (Ankrahmun, -3 a -4)](https://tibiamaps.io/map#33315,32675,10:2) | Ankrahmun 351 / ~1.5 min | 3 | 297k–299k | 490k–495k | 30k | 459k | Monstros: [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Enlightened of the Cult](https://tibia.fandom.com/wiki/Enlightened_of_the_Cult), [Lizard Templar](https://tibia.fandom.com/wiki/Lizard_Templar), [Lizard Snakecharmer](https://tibia.fandom.com/wiki/Lizard_Snakecharmer), [Cobra](https://tibia.fandom.com/wiki/Cobra). Pulls de uns 5,1 (até 6). |
@@ -243,7 +243,7 @@ Sem box: [Hunt confortável solo no 100+, Level 450–500](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 785k–881k | 553k–621k | 65k | 488k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
 | [Calassa](https://tibiamaps.io/map#31917,32716,12:2) | [The Explorer Society Quest](https://tibia.fandom.com/wiki/The_Explorer_Society_Quest) (para o barco do Captain Max). Liberty Bay, then Captain Max's boat to Calassa (dive with a Helmet of the Deep) | 3 | 669k–737k | 278k–306k | 52k | 226k | Monstros: [Quara Mantassin](https://tibia.fandom.com/wiki/Quara_Mantassin), [Quara Constrictor](https://tibia.fandom.com/wiki/Quara_Constrictor), [Quara Pincher](https://tibia.fandom.com/wiki/Quara_Pincher), [Quara Hydromancer](https://tibia.fandom.com/wiki/Quara_Hydromancer), [Quara Predator](https://tibia.fandom.com/wiki/Quara_Predator), [Massive Water Elemental](https://tibia.fandom.com/wiki/Massive_Water_Elemental). Pulls de uns 3,4 (até 4). |
@@ -253,7 +253,7 @@ Sem box: [Hunt confortável solo no 100+, Level 450–500](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 785k–881k | 553k–621k | 65k | 488k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
 | [Forbidden Temple (Ankrahmun, -3 a -4)](https://tibiamaps.io/map#33315,32675,10:2) | Ankrahmun 351 / ~1.5 min | 3 | 299k | 495k | 28k | 466k | Monstros: [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Enlightened of the Cult](https://tibia.fandom.com/wiki/Enlightened_of_the_Cult), [Lizard Templar](https://tibia.fandom.com/wiki/Lizard_Templar), [Lizard Snakecharmer](https://tibia.fandom.com/wiki/Lizard_Snakecharmer), [Cobra](https://tibia.fandom.com/wiki/Cobra). Pulls de uns 5,1 (até 6). |
@@ -266,7 +266,7 @@ Sem box: [Hunt confortável solo no 100+, Level 500–600](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2) | Nenhum (sul de Edron) | 3 | 1,1M | 567k–591k | 52k | 514k | Espada: Summerblade (fogo). Monstros: [Werebadger](https://tibia.fandom.com/wiki/Werebadger), [Wereboar](https://tibia.fandom.com/wiki/Wereboar), [Werebear](https://tibia.fandom.com/wiki/Werebear), [Werefox](https://tibia.fandom.com/wiki/Werefox), [Werewolf](https://tibia.fandom.com/wiki/Werewolf). Werefoxes, werebadgers e wereboars todo dia. Na lua cheia (dias 12 a 14 de cada mês) Grimvale também enche deles. Pulls de uns 3,4 (até 4). |
 | [Lycanthrope Grounds](https://tibiamaps.io/map#33186,31915,7:2) | Edron 150 / ~38 s | 3 | 1,1M | 560k–579k | 47k | 513k | Espada: Summerblade (fogo). Monstros: [Werebadger](https://tibia.fandom.com/wiki/Werebadger), [Wereboar](https://tibia.fandom.com/wiki/Wereboar), [Werebear](https://tibia.fandom.com/wiki/Werebear), [Werefox](https://tibia.fandom.com/wiki/Werefox), [Werewolf](https://tibia.fandom.com/wiki/Werewolf). Pulls de uns 3,7 (até 6). |
@@ -276,7 +276,7 @@ Sem box: [Hunt confortável solo no 100+, Level 500–600](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Truffels Garden (Gnomegate)](https://tibiamaps.io/map#32868,31835,13:2) | Teleport via Gnomegate | 3 | 710k–721k | 627k–636k | 38k | 589k | Espada: Summerblade (fogo). Monstros: [Wiggler](https://tibia.fandom.com/wiki/Wiggler), [Wyvern](https://tibia.fandom.com/wiki/Wyvern), [Massive Earth Elemental](https://tibia.fandom.com/wiki/Massive_Earth_Elemental). Pulls de uns 4,5 (até 6). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 881k–922k | 621k–650k | 49k | 572k | Espada: Gnome Sword (energia). Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -289,7 +289,7 @@ Sem box: [Hunt confortável solo no 100+, Level 600–800](comfort_solo_100_ptbr
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2) | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads | 3 | 1,1M–1,2M | 651k–698k | 52k | 599k | Espada: Summerblade (fogo). Monstros: [Werebadger](https://tibia.fandom.com/wiki/Werebadger), [Werebear](https://tibia.fandom.com/wiki/Werebear), [Werewolf](https://tibia.fandom.com/wiki/Werewolf), [Wereboar](https://tibia.fandom.com/wiki/Wereboar), [Werefox](https://tibia.fandom.com/wiki/Werefox). Werecreatures. Pulls de uns 3,5 (até 5). |
 | [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2) | Nenhum (sul de Edron) | 3 | 1,1M–1,2M | 591k–633k | 44k | 546k | Espada: Summerblade (fogo). Monstros: [Werebadger](https://tibia.fandom.com/wiki/Werebadger), [Wereboar](https://tibia.fandom.com/wiki/Wereboar), [Werebear](https://tibia.fandom.com/wiki/Werebear), [Werefox](https://tibia.fandom.com/wiki/Werefox), [Werewolf](https://tibia.fandom.com/wiki/Werewolf). Werefoxes, werebadgers e wereboars todo dia. Na lua cheia (dias 12 a 14 de cada mês) Grimvale também enche deles. Pulls de uns 3,8 (até 5). |
@@ -299,7 +299,7 @@ Sem box: [Hunt confortável solo no 100+, Level 600–800](comfort_solo_100_ptbr
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 2 | 1,1M–1,2M | 748k–804k | 39k | 708k | Espada: Gnome Sword (energia). Monstros: [Deepling Spellsinger](https://tibia.fandom.com/wiki/Deepling_Spellsinger), [Deepling Guard](https://tibia.fandom.com/wiki/Deepling_Guard), [Deepling Warrior](https://tibia.fandom.com/wiki/Deepling_Warrior), [Deepling Scout](https://tibia.fandom.com/wiki/Deepling_Scout), [Deepling Tyrant](https://tibia.fandom.com/wiki/Deepling_Tyrant), [Deepling Master Librarian](https://tibia.fandom.com/wiki/Deepling_Master_Librarian). Pulls de uns 3,9 (até 4). |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 922k–974k | 650k–687k | 45k | 606k | Espada: Gnome Sword (energia). Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Pulls de uns 3,0 (até 5). |
@@ -312,7 +312,7 @@ Sem box: [Hunt confortável solo no 100+, Level 800+](comfort_solo_100_ptbr.md#l
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2) | Nenhum (Port Hope, a leste do Kha'zeel Pass) | 2 | 1,6M | 354k | 63k | 291k | Espada: Winterblade (gelo). Monstros: [Dawnfire Asura](https://tibia.fandom.com/wiki/Dawnfire_Asura), [Midnight Asura](https://tibia.fandom.com/wiki/Midnight_Asura), [Hellspawn](https://tibia.fandom.com/wiki/Hellspawn), [Hydra](https://tibia.fandom.com/wiki/Hydra), [Destroyer](https://tibia.fandom.com/wiki/Destroyer), [Lich](https://tibia.fandom.com/wiki/Lich). Os andares principais; o porão com os asuri verdadeiros pede level 250 e bate bem mais forte. Pulls de uns 3,5 (até 4). |
 | [Warzone 4](https://tibiamaps.io/map#33532,32258,15:2) | [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (Gnome Deep Hub) | 2 | 1,3M | 537k | 62k | 475k | Espada: Summerblade (fogo). Monstros: [Chasm Spawn](https://tibia.fandom.com/wiki/Chasm_Spawn), [Drillworm](https://tibia.fandom.com/wiki/Drillworm), [Elder Wyrm](https://tibia.fandom.com/wiki/Elder_Wyrm), [Mole](https://tibia.fandom.com/wiki/Mole). Quase só chasm spawns. Pulls de uns 3,3 (até 3). |
@@ -322,7 +322,7 @@ Sem box: [Hunt confortável solo no 100+, Level 800+](comfort_solo_100_ptbr.md#l
 
 **Melhores para lucro**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Supplies/h | Lucro/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Notas |
 |---|---|---|---|---|---|---|---|
 | [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 1 | 1,2M | 804k | 29k | 776k | Espada: Gnome Sword (energia). Monstros: [Deepling Spellsinger](https://tibia.fandom.com/wiki/Deepling_Spellsinger), [Deepling Guard](https://tibia.fandom.com/wiki/Deepling_Guard), [Deepling Warrior](https://tibia.fandom.com/wiki/Deepling_Warrior), [Deepling Scout](https://tibia.fandom.com/wiki/Deepling_Scout), [Deepling Tyrant](https://tibia.fandom.com/wiki/Deepling_Tyrant), [Deepling Master Librarian](https://tibia.fandom.com/wiki/Deepling_Master_Librarian). Pulls de uns 4,2 (até 5). |
 | [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2) | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads | 3 | 1,2M | 698k | 40k | 658k | Espada: Summerblade (fogo). Monstros: [Werebadger](https://tibia.fandom.com/wiki/Werebadger), [Werebear](https://tibia.fandom.com/wiki/Werebear), [Werewolf](https://tibia.fandom.com/wiki/Werewolf), [Wereboar](https://tibia.fandom.com/wiki/Wereboar), [Werefox](https://tibia.fandom.com/wiki/Werefox). Werecreatures. Pulls de uns 3,5 (até 5). |
@@ -335,10 +335,10 @@ Ficaram de fora mesmo com o modelo gostando: as **Poacher Caves** e a **Forsaken
 ## Como os números são feitos
 O mesmo modelo luta a luta do [guia de 100+](comfort_solo_100_ptbr.md#como-os-números-são-feitos), nas mesmas hunts e com o mesmo knight (o equipamento, o skill e o knight 500+ comprado), com estas mudanças:
 - **Rotação:** os dois botões acima no ritmo cheio, com as poções pagando o que a regeneração e dois Basic Void não pagam; o Front Sweep com augment I do level 100 acerta 3 dos 8 sqm em volta de você (pelo menos o seu alvo), e o Combat Mastery soma uns 4% do level 300.
-- **Mana, conferida com hunts de box testadas:** dois knights com dois Basic Void fizeram box na Forgotten Tomb de Edron, um level 141 quase sem poção (1.422 kills e 173k de XP crua por hora, 1,3k de gold de supplies) e um level 109 com algumas mana potions. Os logs do servidor e do chat da hunt do level 109 mostraram que as magias custam o que a TibiaWiki diz, e que o auto attack dá leech em todo golpe, mais ou menos a cada 2 segundos a hunt inteira: o modelo conta isso. Mana por kill dos perks de weapon proficiency (+5 de mana por kill nesses logs) e outros leeches extras não entram, então um knight de verdade gasta menos poção do que estes números.
+- **Mana, conferida com hunts de box testadas:** dois knights com dois Basic Void fizeram box na Forgotten Tomb de Edron, um level 141 quase sem poção (1.422 kills e 173k de Raw XP por hora, 1,3k de gold de supplies) e um level 109 com algumas mana potions. Os logs do servidor e do chat da hunt do level 109 mostraram que as magias custam o que a TibiaWiki diz, e que o auto attack dá leech em todo golpe, mais ou menos a cada 2 segundos a hunt inteira: o modelo conta isso. Mana por kill dos perks de weapon proficiency (+5 de mana por kill nesses logs) e outros leeches extras não entram, então um knight de verdade gasta menos poção do que estes números.
 - **Pulls:** andando pelos spawns da hunt em ordem, cada box pega os próximos a até 10 sqm de onde ele começa (até 2 a 6, mais os que estiverem a até 3 sqm), cada monstro em um box só. Se uma volta leva menos tempo que o respawn dos monstros, só essa parte deles está lá na próxima, então os boxes ficam menores e a caminhada por kill mais longa; as kills por hora nunca passam do respawn. Só contam tamanhos com boxes de 3 ou mais na média, contando o respawn: o com mais XP e o com mais loot, os dois com o pior turno (o pull do percentil 90) até 40% da sua vida.
-- **Monstros que batem fraco:** um box só conta com pelo menos 5 de XP crua por ponto de cura que ele pede (`exura ico` e health potions, depois do leech e da regeneração). Monstros que morrem com uma ou duas magias de área e batem fraco passam fácil; os grandes, que batem forte ou se curam, não, porque curar o dano deles come a mana que as magias de área precisam. Testado: Forgotten Tomb 43–47 de XP por ponto de cura, andar -4 da Edron Vampire Crypt uns 6, putrid mummies da Caverna Exanima uns 3.
-- **Poções:** health e mana potions pagam o que a regeneração, o leech e o `exura ico` não pagam, no máximo 25% do loot (um box que pede mais não entra na lista). Cada kill leva 1,5x o tempo de luta, caminhada e loot sem poção, ajustado a uma hunt de box com poção testada (um knight level 494 no andar -4 da Edron Vampire Crypt: o modelo dá 509k de XP crua e 31k de poções por hora contra 501k e 31k da hunt).
+- **Monstros que batem fraco:** um box só conta com pelo menos 5 de Raw XP por ponto de cura que ele pede (`exura ico` e health potions, depois do leech e da regeneração). Monstros que morrem com uma ou duas magias de área e batem fraco passam fácil; os grandes, que batem forte ou se curam, não, porque curar o dano deles come a mana que as magias de área precisam. Testado: Forgotten Tomb 43–47 de XP por ponto de cura, andar -4 da Edron Vampire Crypt uns 6, putrid mummies da Caverna Exanima uns 3.
+- **Poções:** health e mana potions pagam o que a regeneração, o leech e o `exura ico` não pagam, no máximo 25% do loot (um box que pede mais não entra na lista). Cada kill leva 1,5x o tempo de luta, caminhada e loot sem poção, ajustado a uma hunt de box com poção testada (um knight level 494 no andar -4 da Edron Vampire Crypt: o modelo dá 509k de Raw XP e 31k de poções por hora contra 501k e 31k da hunt).
 - **O seu shield:** ele bloqueia golpes corpo a corpo e flechas de dois monstros por turno, o resto do box acerta inteiro, e no modo ofensivo ele bloqueia menos do que o defense value da Cyclopedia mostra (pela fórmula do TibiaWiki, uns 70%). O Shield Bash e o Shield Slam cortam pela metade o próximo golpe corpo a corpo de cada monstro que acertam.
 - **Fora da conta:** posturas, charms, críticos e perks de weapon proficiency. O dano do Front Sweep e do Shield Slam é estimado: o Front Sweep escalado do Berserk pelo poder base, o Shield Slam do Shield Bash, que não tem fórmula publicada.
 

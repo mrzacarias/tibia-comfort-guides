@@ -2,7 +2,7 @@
 
 Este guia é para um Elite Knight solo do level 100 para cima que quer **hunts tranquilas sem poção**: auto attack, Shield Bash, `exori` e `exori gran` só enquanto o leech de dois imbuements pagar por eles. Ele assume que você conhece os sistemas do jogo; o [guia principal de knight](guide_ptbr.md) explica tudo do zero.
 
-A régua é uma hunt testada: um knight level 99 com Basic Vampirism e Basic Void nos Stonerefiners das Corym Mines, uns 185k de XP crua e 125k de loot por hora, sem poção; o modelo é ajustado a ela e a outras dez hunts testadas sem poção (ele sai uns 30% acima desta). Toda hunt abaixo dá para fazer sem nenhuma poção, e cada faixa de level libera hunts novas conforme o seu level e equipamento crescem.
+A régua é uma hunt testada: um knight level 99 com Basic Vampirism e Basic Void nos Stonerefiners das Corym Mines, uns 185k de Raw XP e 125k de loot por hora, sem poção; o modelo é ajustado a ela e a outras dez hunts testadas sem poção (ele sai uns 30% acima desta). Toda hunt abaixo dá para fazer sem nenhuma poção, e cada faixa de level libera hunts novas conforme o seu level e equipamento crescem.
 
 ## Resumindo
 - A melhor XP confortável por hora, crua: uns **174k no level 100, 420k no 200, 473k no 300, 569k no 400, 870k no 500, 898k no 600 e 1,2M no 800**. O loot vai de uns 411k a 653k por hora nas melhores hunts de gold.
@@ -55,7 +55,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 ### Level 100–150 (~183 horas até o 150)
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 174k–206k | 20k–24k | 0k | Monstros: [Iron Servant Replica](https://tibia.fandom.com/wiki/Iron_Servant_Replica). |
 | [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | Venore 108 / ~25 s | 1 | 125k–142k | 134k–152k | 0k | Monstros: [Corym Charlatan](https://tibia.fandom.com/wiki/Corym_Charlatan), [Corym Skirmisher](https://tibia.fandom.com/wiki/Corym_Skirmisher), [Corym Vanguard](https://tibia.fandom.com/wiki/Corym_Vanguard). |
@@ -65,7 +65,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 89k–110k | 411k–508k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). |
 | [Lair of the Treeling Witch (Cormaya, superfície a -1)](https://tibiamaps.io/map#33338,31972,7:2) | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | 0 | 41k–44k | 280k–301k | 0k | Monstros: [Leaf Golem](https://tibia.fandom.com/wiki/Leaf_Golem), [Bug](https://tibia.fandom.com/wiki/Bug), [Swampling](https://tibia.fandom.com/wiki/Swampling), [Wilting Leaf Golem](https://tibia.fandom.com/wiki/Wilting_Leaf_Golem). |
@@ -78,7 +78,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 206k–253k | 24k–30k | 0k | Monstros: [Iron Servant Replica](https://tibia.fandom.com/wiki/Iron_Servant_Replica). |
 | [Dragonblaze Peaks (superfície)](https://tibiamaps.io/map#33228,31305,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (iniciada: peça uma mission ao Ongulf, o que abre as portas dos elevadores). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | 1 | 202k–279k | 96k–132k | 0k | Monstros: [Dragon](https://tibia.fandom.com/wiki/Dragon), [Dragon Hatchling](https://tibia.fandom.com/wiki/Dragon_Hatchling), [Dragon Lord Hatchling](https://tibia.fandom.com/wiki/Dragon_Lord_Hatchling), [Dragon Lord](https://tibia.fandom.com/wiki/Dragon_Lord). |
@@ -88,7 +88,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 110k–139k | 508k–641k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). |
 | [Lair of the Treeling Witch (Cormaya, superfície a -1)](https://tibiamaps.io/map#33338,31972,7:2) | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | 0 | 44k–46k | 301k–319k | 0k | Monstros: [Leaf Golem](https://tibia.fandom.com/wiki/Leaf_Golem), [Bug](https://tibia.fandom.com/wiki/Bug), [Swampling](https://tibia.fandom.com/wiki/Swampling), [Wilting Leaf Golem](https://tibia.fandom.com/wiki/Wilting_Leaf_Golem). |
@@ -101,7 +101,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 420k–473k | 177k–199k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Elves (Foreigner Quarter, -3 a -4)](https://tibiamaps.io/map#32753,31289,10:2) | Yalahar 95 / ~24 s | 1 | 299k–307k | 170k–175k | 0k | Monstros: [Dragon](https://tibia.fandom.com/wiki/Dragon), [Elf Arcanist](https://tibia.fandom.com/wiki/Elf_Arcanist), [Hydra](https://tibia.fandom.com/wiki/Hydra), [Serpent Spawn](https://tibia.fandom.com/wiki/Serpent_Spawn). |
@@ -111,7 +111,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 139k | 641k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Lair of the Treeling Witch (Cormaya, superfície a -1)](https://tibiamaps.io/map#33338,31972,7:2) | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | 0 | 46k | 319k | 0k | Monstros: [Leaf Golem](https://tibia.fandom.com/wiki/Leaf_Golem), [Bug](https://tibia.fandom.com/wiki/Bug), [Swampling](https://tibia.fandom.com/wiki/Swampling), [Wilting Leaf Golem](https://tibia.fandom.com/wiki/Wilting_Leaf_Golem). |
@@ -124,7 +124,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 473k | 199k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Fibula Dungeon (-3)](https://tibiamaps.io/map#32171,32440,10:2) | Thais 232 / ~58 s, through the Fibula Tunnel to Fibula | 1 | 365k–384k | 132k–139k | 0k | Monstros: [Dragon](https://tibia.fandom.com/wiki/Dragon), [Skeleton](https://tibia.fandom.com/wiki/Skeleton), [Minotaur](https://tibia.fandom.com/wiki/Minotaur), [Minotaur Mage](https://tibia.fandom.com/wiki/Minotaur_Mage), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Minotaur Archer](https://tibia.fandom.com/wiki/Minotaur_Archer), [Minotaur Guard](https://tibia.fandom.com/wiki/Minotaur_Guard), [Dragon Lord](https://tibia.fandom.com/wiki/Dragon_Lord), [Demon Skeleton](https://tibia.fandom.com/wiki/Demon_Skeleton). O respawn é o limite. |
@@ -134,7 +134,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 139k | 641k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 159k–161k | 326k–331k | 0k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). |
@@ -147,7 +147,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 473k–504k | 199k–212k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Fibula Dungeon (-3)](https://tibiamaps.io/map#32171,32440,10:2) | Thais 232 / ~58 s, through the Fibula Tunnel to Fibula | 1 | 384k–386k | 139k–140k | 0k | Monstros: [Dragon](https://tibia.fandom.com/wiki/Dragon), [Skeleton](https://tibia.fandom.com/wiki/Skeleton), [Minotaur](https://tibia.fandom.com/wiki/Minotaur), [Minotaur Mage](https://tibia.fandom.com/wiki/Minotaur_Mage), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Minotaur Archer](https://tibia.fandom.com/wiki/Minotaur_Archer), [Minotaur Guard](https://tibia.fandom.com/wiki/Minotaur_Guard), [Dragon Lord](https://tibia.fandom.com/wiki/Dragon_Lord), [Demon Skeleton](https://tibia.fandom.com/wiki/Demon_Skeleton). O respawn é o limite. |
@@ -157,7 +157,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 139k–141k | 641k–653k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 161k–185k | 331k–381k | 0k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). |
@@ -170,7 +170,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 504k–569k | 212k–239k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 434k–490k | 306k–346k | 0k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). |
@@ -180,7 +180,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 185k–190k | 381k–390k | 0k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). |
@@ -193,7 +193,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 569k–582k | 239k–245k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Yakchal Crypt](https://tibiamaps.io/map#32205,31002,14:2) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (exigida antes da Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (até a missão 9 (Formorgar Mines 1)). Svargrond, on foot over the ice, then down into the Formorgar Mines | 1 | 501k–507k | 83k–84k | 0k | Monstros: [Ice Witch](https://tibia.fandom.com/wiki/Ice_Witch), [Frost Dragon](https://tibia.fandom.com/wiki/Frost_Dragon), [Ice Golem](https://tibia.fandom.com/wiki/Ice_Golem), [Crystal Spider](https://tibia.fandom.com/wiki/Crystal_Spider). |
@@ -203,7 +203,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 190k–192k | 390k–395k | 0k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). |
@@ -216,7 +216,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao) | 1 | 582k–596k | 245k–251k | 0k | Monstros: [Yielothax](https://tibia.fandom.com/wiki/Yielothax). Uma world change, então pode estar fechada: o portal abre num horário aleatório depois do server save e fecha 5 minutos depois que o Raging Mage morre (possível quando o mundo já matou 2 mil Yielothax). Pergunte a um Guide NPC sobre a Mage Tower antes de ir. |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 528k–627k | 372k–442k | 0k | Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). |
@@ -226,7 +226,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Cult Cave (Liberty Bay, -3 a -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 192k–204k | 395k–420k | 0k | Monstros: [Acolyte of the Cult](https://tibia.fandom.com/wiki/Acolyte_of_the_Cult), [Dark Monk](https://tibia.fandom.com/wiki/Dark_Monk), [Novice of the Cult](https://tibia.fandom.com/wiki/Novice_of_the_Cult), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Witch](https://tibia.fandom.com/wiki/Witch), [Adept of the Cult](https://tibia.fandom.com/wiki/Adept_of_the_Cult), [Bonelord](https://tibia.fandom.com/wiki/Bonelord), [Elder Bonelord](https://tibia.fandom.com/wiki/Elder_Bonelord), [Vampire](https://tibia.fandom.com/wiki/Vampire). |
@@ -239,7 +239,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Sea Serpent Area](https://tibiamaps.io/map#31929,31069,8:2) | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest). Svargrond 103 / ~26 s, Captain Haba's sea serpent boat | 1 | 870k–889k | 171k–174k | 0k | Espada: Gnome Sword (energia). Monstros: [Sea Serpent](https://tibia.fandom.com/wiki/Sea_Serpent). |
 | [Okolnir frost dragons](https://tibiamaps.io/map#32230,31412,7:2) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (para o barco do Buddel). Svargrond 63 / ~16 s, Buddel's boat to Okolnir, then 34 / ~8 s | 1 | 792k–813k | 110k–113k | 0k | Espada: Gnome Sword (energia). Monstros: [Frost Dragon](https://tibia.fandom.com/wiki/Frost_Dragon), [Frost Dragon Hatchling](https://tibia.fandom.com/wiki/Frost_Dragon_Hatchling), [Penguin](https://tibia.fandom.com/wiki/Penguin). |
@@ -249,7 +249,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Espada: Summerblade (fogo). Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Krailos Steppe (ogres)](https://tibiamaps.io/map#33639,31656,7:2) | Krailos 21 / ~5 s | 1 | 380k–406k | 485k–517k | 0k | Espada: Gnome Sword (energia). Monstros: [Ogre Brute](https://tibia.fandom.com/wiki/Ogre_Brute), [Clomp](https://tibia.fandom.com/wiki/Clomp), [Ogre Shaman](https://tibia.fandom.com/wiki/Ogre_Shaman), [Ogre Savage](https://tibia.fandom.com/wiki/Ogre_Savage), [Dragon](https://tibia.fandom.com/wiki/Dragon), [Dragon Hatchling](https://tibia.fandom.com/wiki/Dragon_Hatchling). |
@@ -262,7 +262,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Pits of Inferno Dragon Lair](https://tibiamaps.io/map#32788,32335,12:2) | [The Pits of Inferno Quest](https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest) (primeiras missões). Venore 580 / ~2.4 min | 1 | 898k–931k | 175k–182k | 0k | Espada: Winterblade (gelo). Monstros: [Dragon Lord](https://tibia.fandom.com/wiki/Dragon_Lord), [Dragon](https://tibia.fandom.com/wiki/Dragon). |
 | [Sea Serpent Area](https://tibiamaps.io/map#31929,31069,8:2) | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest). Svargrond 103 / ~26 s, Captain Haba's sea serpent boat | 1 | 889k–1,0M | 174k–200k | 0k | Espada: Gnome Sword (energia). Monstros: [Sea Serpent](https://tibia.fandom.com/wiki/Sea_Serpent). |
@@ -272,7 +272,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Espada: Summerblade (fogo). Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Krailos Steppe (ogres)](https://tibiamaps.io/map#33639,31656,7:2) | Krailos 21 / ~5 s | 0 | 406k–434k | 517k–554k | 0k | Espada: Gnome Sword (energia). Monstros: [Ogre Brute](https://tibia.fandom.com/wiki/Ogre_Brute), [Clomp](https://tibia.fandom.com/wiki/Clomp), [Ogre Shaman](https://tibia.fandom.com/wiki/Ogre_Shaman), [Ogre Savage](https://tibia.fandom.com/wiki/Ogre_Savage), [Dragon](https://tibia.fandom.com/wiki/Dragon), [Dragon Hatchling](https://tibia.fandom.com/wiki/Dragon_Hatchling). |
@@ -285,7 +285,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para XP**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Drefia (-5 a -7)](https://tibiamaps.io/map#33018,32443,12:2) | Darashia 274 / ~1.1 min | 1 | 1,2M | 259k | 0k | Espada: Summerblade (fogo). Monstros: [Wyrm](https://tibia.fandom.com/wiki/Wyrm), [Grim Reaper](https://tibia.fandom.com/wiki/Grim_Reaper), [Elder Wyrm](https://tibia.fandom.com/wiki/Elder_Wyrm), [Vampire](https://tibia.fandom.com/wiki/Vampire), [Shadow Pupil](https://tibia.fandom.com/wiki/Shadow_Pupil), [Gravedigger](https://tibia.fandom.com/wiki/Gravedigger), [Blood Priest](https://tibia.fandom.com/wiki/Blood_Priest), [Demon Skeleton](https://tibia.fandom.com/wiki/Demon_Skeleton), [White Shade](https://tibia.fandom.com/wiki/White_Shade), [Blood Hand](https://tibia.fandom.com/wiki/Blood_Hand), [Ghoul](https://tibia.fandom.com/wiki/Ghoul), [Lich](https://tibia.fandom.com/wiki/Lich), [Zombie](https://tibia.fandom.com/wiki/Zombie), [Ghost](https://tibia.fandom.com/wiki/Ghost), [Skeleton](https://tibia.fandom.com/wiki/Skeleton). |
 | [Sunken Temple](https://tibiamaps.io/map#32871,32520,7:2) | Port Hope 476 / ~2.0 min | 1 | 1,0M | 284k | 0k | Espada: Gnome Sword (energia). Monstros: [Deathling Scout](https://tibia.fandom.com/wiki/Deathling_Scout), [Deathling Spellsinger](https://tibia.fandom.com/wiki/Deathling_Spellsinger), [Deepling Warrior](https://tibia.fandom.com/wiki/Deepling_Warrior). |
@@ -295,7 +295,7 @@ Números por hora de experiência crua (sem bônus de stamina, prey ou criatura 
 
 **Melhores para gold**
 
-| Hunt | Acesso | Atenção | XP crua/h | Loot/h | Poções/h | Notas |
+| Hunt | Acesso | Atenção | Raw XP/h | Loot/h | Poções/h | Notas |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 141k | 653k | 0k | Espada: Summerblade (fogo). Monstros: [Blood Crab](https://tibia.fandom.com/wiki/Blood_Crab). O respawn é o limite. |
 | [Krailos Steppe (ogres)](https://tibiamaps.io/map#33639,31656,7:2) | Krailos 21 / ~5 s | 0 | 434k | 554k | 0k | Espada: Gnome Sword (energia). Monstros: [Ogre Brute](https://tibia.fandom.com/wiki/Ogre_Brute), [Clomp](https://tibia.fandom.com/wiki/Clomp), [Ogre Shaman](https://tibia.fandom.com/wiki/Ogre_Shaman), [Ogre Savage](https://tibia.fandom.com/wiki/Ogre_Savage), [Dragon](https://tibia.fandom.com/wiki/Dragon), [Dragon Hatchling](https://tibia.fandom.com/wiki/Dragon_Hatchling). |
@@ -308,7 +308,7 @@ Ficaram de fora mesmo com o modelo gostando: as **Poacher Caves** e a **Forsaken
 ## O que um kit Powerful mudaria
 O mesmo modelo com Powerful Vampirism e Void (e duas proteções Powerful do elemento principal):
 
-| Hunt | Level | Kit | Confortável | XP crua/h | Poções/h |
+| Hunt | Level | Kit | Confortável | Raw XP/h | Poções/h |
 |---|---|---|---|---|---|
 | Corym Mines (Venore) | 200 | Basic | sim | 252k | 0k |
 | Corym Mines (Venore) | 200 | Powerful | sim | 256k | 0k |
