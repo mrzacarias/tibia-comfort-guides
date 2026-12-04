@@ -53,7 +53,7 @@ The numbers are for the route's skill at each level. If Corym Mines were taken e
 | 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 30.5 h | ~93k | ~160k |
 | 80–100 | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | yes | 39.0 h | ~124k | ~38k |
 
-That's level 100 on day 35 instead of 30, with distance 83 (more days of training). It leaves 7.9M of gold instead of 9.6M, and makes less TC per month: about 280 against 362 (see "Profit").
+That's level 100 on day 35 instead of 30, with distance 83 (more days of training). It leaves 7.9M of gold instead of 9.6M, and makes less TC per month: about 279 against 362 (see "Profit").
 
 ### Without the ring
 The route is slower and loots less:
@@ -143,40 +143,40 @@ What paladins like this sold for (sold auctions on exiva.pro, levels within 10% 
 |---|---|---|---|---|
 | 50 (end of week 1) | 67 | 14 | 136 TC | 82–376 |
 | 66 (end of week 2) | 74 | 27 | 161 TC | 100–300 |
-| 79 (end of week 3) | 78 | 27 | 200 TC | 79–350 |
-| 96 (end of week 4) | 81 | 50 | 251 TC | 120–550 |
-| 100 (level 100) | 81 | 61 | 251 TC | 151–539 |
+| 79 (end of week 3) | 78 | 25 | 211 TC | 101–352 |
+| 96 (end of week 4) | 81 | 45 | 241 TC | 116–539 |
+| 100 (level 100) | 81 | 54 | 251 TC | 145–534 |
 
 The price doesn't grow from level 50 to about 70, then rises: about 1.6× the earlier median by level 100. **Sell right after level 100**, not on the way.
 
-How much the world changes the price: each sale's price compared with the median for its level and skill (212 sales; world groups with 30 or more):
+How much the world changes the price: each sale's price compared with the median for its level and skill (200 sales; world groups with 30 or more):
 
 | World type | Sales | Price vs the median |
 |---|---|---|
-| Green BattlEye | 197 | ×1.00 |
-| Open PvP | 91 | ×1.00 |
-| Optional PvP | 80 | ×1.00 |
-| Retro Open PvP | 38 | ×0.87 |
-| North America | 61 | ×1.20 |
-| Europe | 83 | ×0.98 |
-| South America | 67 | ×0.89 |
+| Green BattlEye | 185 | ×1.00 |
+| Optional PvP | 79 | ×1.00 |
+| Open PvP | 80 | ×1.00 |
+| Retro Open PvP | 38 | ×0.86 |
+| North America | 60 | ×1.20 |
+| Europe | 80 | ×0.99 |
+| South America | 59 | ×0.86 |
 
 **Create the character on a world with green BattlEye, ideally in North America (the world type changes the price by less than 10%).** Never yellow BattlEye. Also end the auction in the evening of the world's region, not in the hours just before server save, when prices are lowest.
 
 ## Profit
 | Hours a day | Plan | Days per character | TC per character | TC per month | On an Optional PvP, green world |
 |---|---|---|---|---|---|
-| 2 | Stealth Ring + weekly tasks | 43 | ~357 | ~249 | ~252 |
-| 2 | Ring + tasks, Corym Mines always taken | 49 | ~319 | ~195 | ~198 |
-| 2 | No ring + weekly tasks | 63 | ~273 | ~130 | ~132 |
-| 3 | Stealth Ring + weekly tasks | 30 | ~362 | ~362 | ~367 |
-| 3 | Ring + tasks, Corym Mines always taken | 35 | ~326 | ~280 | ~284 |
-| 3 | No ring + weekly tasks | 45 | ~302 | ~202 | ~204 |
-| 5 | Stealth Ring + weekly tasks | 22 | ~383 | ~522 | ~528 |
-| 5 | Ring + tasks, Corym Mines always taken | 25 | ~356 | ~427 | ~433 |
-| 5 | No ring + weekly tasks | 32 | ~317 | ~297 | ~301 |
+| 2 | Stealth Ring + weekly tasks | 43 | ~357 | ~249 | ~254 |
+| 2 | Ring + tasks, Corym Mines always taken | 49 | ~319 | ~195 | ~200 |
+| 2 | No ring + weekly tasks | 63 | ~274 | ~131 | ~133 |
+| 3 | Stealth Ring + weekly tasks | 30 | ~362 | ~362 | ~370 |
+| 3 | Ring + tasks, Corym Mines always taken | 35 | ~326 | ~279 | ~285 |
+| 3 | No ring + weekly tasks | 45 | ~302 | ~202 | ~206 |
+| 5 | Stealth Ring + weekly tasks | 22 | ~383 | ~522 | ~531 |
+| 5 | Ring + tasks, Corym Mines always taken | 25 | ~333 | ~399 | ~408 |
+| 5 | No ring + weekly tasks | 32 | ~317 | ~297 | ~304 |
 
-TC per character = 0.88 × the median price at level 100 (distance within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **362 TC a month**, and about 367 on an Optional PvP, green world (×1.02).
+TC per character = 0.88 × the median price at level 100 (distance within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **362 TC a month**, and about 370 on an Optional PvP, green world (×1.03).
 
 Not counted:
 - **Premium time.** If you keep premium only for this, subtract it.
@@ -191,23 +191,23 @@ Another way to make a character worth selling is to leave it at level 8 and only
 | Skill | Days of offline training | Sales | Median | TC after fees | TC per day |
 |---|---|---|---|---|---|
 | 92–93 | ~90 | 3 | 57 TC | nothing | – |
-| 94–95 | ~109 | 23 | 62 TC | nothing | – |
+| 94–95 | ~109 | 22 | 62 TC | nothing | – |
 | 96–97 | ~132 | 58 | 60 TC | nothing | – |
-| 98–99 | ~160 | 90 | 62 TC | nothing | – |
-| 100–101 | ~193 | 330 | 100 TC | ~26 | 0.13 |
-| 102–103 | ~234 | 230 | 100 TC | ~26 | 0.11 |
-| 104–105 | ~283 | 315 | 121 TC | ~44 | 0.16 |
-| 106–107 | ~343 | 292 | 134 TC | ~55 | 0.16 |
-| 108–109 | ~415 | 305 | 200 TC | ~114 | 0.27 |
-| 110–111 | ~502 | 425 | 250 TC | ~158 | 0.31 |
-| 112–113 | ~607 | 331 | 249 TC | ~157 | 0.26 |
+| 98–99 | ~160 | 89 | 62 TC | nothing | – |
+| 100–101 | ~193 | 333 | 100 TC | ~26 | 0.13 |
+| 102–103 | ~234 | 222 | 100 TC | ~26 | 0.11 |
+| 104–105 | ~283 | 311 | 121 TC | ~44 | 0.16 |
+| 106–107 | ~343 | 286 | 131 TC | ~53 | 0.15 |
+| 108–109 | ~415 | 295 | 200 TC | ~114 | 0.27 |
+| 110–111 | ~502 | 424 | 250 TC | ~158 | 0.31 |
+| 112–113 | ~607 | 330 | 246 TC | ~154 | 0.25 |
 | 114–115 | ~735 | 303 | 301 TC | ~202 | 0.28 |
-| 116–117 | ~889 | 237 | 501 TC | ~378 | 0.43 |
-| 118–119 | ~1076 | 184 | 701 TC | ~554 | 0.52 |
-| 120–121 | ~1302 | 181 | 1382 TC | ~1154 | 0.89 |
-| 122–123 | ~1575 | 66 | 2162 TC | ~1840 | 1.17 |
+| 116–117 | ~889 | 229 | 501 TC | ~378 | 0.43 |
+| 118–119 | ~1076 | 183 | 701 TC | ~554 | 0.52 |
+| 120–121 | ~1302 | 175 | 1351 TC | ~1126 | 0.87 |
+| 122–123 | ~1575 | 70 | 2036 TC | ~1729 | 1.10 |
 | 124–125 | ~1906 | 54 | 3060 TC | ~2631 | 1.38 |
-| 126–127 | ~2306 | 21 | 3556 TC | ~3067 | 1.33 |
+| 126–127 | ~2306 | 20 | 3628 TC | ~3131 | 1.36 |
 | 128–129 | ~2790 | 6 | 7200 TC | ~6274 | 2.25 |
 
 Days count from distance 16, at 12 hours a day. TC after fees = 0.88 × the median − the 50 TC fee (counting 1 in 5 auctions not selling).
@@ -219,8 +219,8 @@ Compared side by side:
 So raising is the income, and a trained level 8 is a passive extra on the side:
 - **Train several at once.** Characters on one account can train offline at the same time, each with its own daily login, and they all share the account's premium. On the account you already use for raising, they cost no extra premium.
 - **Space out the sales.** An account can have only one auction at a time.
-- **Don't keep training the level 100.** At levels 90 to 110, paladins with skill 105–114 sold for a median of 200 TC (100 sales), no more than the 266 TC of skill 80–85, so hundreds of days of extra training don't pay.
-- **Low-level prices rest on few sales** (3–425 per skill), and they're best in Oceania.
+- **Don't keep training the level 100.** At levels 90 to 110, paladins with skill 105–114 sold for a median of 200 TC (100 sales), no more than the 252 TC of skill 80–85, so hundreds of days of extra training don't pay.
+- **Low-level prices rest on few sales** (3–424 per skill), and they're best in Oceania.
 
 ## How the numbers are made
 - **The route:** a day-by-day simulation with the paladin guide's model (its appendix) at the character's real level and skill. XP × green stamina (+50%); skill from offline training only, with TibiaWiki's formulas (12 distance points a minute). The paladin model hasn't been checked against paladin hunts yet: its loot comes from the knights' tests, so treat the route as a first estimate.

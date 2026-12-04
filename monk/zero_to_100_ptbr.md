@@ -53,7 +53,7 @@ Os números são para o skill da rota em cada level. Se a Corym Mines estivesse 
 | 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | sim | 29,0 h | ~99k | ~172k |
 | 80–100 | [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | sim | 41,0 h | ~110k | ~98k |
 
-Isso dá level 100 no dia 35 em vez de 28, com fist fighting 80 (mais dias de treino). Sobra 10.6M de gold em vez de 8.1M, e rende menos TC por mês: uns 256 contra 277 (veja "Lucro").
+Isso dá level 100 no dia 35 em vez de 28, com fist fighting 80 (mais dias de treino). Sobra 10.6M de gold em vez de 8.1M, e rende menos TC por mês: uns 254 contra 270 (veja "Lucro").
 
 ### Sem o ring
 A rota é mais lenta e dá menos loot:
@@ -142,40 +142,40 @@ Por quanto monks assim foram vendidos (leilões vendidos no exiva.pro, level at�
 | Level | Fist | Vendas | Mediana | Metade do meio |
 |---|---|---|---|---|
 | 49 (fim da semana 1) | 64 | 5 | 57 TC | 57–284 |
-| 68 (fim da semana 2) | 71 | 6 | 114 TC | 58–369 |
-| 82 (fim da semana 3) | 75 | 14 | 352 TC | 94–904 |
+| 68 (fim da semana 2) | 71 | 5 | 126 TC | 80–580 |
+| 82 (fim da semana 3) | 75 | 13 | 401 TC | 88–936 |
 | 100 (fim da semana 4) | 78 | 47 | 204 TC | 101–431 |
 
 O preço sobe até uns level 85 e fica parecido no 100; as vendas antes do 85 são poucas, então essa parte é aproximada. **Venda no level 100**: a rota chega no 85 só uma semana antes, e o level 100 tem muito mais compradores.
 
-Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (156 vendas; grupos de mundo com 30 ou mais):
+Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (149 vendas; grupos de mundo com 30 ou mais):
 
 | Tipo de mundo | Vendas | Preço vs a mediana |
 |---|---|---|
-| BattlEye verde | 126 | ×1,00 |
+| BattlEye verde | 119 | ×1,03 |
 | BattlEye amarelo | 30 | ×0,84 |
-| Optional PvP | 56 | ×1,07 |
-| Open PvP | 81 | ×1,00 |
-| América do Sul | 54 | ×1,16 |
-| América do Norte | 38 | ×1,12 |
-| Europa | 64 | ×0,91 |
+| Open PvP | 77 | ×1,01 |
+| Optional PvP | 54 | ×1,00 |
+| América do Sul | 50 | ×1,19 |
+| América do Norte | 37 | ×1,18 |
+| Europa | 62 | ×0,87 |
 
 **Crie o personagem em um mundo com BattlEye verde, de preferência na América do Sul (o tipo de mundo muda o preço em menos de 10%).** Nunca BattlEye amarelo. Termine o leilão à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
 
 ## Lucro
 | Horas por dia | Plano | Dias por personagem | TC por personagem | TC por mês | Num mundo Optional PvP verde |
 |---|---|---|---|---|---|
-| 2 | Stealth Ring + tarefas semanais | 40 | ~231 | ~174 | ~200 |
-| 2 | Ring + tarefas, Corym Mines sempre ocupada | 47 | ~265 | ~169 | ~192 |
-| 2 | Sem ring + tarefas semanais | 69 | ~96 | ~42 | ~55 |
-| 3 | Stealth Ring + tarefas semanais | 28 | ~258 | ~277 | ~320 |
-| 3 | Ring + tarefas, Corym Mines sempre ocupada | 35 | ~298 | ~256 | ~287 |
-| 3 | Sem ring + tarefas semanais | 47 | ~121 | ~77 | ~100 |
-| 5 | Stealth Ring + tarefas semanais | 21 | ~339 | ~484 | ~552 |
-| 5 | Ring + tarefas, Corym Mines sempre ocupada | 25 | ~412 | ~494 | ~551 |
-| 5 | Sem ring + tarefas semanais | 34 | ~134 | ~118 | ~150 |
+| 2 | Stealth Ring + tarefas semanais | 40 | ~231 | ~173 | ~177 |
+| 2 | Ring + tarefas, Corym Mines sempre ocupada | 47 | ~264 | ~168 | ~172 |
+| 2 | Sem ring + tarefas semanais | 69 | ~96 | ~42 | ~43 |
+| 3 | Stealth Ring + tarefas semanais | 28 | ~252 | ~270 | ~276 |
+| 3 | Ring + tarefas, Corym Mines sempre ocupada | 35 | ~296 | ~254 | ~258 |
+| 3 | Sem ring + tarefas semanais | 47 | ~120 | ~76 | ~80 |
+| 5 | Stealth Ring + tarefas semanais | 21 | ~340 | ~486 | ~496 |
+| 5 | Ring + tarefas, Corym Mines sempre ocupada | 25 | ~412 | ~494 | ~503 |
+| 5 | Sem ring + tarefas semanais | 34 | ~132 | ~116 | ~121 |
 
-TC por personagem = 0,88 × o preço mediano no level 100 (fist fighting até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **277 TC por mês**, e uns 320 num mundo Optional PvP verde (×1,27).
+TC por personagem = 0,88 × o preço mediano no level 100 (fist fighting até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **270 TC por mês**, e uns 276 num mundo Optional PvP verde (×1,04).
 
 Fora da conta:
 - **O tempo de premium.** Se você mantém premium só para isso, desconte.
@@ -190,26 +190,26 @@ Outra forma de fazer um personagem que vale a pena vender é deixar ele no level
 | Skill | Dias de treino offline | Vendas | Mediana | TC depois das taxas | TC por dia |
 |---|---|---|---|---|---|
 | 92–93 | ~120 | 3 | 57 TC | nada | – |
-| 94–95 | ~146 | 67 | 101 TC | ~26 | 0,18 |
-| 96–97 | ~176 | 192 | 140 TC | ~61 | 0,34 |
-| 98–99 | ~213 | 236 | 198 TC | ~112 | 0,52 |
-| 100–101 | ~258 | 757 | 251 TC | ~158 | 0,61 |
-| 102–103 | ~312 | 312 | 251 TC | ~158 | 0,51 |
-| 104–105 | ~378 | 185 | 254 TC | ~161 | 0,43 |
-| 106–107 | ~457 | 120 | 501 TC | ~378 | 0,83 |
-| 108–109 | ~553 | 65 | 750 TC | ~598 | 1,08 |
+| 94–95 | ~146 | 66 | 101 TC | ~26 | 0,18 |
+| 96–97 | ~176 | 180 | 130 TC | ~52 | 0,30 |
+| 98–99 | ~213 | 224 | 188 TC | ~102 | 0,48 |
+| 100–101 | ~258 | 767 | 251 TC | ~158 | 0,61 |
+| 102–103 | ~312 | 319 | 251 TC | ~158 | 0,51 |
+| 104–105 | ~378 | 192 | 253 TC | ~160 | 0,42 |
+| 106–107 | ~457 | 127 | 501 TC | ~378 | 0,83 |
+| 108–109 | ~553 | 73 | 750 TC | ~598 | 1,08 |
 
 Os dias contam a partir de fist fighting 16, com 12 horas por dia. TC depois das taxas = 0,88 × a mediana − a taxa de 50 TC (contando 1 em 5 leilões sem venda).
 
 Lado a lado:
-- **Subir até o 100:** 28 dias e 84 horas de jogo, por uns 258 TC (a venda mais o gold que sobra). Uns 9,2 TC por dia.
+- **Subir até o 100:** 28 dias e 84 horas de jogo, por uns 252 TC (a venda mais o gold que sobra). Uns 9,0 TC por dia.
 - **Um level 8 treinado até fist 114:** uns 980 dias de treino, por uns 4338 TC. Isso dá 4,43 TC por dia, umas 2 vezes menos, mas pede só umas 16 horas de login no total.
 
 Então subir de level é a renda, e um level 8 treinado é um extra passivo:
 - **Treine vários ao mesmo tempo.** Personagens da mesma conta podem treinar offline juntos, cada um com o seu login diário, e todos usam o premium da conta. Na conta que você já usa para subir personagens, eles não custam premium a mais.
 - **Espace as vendas.** Uma conta só pode ter um leilão por vez.
-- **Não continue treinando o level 100.** Nos levels 90 a 110, monks com skill 100–109 foram vendidos por uma mediana de 251 TC (100 vendas), pouco mais que os 204 TC do skill 76–81, então centenas de dias de treino extra não compensam.
-- **Os preços de level baixo vêm de poucas vendas** (3–757 por skill), e são melhores na América do Sul.
+- **Não continue treinando o level 100.** Nos levels 90 a 110, monks com skill 100–109 foram vendidos por uma mediana de 251 TC (100 vendas), pouco mais que os 201 TC do skill 76–81, então centenas de dias de treino extra não compensam.
+- **Os preços de level baixo vêm de poucas vendas** (3–767 por skill), e são melhores na América do Sul.
 
 ## Como os números são feitos
 - **A rota:** uma simulação dia a dia com o modelo do guia de monk (o apêndice dele) no level e skill reais do personagem. XP × a stamina verde (+50%); skill só do treino offline, com as fórmulas da TibiaWiki (15 pontos de fist por minuto). O modelo de monk ainda não foi conferido com hunts de monk: o loot dele vem dos testes dos knights, então trate a rota como uma primeira estimativa.
