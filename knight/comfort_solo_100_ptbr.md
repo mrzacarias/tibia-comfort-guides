@@ -5,7 +5,7 @@ Este guia é para um Elite Knight solo do level 100 para cima que quer **hunts t
 A régua é uma hunt testada: um knight level 99 com Basic Vampirism e Basic Void nos Stonerefiners das Corym Mines, uns 185k de Raw XP e 125k de loot por hora, sem poção; o modelo é ajustado a ela e a outras dez hunts testadas sem poção (ele sai uns 30% acima desta). Toda hunt abaixo dá para fazer sem nenhuma poção, e cada faixa de level libera hunts novas conforme o seu level e equipamento crescem.
 
 ## Resumindo
-- A melhor XP confortável por hora, crua: uns **174k no level 100, 420k no 200, 473k no 300, 569k no 400, 870k no 500, 898k no 600 e 1,2M no 800**. O loot vai de uns 411k a 653k por hora nas melhores hunts de gold.
+- A melhor Raw XP confortável por hora: uns **174k no level 100, 420k no 200, 473k no 300, 569k no 400, 870k no 500, 898k no 600 e 1,2M no 800**. O loot vai de uns 411k a 653k por hora nas melhores hunts de gold.
 - O kit: **Basic Vampirism e Basic Void** abaixo do level 200, uns 4k por hora, e a partir do 200 **um segundo Basic Void na arma** (6% de mana leech), uns 6k por hora. Os imbuements Powerful custariam uns 53k por hora (veja a comparação no fim).
 - Subir de level assim fica lento: a XP por hora cresce bem mais devagar que a experiência que um level pede. O título de cada faixa mostra as horas de hunt até a próxima faixa nas melhores hunts de XP, com o +50% da stamina verde (as 3 primeiras horas do dia); prey e as weekly tasks cortam muito disso. Quem fala em milhões de XP por hora faz box grande com todas as magias de área e bebe poção sem parar: isso é o [Box hunt no 90+](box_hunting_90_ptbr.md).
 - Cada faixa começa com as hunts que ela **libera**: confortáveis naquele level, não na faixa anterior.
@@ -50,7 +50,7 @@ Libere o imbuing com a primeira parte da [Forgotten Knowledge Quest](https://tib
 - **A Forja:** não funda. Dá certo metade das vezes, e uma falha tira um tier da segunda cópia, ou destrói ela se for tier 0. Se quiser um item com tier, compre um pronto no Market; para manter um tier quando trocar de item, o **Transfer** sempre dá certo (o item novo fica com o tier menos um; veja o [guia principal](guide_ptbr.md#seção-6-a-forja-e-o-elite-knight-completo)). O dust que você não usa vende como Slivers ou Exalted Cores.
 
 ## Hunts
-Números por hora de experiência crua (sem bônus de stamina, prey ou criatura boostada) e loot a preço de Market. XP e loot mostram o primeiro e o último level da faixa (751k–820k); as listas, as notas e as poções são do primeiro level. **Atenção** é a nota com o kit Basic. Poções/h são as mana e health potions que o modelo espera; os imbuements custam mais uns 4k por hora, em todas.
+Números por hora de Raw XP (sem bônus de stamina, prey ou criatura boostada) e loot a preço de Market. XP e loot mostram o primeiro e o último level da faixa (751k–820k); as listas, as notas e as poções são do primeiro level. **Atenção** é a nota com o kit Basic. Poções/h são as mana e health potions que o modelo espera; os imbuements custam mais uns 4k por hora, em todas.
 
 ### Level 100–150 (~183 horas até o 150)
 **Melhores para XP**

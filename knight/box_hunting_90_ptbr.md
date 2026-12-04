@@ -5,7 +5,7 @@ Este guia é para um Elite Knight solo do level 90 para cima que quer **mais XP 
 Os números vêm do mesmo modelo desses guias, conferido com hunts de box testadas (veja Quanto confiar). Anote suas hunts de box no [spot_tests.md](spot_tests.md).
 
 ## Resumindo
-- A melhor XP de box por hora, crua, com poção: uns **114k no 90, 120k no 100, 608k no 200, 710k no 300, 754k no 400, 1,1M no 500, 1,1M no 600, 1,6M no 800**. As melhores hunts normais, sem poção, fazem uns 105k no 90, 111k no 100, 322k no 300, 666k no 500, 897k no 800.
+- A melhor Raw XP de box por hora, com poção: uns **114k no 90, 120k no 100, 608k no 200, 710k no 300, 754k no 400, 1,1M no 500, 1,1M no 600, 1,6M no 800**. As melhores hunts normais, sem poção, fazem uns 105k no 90, 111k no 100, 322k no 300, 666k no 500, 897k no 800.
 - **Poção em todas as listas:** health e mana potions, no máximo um quarto do loot; cada tabela mostra quanto elas custam (Supplies/h) e o que sobra (Lucro/h). Testado: um knight level 494 no andar -4 da Edron Vampire Crypt fez 501k de Raw XP por hora e ficou com uns 180k por hora depois de 31k de poções.
 - O botão de área: **`exori scu` > `exori` > `exori min`** (Shield Slam, Berserk, Front Sweep). O Shield Slam é o mais barato (90 de mana), acerta os oito sqm em volta de você e corta pela metade o próximo golpe de cada monstro que ele acerta, então vem primeiro; a maioria dos boxes morre depois de um ou dois usos, então a primeira magia faz a maior parte do trabalho. Sem `exori gran`: com 360 de mana por uso, ele custa bem mais poção do que o dano que soma.
 - O kit: **Basic Vampirism e dois Basic Void** (helmet e arma), uns 6k por hora. O segundo Void economiza mana potion.
@@ -52,7 +52,7 @@ O Combat Mastery dá 1% de dano a mais para cada 12% de vida que falta no alvo (
 **Poções:** mana potions e a melhor health potion que o seu level permite (Great no 80, Ultimate no 130, Supreme no 200). Toda hunt da lista gasta as duas, no máximo um quarto do loot (a coluna Supplies/h).
 
 ## Hunts
-Números por hora de experiência crua (sem bônus de stamina, prey ou criatura boostada) e loot a preço de Market; Supplies/h são as poções a preço de Market, Lucro/h o loot menos elas. XP e loot mostram o primeiro e o último level da faixa; o resto é do primeiro level (os imbuements custam uns 6k por hora). A lista de XP pega o tamanho de pull com mais XP de cada hunt, a de lucro o com mais lucro.
+Números por hora de Raw XP (sem bônus de stamina, prey ou criatura boostada) e loot a preço de Market; Supplies/h são as poções a preço de Market, Lucro/h o loot menos elas. XP e loot mostram o primeiro e o último level da faixa; o resto é do primeiro level (os imbuements custam uns 6k por hora). A lista de XP pega o tamanho de pull com mais XP de cada hunt, a de lucro o com mais lucro.
 
 ### Level 90–100 (~26 horas até o 100)
 Sem box: [guia principal, Level 80–100](guide_ptbr.md#level-80100-60-horas-até-a-próxima-faixa).
