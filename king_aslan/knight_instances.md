@@ -9,6 +9,7 @@ King Aslan (an Open Tibia server on client 15.25) has **instanced hunts**: priva
   - Two or more monsters: `exori gran` > `exori scu` > `exori min`. Below level 90 (no `exori gran` yet) `exori` takes its turns.
   - One monster: `exori ico scu` > `exori gran ico`.
   - Healing: `exura ico` at 90% health, `exura gran ico` at 70%, great health potion at 50%, great mana potion at 60% mana. Spells go whenever they're ready and potions pay for the rest, with no cap, so **Profit/h can be negative**.
+- **Blood Rage (`utito tempo`) is not in the numbers.** In the tested Hero hunt it gave about **15% more kills and raw XP** and **about 25% more profit** (fights end sooner, so fewer spells and mana potions per kill), but **about 50% more healing**: you take 15% more damage. Turn it on while the healing is comfortable; switch to Protector (`utamo tempo`) when a box goes wrong.
 - **Loot is NPC prices only.** King Aslan's Market is thin and its prices differ a lot from Global's, so only what NPCs pay is counted. Items no NPC buys count as zero: selling them on the Market adds to Profit/h. King Aslan drops **twice** Global's loot, and Loot/h counts that.
 - **Calibrated on a real hunt:** the model's typical knight killed 2.3 times slower than a tested level 235 knight (the macro casting every 2 seconds, area looting, a dense private instance), so kills, XP, loot and supplies per hour are 2.3 times the model's, as far as the respawn allows. Supplies per kill already matched.
 - **Raw XP** is the monsters' base experience, before King Aslan's experience rate and any bonus.
@@ -32,6 +33,7 @@ The level each instance shows in the menu is a suggested minimum, not a limit: a
 
 ## Tested hunts
 - **Hero Fortress** (the Hero instance), level 235, sword 91, 10 minutes, December 2026: 256 kills (Hero 98, Vicious Squire 95, Renegade Knight 37, Vile Grandmaster 24, Lich 2) = 1,526 an hour, **1.70M raw XP an hour** (the Hunt Analyser's raw XP is exactly the kills times TibiaWiki's experience), 234k supplies and 288k healing an hour; the loot was worth 124k at NPC prices in those 10 minutes (about 740k an hour; the Hunt Analyser said 800k with its own prices). The model before calibration, at 235: 668 kills, 728k raw XP, 110k supplies an hour. This hunt sets the 2.3 pace factor; the instance's level bracket (0–150) didn't stop a level 235 knight.
+- **Hero Fortress with Blood Rage** (`utito tempo`), the same knight right after, 10 minutes: 305 kills = 1,760 an hour, **1.96M raw XP an hour**, 208k supplies and 433k healing an hour; the loot was worth 147k at NPC prices (about 845k an hour, profit about 640k against 510k without the stance). Raw XP per point of healing: 4.5, against 6.0 without it.
 
 ## Levels 50–100
 

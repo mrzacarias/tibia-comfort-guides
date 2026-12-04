@@ -9,6 +9,7 @@ O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas*
   - Dois ou mais monstros: `exori gran` > `exori scu` > `exori min`. Abaixo do level 90 (sem `exori gran` ainda) o `exori` entra no lugar.
   - Um monstro: `exori ico scu` > `exori gran ico`.
   - Cura: `exura ico` com 90% de vida, `exura gran ico` com 70%, great health potion com 50%, great mana potion com 60% de mana. As magias saem assim que ficam prontas e as potions pagam o resto, sem limite, então **o Lucro/h pode ser negativo**.
+- **O Blood Rage (`utito tempo`) não entra nos números.** Na hunt de Heroes testada ele deu uns **15% a mais de kills e XP crua** e **uns 25% a mais de lucro** (as lutas acabam antes, então menos magias e mana potions por kill), mas **uns 50% a mais de cura**: você leva 15% a mais de dano. Ligue enquanto a cura estiver confortável; troque para o Protector (`utamo tempo`) quando um box der errado.
 - **O loot conta só o preço de NPC.** O Market do King Aslan é pequeno e os preços são bem diferentes dos do Global, então só conta o que os NPCs pagam. Itens que nenhum NPC compra contam zero: vendê-los no Market aumenta o Lucro/h. O King Aslan dropa **o dobro** do loot do Global, e o Loot/h conta isso.
 - **Calibrado com uma hunt real:** o knight típico do modelo matou 2,3 vezes mais devagar que um knight level 235 testado (o macro soltando magia a cada 2 segundos, loot em área, instância privada cheia), então kills, XP, loot e supplies por hora são 2,3 vezes os do modelo, até onde o respawn deixa. Os supplies por kill já batiam.
 - **XP crua** é a experiência base dos monstros, antes da rate de experiência do King Aslan e de qualquer bônus.
@@ -32,6 +33,7 @@ O level que cada instância mostra no menu é um mínimo sugerido, não um limit
 
 ## Hunts testadas
 - **Hero Fortress** (a instância de Heroes), level 235, sword 91, 10 minutos, dezembro de 2026: 256 kills (Hero 98, Vicious Squire 95, Renegade Knight 37, Vile Grandmaster 24, Lich 2) = 1.526 por hora, **1,70M de XP crua por hora** (a XP crua do Hunt Analyser é exatamente os kills vezes a experiência do TibiaWiki), 234k de supplies e 288k de cura por hora; o loot valeu 124k em preço de NPC nesses 10 minutos (uns 740k por hora; o Hunt Analyser disse 800k com os preços dele). O modelo antes da calibração, no 235: 668 kills, 728k de XP crua, 110k de supplies por hora. Esta hunt define o fator 2,3; a faixa de level da instância (0–150) não impediu um knight 235.
+- **Hero Fortress com Blood Rage** (`utito tempo`), o mesmo knight logo depois, 10 minutos: 305 kills = 1.760 por hora, **1,96M de XP crua por hora**, 208k de supplies e 433k de cura por hora; o loot valeu 147k em preço de NPC (uns 845k por hora, lucro de uns 640k contra 510k sem a stance). XP crua por ponto de cura: 4,5, contra 6,0 sem ela.
 
 ## Levels 50–100
 
