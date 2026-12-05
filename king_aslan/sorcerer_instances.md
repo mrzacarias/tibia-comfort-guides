@@ -1,6 +1,6 @@
 # King Aslan instanced hunts: sorcerer (December 2026)
 
-King Aslan (an Open Tibia server on client 15.25) has **instanced hunts**: private copies of real hunting places, one menu per level bracket. Nobody shares your respawn there. This guide estimates what a solo sorcerer makes in each one, 50 levels at a time, with the same model as the [public guides](../README.md), adapted to a sorcerer and calibrated on one tested hunt (see Tested hunts). More tested hunts make the numbers better.
+King Aslan (an Open Tibia server on client 15.25) has **instanced hunts**: private copies of real hunting places, one menu per level bracket. Nobody shares your respawn there. This guide estimates what a solo sorcerer makes in each one, 50 levels at a time, with the same model as the [public guides](../README.md), adapted to a sorcerer and calibrated on two tested hunts (see Tested hunts). More tested hunts make the numbers better.
 
 ## The short version
 - Best raw XP per hour among the instances the typical sorcerer handles safely: 50: 204k (Cyclop Edron); 100: 295k (Cyclop Edron); 150: 724k (Stonerefiner); 200: 859k (Ancient Scarab); 250: 861k (Ancient Scarab); 300: 1.87M (Hero Fortress); 400: 2.33M (Hero Fortress); 500: 2.44M (Hero Fortress); 600: 3.03M (Asura Mirror); 800: 4.01M (Asura Mirror); 1000: 4.74M (Asura Mirror).

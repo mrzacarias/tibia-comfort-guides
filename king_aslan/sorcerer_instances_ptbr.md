@@ -1,6 +1,6 @@
 # Hunts instanciadas do King Aslan: sorcerer (dezembro de 2026)
 
-O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas**: cópias privadas de hunts reais, um menu por faixa de level. Ninguém divide o respawn com você. Este guia estima quanto um sorcerer solo faz em cada uma, de 50 em 50 levels, com o mesmo modelo dos [guias públicos](../README.md), adaptado para sorcerer e calibrado com uma hunt testada (veja Hunts testadas). Mais hunts testadas deixam os números melhores.
+O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas**: cópias privadas de hunts reais, um menu por faixa de level. Ninguém divide o respawn com você. Este guia estima quanto um sorcerer solo faz em cada uma, de 50 em 50 levels, com o mesmo modelo dos [guias públicos](../README.md), adaptado para sorcerer e calibrado com duas hunts testadas (veja Hunts testadas). Mais hunts testadas deixam os números melhores.
 
 ## Resumo
 - Melhor Raw XP por hora entre as instâncias que o sorcerer típico aguenta com segurança: 50: 204k (Cyclop Edron); 100: 295k (Cyclop Edron); 150: 724k (Stonerefiner); 200: 859k (Ancient Scarab); 250: 861k (Ancient Scarab); 300: 1,87M (Hero Fortress); 400: 2,33M (Hero Fortress); 500: 2,44M (Hero Fortress); 600: 3,03M (Asura Mirror); 800: 4,01M (Asura Mirror); 1000: 4,74M (Asura Mirror).
