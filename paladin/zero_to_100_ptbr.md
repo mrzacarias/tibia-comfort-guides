@@ -143,40 +143,40 @@ Por quanto paladins assim foram vendidos (leilões vendidos no exiva.pro, level 
 |---|---|---|---|---|
 | 50 (fim da semana 1) | 67 | 14 | 136 TC | 82–376 |
 | 66 (fim da semana 2) | 74 | 27 | 161 TC | 100–300 |
-| 79 (fim da semana 3) | 78 | 25 | 211 TC | 101–352 |
-| 96 (fim da semana 4) | 81 | 45 | 241 TC | 116–539 |
-| 100 (level 100) | 81 | 54 | 251 TC | 145–534 |
+| 79 (fim da semana 3) | 78 | 23 | 250 TC | 101–353 |
+| 96 (fim da semana 4) | 81 | 44 | 237 TC | 115–544 |
+| 100 (level 100) | 81 | 53 | 251 TC | 140–539 |
 
 O preço não cresce do level 50 até uns 70, e depois sobe: umas 1,6 vezes a mediana de antes até o level 100. **Venda logo depois do level 100**, não no caminho.
 
-Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (200 vendas; grupos de mundo com 30 ou mais):
+Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (195 vendas; grupos de mundo com 30 ou mais):
 
 | Tipo de mundo | Vendas | Preço vs a mediana |
 |---|---|---|
-| BattlEye verde | 185 | ×1,00 |
-| Optional PvP | 79 | ×1,00 |
-| Open PvP | 80 | ×1,00 |
-| Retro Open PvP | 38 | ×0,86 |
-| América do Norte | 60 | ×1,20 |
-| Europa | 80 | ×0,99 |
-| América do Sul | 59 | ×0,86 |
+| BattlEye verde | 180 | ×1,00 |
+| Optional PvP | 77 | ×1,06 |
+| Open PvP | 77 | ×1,00 |
+| Retro Open PvP | 38 | ×0,88 |
+| América do Norte | 59 | ×1,20 |
+| Europa | 78 | ×0,96 |
+| América do Sul | 57 | ×0,87 |
 
 **Crie o personagem em um mundo com BattlEye verde, de preferência na América do Norte (o tipo de mundo muda o preço em menos de 10%).** Nunca BattlEye amarelo. Termine o leilão à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
 
 ## Lucro
 | Horas por dia | Plano | Dias por personagem | TC por personagem | TC por mês | Num mundo Optional PvP verde |
 |---|---|---|---|---|---|
-| 2 | Stealth Ring + tarefas semanais | 43 | ~357 | ~249 | ~254 |
-| 2 | Ring + tarefas, Corym Mines sempre ocupada | 49 | ~319 | ~195 | ~200 |
-| 2 | Sem ring + tarefas semanais | 63 | ~274 | ~131 | ~133 |
-| 3 | Stealth Ring + tarefas semanais | 30 | ~362 | ~362 | ~370 |
-| 3 | Ring + tarefas, Corym Mines sempre ocupada | 35 | ~326 | ~279 | ~285 |
-| 3 | Sem ring + tarefas semanais | 45 | ~302 | ~202 | ~206 |
-| 5 | Stealth Ring + tarefas semanais | 22 | ~383 | ~522 | ~531 |
-| 5 | Ring + tarefas, Corym Mines sempre ocupada | 25 | ~333 | ~399 | ~408 |
-| 5 | Sem ring + tarefas semanais | 32 | ~317 | ~297 | ~304 |
+| 2 | Stealth Ring + tarefas semanais | 43 | ~357 | ~249 | ~267 |
+| 2 | Ring + tarefas, Corym Mines sempre ocupada | 49 | ~319 | ~195 | ~211 |
+| 2 | Sem ring + tarefas semanais | 63 | ~273 | ~130 | ~140 |
+| 3 | Stealth Ring + tarefas semanais | 30 | ~362 | ~362 | ~388 |
+| 3 | Ring + tarefas, Corym Mines sempre ocupada | 35 | ~325 | ~279 | ~301 |
+| 3 | Sem ring + tarefas semanais | 45 | ~302 | ~202 | ~219 |
+| 5 | Stealth Ring + tarefas semanais | 22 | ~383 | ~522 | ~557 |
+| 5 | Ring + tarefas, Corym Mines sempre ocupada | 25 | ~333 | ~399 | ~430 |
+| 5 | Sem ring + tarefas semanais | 32 | ~317 | ~297 | ~321 |
 
-TC por personagem = 0,88 × o preço mediano no level 100 (distance até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **362 TC por mês**, e uns 370 num mundo Optional PvP verde (×1,03).
+TC por personagem = 0,88 × o preço mediano no level 100 (distance até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **362 TC por mês**, e uns 388 num mundo Optional PvP verde (×1,12).
 
 Fora da conta:
 - **O tempo de premium.** Se você mantém premium só para isso, desconte.
@@ -192,19 +192,19 @@ Outra forma de fazer um personagem que vale a pena vender é deixar ele no level
 |---|---|---|---|---|---|
 | 92–93 | ~90 | 3 | 57 TC | nada | – |
 | 94–95 | ~109 | 22 | 62 TC | nada | – |
-| 96–97 | ~132 | 58 | 60 TC | nada | – |
-| 98–99 | ~160 | 89 | 62 TC | nada | – |
+| 96–97 | ~132 | 57 | 61 TC | nada | – |
+| 98–99 | ~160 | 87 | 62 TC | nada | – |
 | 100–101 | ~193 | 333 | 100 TC | ~26 | 0,13 |
-| 102–103 | ~234 | 222 | 100 TC | ~26 | 0,11 |
+| 102–103 | ~234 | 219 | 100 TC | ~26 | 0,11 |
 | 104–105 | ~283 | 311 | 121 TC | ~44 | 0,16 |
-| 106–107 | ~343 | 286 | 131 TC | ~53 | 0,15 |
+| 106–107 | ~343 | 289 | 132 TC | ~54 | 0,16 |
 | 108–109 | ~415 | 295 | 200 TC | ~114 | 0,27 |
-| 110–111 | ~502 | 424 | 250 TC | ~158 | 0,31 |
-| 112–113 | ~607 | 330 | 246 TC | ~154 | 0,25 |
-| 114–115 | ~735 | 303 | 301 TC | ~202 | 0,28 |
-| 116–117 | ~889 | 229 | 501 TC | ~378 | 0,43 |
-| 118–119 | ~1076 | 183 | 701 TC | ~554 | 0,52 |
-| 120–121 | ~1302 | 175 | 1351 TC | ~1126 | 0,87 |
+| 110–111 | ~502 | 421 | 250 TC | ~158 | 0,31 |
+| 112–113 | ~607 | 333 | 244 TC | ~152 | 0,25 |
+| 114–115 | ~735 | 300 | 301 TC | ~202 | 0,28 |
+| 116–117 | ~889 | 225 | 501 TC | ~378 | 0,43 |
+| 118–119 | ~1076 | 184 | 702 TC | ~555 | 0,52 |
+| 120–121 | ~1302 | 174 | 1301 TC | ~1082 | 0,83 |
 | 122–123 | ~1575 | 70 | 2036 TC | ~1729 | 1,10 |
 | 124–125 | ~1906 | 54 | 3060 TC | ~2631 | 1,38 |
 | 126–127 | ~2306 | 20 | 3628 TC | ~3131 | 1,36 |
@@ -220,7 +220,7 @@ Então subir de level é a renda, e um level 8 treinado é um extra passivo:
 - **Treine vários ao mesmo tempo.** Personagens da mesma conta podem treinar offline juntos, cada um com o seu login diário, e todos usam o premium da conta. Na conta que você já usa para subir personagens, eles não custam premium a mais.
 - **Espace as vendas.** Uma conta só pode ter um leilão por vez.
 - **Não continue treinando o level 100.** Nos levels 90 a 110, paladins com skill 105–114 foram vendidos por uma mediana de 200 TC (100 vendas), não mais que os 252 TC do skill 80–85, então centenas de dias de treino extra não compensam.
-- **Os preços de level baixo vêm de poucas vendas** (3–424 por skill), e são melhores na Oceania.
+- **Os preços de level baixo vêm de poucas vendas** (3–421 por skill), e são melhores na Oceania.
 
 ## Como os números são feitos
 - **A rota:** uma simulação dia a dia com o modelo do guia de paladin (o apêndice dele) no level e skill reais do personagem. XP × a stamina verde (+50%); skill só do treino offline, com as fórmulas da TibiaWiki (12 pontos de distance por minuto). O modelo de paladin ainda não foi conferido com hunts de paladin: o loot dele vem dos testes dos knights, então trate a rota como uma primeira estimativa.

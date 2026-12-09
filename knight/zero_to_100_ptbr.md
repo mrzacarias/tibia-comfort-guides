@@ -170,18 +170,18 @@ TC depois de taxas e equipamento = 0,88 × a mediana − a taxa de 50 TC (contan
 
 Se preferir ficar com o knight, o [Hunt confortável solo no 100+](comfort_solo_100_ptbr.md) continua a partir do level 100.
 
-Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (1059 vendas; grupos de mundo com 30 ou mais):
+Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (1042 vendas; grupos de mundo com 30 ou mais):
 
 | Tipo de mundo | Vendas | Preço vs a mediana |
 |---|---|---|
-| BattlEye verde | 836 | ×1,03 |
-| BattlEye amarelo | 223 | ×0,85 |
-| Optional PvP | 437 | ×1,06 |
-| Open PvP | 468 | ×1,00 |
-| Retro Open PvP | 142 | ×0,99 |
-| América do Norte | 267 | ×1,03 |
-| Europa | 439 | ×1,00 |
-| América do Sul | 349 | ×1,00 |
+| BattlEye verde | 823 | ×1,03 |
+| BattlEye amarelo | 219 | ×0,85 |
+| Optional PvP | 435 | ×1,05 |
+| Open PvP | 455 | ×1,00 |
+| Retro Open PvP | 140 | ×0,99 |
+| América do Norte | 266 | ×1,01 |
+| Europa | 431 | ×1,00 |
+| América do Sul | 341 | ×1,00 |
 
 **Crie o personagem em qualquer mundo com BattlEye verde (o tipo de mundo e a região mudam o preço em menos de 10%).** Nunca BattlEye amarelo. Anuncie o leilão por 2 a 4 dias, terminando numa terça ou quarta à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
 
@@ -191,14 +191,14 @@ Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do 
 | 2 | Stealth Ring + tarefas semanais | 26 | ~337 | ~389 | ~409 |
 | 2 | Ring + tarefas, Corym Mines sempre ocupada | 50 | ~329 | ~197 | ~204 |
 | 2 | Sem ring + tarefas semanais | 50 | ~435 | ~261 | ~268 |
-| 3 | Stealth Ring + tarefas semanais | 18 | ~429 | ~715 | ~753 |
+| 3 | Stealth Ring + tarefas semanais | 18 | ~429 | ~715 | ~752 |
 | 3 | Ring + tarefas, Corym Mines sempre ocupada | 36 | ~401 | ~334 | ~346 |
 | 3 | Sem ring + tarefas semanais | 36 | ~475 | ~396 | ~408 |
-| 5 | Stealth Ring + tarefas semanais | 14 | ~498 | ~1067 | ~1119 |
-| 5 | Ring + tarefas, Corym Mines sempre ocupada | 28 | ~566 | ~606 | ~625 |
+| 5 | Stealth Ring + tarefas semanais | 14 | ~498 | ~1067 | ~1118 |
+| 5 | Ring + tarefas, Corym Mines sempre ocupada | 28 | ~566 | ~606 | ~624 |
 | 5 | Sem ring + tarefas semanais | 28 | ~699 | ~749 | ~767 |
 
-TC por personagem = 0,88 × o preço mediano no level 100 (sword até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **715 TC por mês**, e uns 753 num mundo Optional PvP verde (×1,06).
+TC por personagem = 0,88 × o preço mediano no level 100 (sword até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **715 TC por mês**, e uns 752 num mundo Optional PvP verde (×1,06).
 
 Fora da conta:
 - **O tempo de premium.** Se você mantém premium só para isso, desconte.
@@ -213,19 +213,19 @@ Outra forma de fazer um personagem que vale a pena vender é deixar ele no level
 | Skill | Dias de treino offline | Vendas | Mediana | TC depois das taxas | TC por dia |
 |---|---|---|---|---|---|
 | 94–95 | ~146 | 52 | 75 TC | ~4 | 0,02 |
-| 96–97 | ~176 | 118 | 100 TC | ~26 | 0,14 |
-| 98–99 | ~213 | 182 | 104 TC | ~29 | 0,13 |
-| 100–101 | ~258 | 733 | 135 TC | ~56 | 0,22 |
-| 102–103 | ~312 | 384 | 160 TC | ~79 | 0,25 |
-| 104–105 | ~378 | 474 | 202 TC | ~115 | 0,30 |
-| 106–107 | ~457 | 416 | 211 TC | ~123 | 0,27 |
-| 108–109 | ~553 | 393 | 301 TC | ~202 | 0,37 |
-| 110–111 | ~669 | 578 | 452 TC | ~335 | 0,50 |
-| 112–113 | ~810 | 282 | 526 TC | ~400 | 0,49 |
-| 114–115 | ~980 | 310 | 851 TC | ~686 | 0,70 |
-| 116–117 | ~1185 | 142 | 1308 TC | ~1088 | 0,92 |
+| 96–97 | ~176 | 119 | 100 TC | ~26 | 0,14 |
+| 98–99 | ~213 | 181 | 103 TC | ~28 | 0,13 |
+| 100–101 | ~258 | 717 | 133 TC | ~55 | 0,21 |
+| 102–103 | ~312 | 381 | 161 TC | ~79 | 0,25 |
+| 104–105 | ~378 | 468 | 202 TC | ~115 | 0,30 |
+| 106–107 | ~457 | 414 | 211 TC | ~123 | 0,27 |
+| 108–109 | ~553 | 395 | 301 TC | ~202 | 0,37 |
+| 110–111 | ~669 | 573 | 451 TC | ~334 | 0,50 |
+| 112–113 | ~810 | 276 | 533 TC | ~407 | 0,50 |
+| 114–115 | ~980 | 308 | 851 TC | ~686 | 0,70 |
+| 116–117 | ~1185 | 145 | 1301 TC | ~1082 | 0,91 |
 | 118–119 | ~1434 | 119 | 2013 TC | ~1709 | 1,19 |
-| 120–121 | ~1735 | 113 | 3000 TC | ~2578 | 1,49 |
+| 120–121 | ~1735 | 114 | 2999 TC | ~2577 | 1,48 |
 | 122–123 | ~2100 | 30 | 3836 TC | ~3313 | 1,58 |
 | 124–125 | ~2541 | 12 | 9109 TC | ~7953 | 3,13 |
 
@@ -233,13 +233,13 @@ Os dias contam a partir de sword 16, com 12 horas por dia. TC depois das taxas =
 
 Lado a lado:
 - **Subir até o 100:** 18 dias e 54 horas de jogo, por uns 429 TC (a venda mais o gold que sobra). Uns 23,8 TC por dia.
-- **Um level 8 treinado até skill 110:** uns 669 dias de treino, por uns 335 TC. Isso dá 0,50 TC por dia, umas 48 vezes menos, mas pede só umas 11 horas de login no total.
+- **Um level 8 treinado até skill 110:** uns 669 dias de treino, por uns 334 TC. Isso dá 0,50 TC por dia, umas 48 vezes menos, mas pede só umas 11 horas de login no total.
 
 Então subir de level é a renda, e um level 8 treinado é um extra passivo:
 - **Treine vários ao mesmo tempo.** Personagens da mesma conta podem treinar offline juntos, cada um com o seu login diário, e todos usam o premium da conta. Na conta que você já usa para subir personagens, eles não custam premium a mais.
 - **Espace as vendas.** Uma conta só pode ter um leilão por vez.
-- **Não continue treinando o level 100.** Nos levels 90 a 110, knights com skill 100–109 foram vendidos por uma mediana de 201 TC (1057 vendas), não mais que os 302 TC do skill 76–81, então centenas de dias de treino extra não compensam.
-- **Os preços de level baixo vêm de poucas vendas** (12–733 por skill), e são melhores na América do Sul.
+- **Não continue treinando o level 100.** Nos levels 90 a 110, knights com skill 100–109 foram vendidos por uma mediana de 201 TC (1048 vendas), não mais que os 301 TC do skill 76–81, então centenas de dias de treino extra não compensam.
+- **Os preços de level baixo vêm de poucas vendas** (12–717 por skill), e são melhores na América do Sul.
 
 ## Como os números são feitos
 - **A rota:** uma simulação dia a dia com o modelo do guia de knight (o apêndice dele) no level e skill reais do personagem. XP × a stamina verde (+50%); skill só do treino offline, com as fórmulas da TibiaWiki.

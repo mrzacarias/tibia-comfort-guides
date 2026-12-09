@@ -53,7 +53,7 @@ The numbers are for the route's skill at each level. If Corym Mines were taken e
 | 60–80 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | yes | 31.5 h | ~91k | ~166k |
 | 80–100 | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | – | 31.5 h | ~147k | ~71k |
 
-That's level 100 on day 32 instead of 29, with magic level 53 (more days of training). It leaves 10.2M of gold instead of 10.9M, and makes less TC per month: about 330 against 381 (see "Profit").
+That's level 100 on day 32 instead of 29, with magic level 53 (more days of training). It leaves 10.2M of gold instead of 10.9M, and makes less TC per month: about 331 against 382 (see "Profit").
 
 ### Without invisibility
 The route is slower and loots less:
@@ -148,34 +148,34 @@ What sorcerers like this sold for (sold auctions on exiva.pro, levels within 10%
 
 The price doesn't grow from level 50 to about 85, then rises: about 2.4× the earlier median by level 100. **Sell right after level 100**, not on the way.
 
-How much the world changes the price: each sale's price compared with the median for its level and skill (201 sales; world groups with 30 or more):
+How much the world changes the price: each sale's price compared with the median for its level and skill (200 sales; world groups with 30 or more):
 
 | World type | Sales | Price vs the median |
 |---|---|---|
-| Green BattlEye | 154 | ×1.03 |
-| Yellow BattlEye | 47 | ×0.80 |
-| Open PvP | 102 | ×1.00 |
+| Green BattlEye | 154 | ×1.04 |
+| Yellow BattlEye | 46 | ×0.79 |
+| Open PvP | 101 | ×1.00 |
 | Optional PvP | 62 | ×1.00 |
 | North America | 52 | ×1.22 |
-| South America | 69 | ×1.00 |
-| Europe | 80 | ×0.90 |
+| South America | 69 | ×0.96 |
+| Europe | 79 | ×0.90 |
 
 **Create the character on a world with green BattlEye, ideally in North America (the world type changes the price by less than 10%).** Never yellow BattlEye. Also end the auction in the evening of the world's region, not in the hours just before server save, when prices are lowest.
 
 ## Profit
 | Hours a day | Plan | Days per character | TC per character | TC per month | On an Optional PvP, green world |
 |---|---|---|---|---|---|
-| 2 | Invisibility + weekly tasks | 42 | ~351 | ~251 | ~251 |
-| 2 | Invisible + tasks, Corym Mines always taken | 44 | ~324 | ~221 | ~221 |
-| 2 | No invisibility + weekly tasks | 52 | ~288 | ~166 | ~166 |
-| 3 | Invisibility + weekly tasks | 29 | ~368 | ~381 | ~381 |
-| 3 | Invisible + tasks, Corym Mines always taken | 32 | ~352 | ~330 | ~330 |
-| 3 | No invisibility + weekly tasks | 37 | ~304 | ~247 | ~247 |
-| 5 | Invisibility + weekly tasks | 21 | ~417 | ~595 | ~596 |
-| 5 | Invisible + tasks, Corym Mines always taken | 22 | ~379 | ~516 | ~517 |
-| 5 | No invisibility + weekly tasks | 27 | ~346 | ~384 | ~385 |
+| 2 | Invisibility + weekly tasks | 42 | ~352 | ~252 | ~252 |
+| 2 | Invisible + tasks, Corym Mines always taken | 44 | ~326 | ~222 | ~222 |
+| 2 | No invisibility + weekly tasks | 52 | ~289 | ~167 | ~167 |
+| 3 | Invisibility + weekly tasks | 29 | ~369 | ~382 | ~382 |
+| 3 | Invisible + tasks, Corym Mines always taken | 32 | ~353 | ~331 | ~331 |
+| 3 | No invisibility + weekly tasks | 37 | ~306 | ~248 | ~248 |
+| 5 | Invisibility + weekly tasks | 21 | ~418 | ~597 | ~598 |
+| 5 | Invisible + tasks, Corym Mines always taken | 22 | ~380 | ~518 | ~519 |
+| 5 | No invisibility + weekly tasks | 27 | ~347 | ~386 | ~386 |
 
-TC per character = 0.88 × the median price at level 100 (magic level within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **381 TC a month**, and about 381 on an Optional PvP, green world (×1.00).
+TC per character = 0.88 × the median price at level 100 (magic level within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **382 TC a month**, and about 382 on an Optional PvP, green world (×1.00).
 
 Not counted:
 - **Premium time.** If you keep premium only for this, subtract it.
@@ -196,28 +196,28 @@ Another way to make a character worth selling is to leave it at level 8 and only
 | 56–57 | ~161 | 7 | 57 TC | nothing | – |
 | 58–59 | ~195 | 11 | 57 TC | nothing | – |
 | 60–61 | ~236 | 33 | 57 TC | nothing | – |
-| 62–63 | ~285 | 20 | 66 TC | nothing | – |
-| 64–65 | ~346 | 32 | 57 TC | nothing | – |
+| 62–63 | ~285 | 19 | 66 TC | nothing | – |
+| 64–65 | ~346 | 29 | 57 TC | nothing | – |
 | 66–67 | ~418 | 26 | 58 TC | nothing | – |
-| 68–69 | ~506 | 28 | 59 TC | nothing | – |
-| 70–71 | ~613 | 70 | 100 TC | ~26 | 0.04 |
-| 72–73 | ~742 | 48 | 95 TC | ~21 | 0.03 |
-| 74–75 | ~898 | 54 | 64 TC | nothing | – |
-| 76–77 | ~1086 | 42 | 101 TC | ~26 | 0.02 |
+| 68–69 | ~506 | 25 | 58 TC | nothing | – |
+| 70–71 | ~613 | 68 | 100 TC | ~26 | 0.04 |
+| 72–73 | ~742 | 47 | 100 TC | ~26 | 0.03 |
+| 74–75 | ~898 | 51 | 66 TC | nothing | – |
+| 76–77 | ~1086 | 42 | 102 TC | ~27 | 0.02 |
 | 78–79 | ~1314 | 32 | 158 TC | ~76 | 0.06 |
-| 80–81 | ~1591 | 38 | 225 TC | ~136 | 0.09 |
+| 80–81 | ~1591 | 40 | 225 TC | ~136 | 0.09 |
 | 82–83 | ~1925 | 24 | 281 TC | ~185 | 0.10 |
-| 84–85 | ~2329 | 21 | 258 TC | ~165 | 0.07 |
+| 84–85 | ~2329 | 20 | 256 TC | ~162 | 0.07 |
 | 86–87 | ~2819 | 10 | 406 TC | ~294 | 0.10 |
 | 88–89 | ~3411 | 3 | 201 TC | ~114 | 0.03 |
 | 90–91 | ~4127 | 4 | 2112 TC | ~1796 | 0.44 |
 
 Days count from magic level 0, at 12 hours a day (30 mana a minute). TC after fees = 0.88 × the median − the 50 TC fee (counting 1 in 5 auctions not selling).
 
-Raising to 100 takes 29 days and 87 hours of play, for about 368 TC (the sale plus the gold left), about 12.7 TC per day. So for a sorcerer, raising is the income:
+Raising to 100 takes 29 days and 87 hours of play, for about 369 TC (the sale plus the gold left), about 12.7 TC per day. So for a sorcerer, raising is the income:
 - **Space out the sales.** An account can have only one auction at a time.
-- **Don't keep training the level 100.** At levels 90 to 110, sorcerers with magic level 70–79 sold for a median of 110 TC (100 sales), no more than the 224 TC of magic level 53–58, so hundreds of days of extra training don't pay.
-- **Low-level prices rest on few sales** (3–70 per skill), and they're best in Europe.
+- **Don't keep training the level 100.** At levels 90 to 110, sorcerers with magic level 70–79 sold for a median of 110 TC (100 sales), no more than the 226 TC of magic level 53–58, so hundreds of days of extra training don't pay.
+- **Low-level prices rest on few sales** (3–68 per skill), and they're best in Europe.
 
 ## How the numbers are made
 - **The route:** a day-by-day simulation with the sorcerer guide's model (its appendix) at the character's real level and skill. XP × green stamina (+50%); skill from offline training only, with TibiaWiki's formulas (30 mana a minute offline, plus the mana spent hunting). The sorcerer model hasn't been checked against sorcerer hunts yet: its loot comes from the knights' tests, so treat the route as a first estimate.

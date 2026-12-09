@@ -53,7 +53,7 @@ Os números são para o skill da rota em cada level. Se a Corym Mines estivesse 
 | 60–80 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | sim | 31,5 h | ~91k | ~166k |
 | 80–100 | [Forbidden Temple (Ankrahmun, -1 a -2)](https://tibiamaps.io/map#33315,32675,8:2) | – | 31,5 h | ~147k | ~71k |
 
-Isso dá level 100 no dia 32 em vez de 29, com magic level 53 (mais dias de treino). Sobra 10.2M de gold em vez de 10.9M, e rende menos TC por mês: uns 330 contra 381 (veja "Lucro").
+Isso dá level 100 no dia 32 em vez de 29, com magic level 53 (mais dias de treino). Sobra 10.2M de gold em vez de 10.9M, e rende menos TC por mês: uns 331 contra 382 (veja "Lucro").
 
 ### Sem invisibilidade
 A rota é mais lenta e dá menos loot:
@@ -148,34 +148,34 @@ Por quanto sorcerers assim foram vendidos (leilões vendidos no exiva.pro, level
 
 O preço não cresce do level 50 até uns 85, e depois sobe: umas 2,4 vezes a mediana de antes até o level 100. **Venda logo depois do level 100**, não no caminho.
 
-Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (201 vendas; grupos de mundo com 30 ou mais):
+Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do level e skill dela (200 vendas; grupos de mundo com 30 ou mais):
 
 | Tipo de mundo | Vendas | Preço vs a mediana |
 |---|---|---|
-| BattlEye verde | 154 | ×1,03 |
-| BattlEye amarelo | 47 | ×0,80 |
-| Open PvP | 102 | ×1,00 |
+| BattlEye verde | 154 | ×1,04 |
+| BattlEye amarelo | 46 | ×0,79 |
+| Open PvP | 101 | ×1,00 |
 | Optional PvP | 62 | ×1,00 |
 | América do Norte | 52 | ×1,22 |
-| América do Sul | 69 | ×1,00 |
-| Europa | 80 | ×0,90 |
+| América do Sul | 69 | ×0,96 |
+| Europa | 79 | ×0,90 |
 
 **Crie o personagem em um mundo com BattlEye verde, de preferência na América do Norte (o tipo de mundo muda o preço em menos de 10%).** Nunca BattlEye amarelo. Termine o leilão à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
 
 ## Lucro
 | Horas por dia | Plano | Dias por personagem | TC por personagem | TC por mês | Num mundo Optional PvP verde |
 |---|---|---|---|---|---|
-| 2 | Invisibilidade + tarefas semanais | 42 | ~351 | ~251 | ~251 |
-| 2 | Invisível + tarefas, Corym Mines sempre ocupada | 44 | ~324 | ~221 | ~221 |
-| 2 | Sem invisibilidade + tarefas semanais | 52 | ~288 | ~166 | ~166 |
-| 3 | Invisibilidade + tarefas semanais | 29 | ~368 | ~381 | ~381 |
-| 3 | Invisível + tarefas, Corym Mines sempre ocupada | 32 | ~352 | ~330 | ~330 |
-| 3 | Sem invisibilidade + tarefas semanais | 37 | ~304 | ~247 | ~247 |
-| 5 | Invisibilidade + tarefas semanais | 21 | ~417 | ~595 | ~596 |
-| 5 | Invisível + tarefas, Corym Mines sempre ocupada | 22 | ~379 | ~516 | ~517 |
-| 5 | Sem invisibilidade + tarefas semanais | 27 | ~346 | ~384 | ~385 |
+| 2 | Invisibilidade + tarefas semanais | 42 | ~352 | ~252 | ~252 |
+| 2 | Invisível + tarefas, Corym Mines sempre ocupada | 44 | ~326 | ~222 | ~222 |
+| 2 | Sem invisibilidade + tarefas semanais | 52 | ~289 | ~167 | ~167 |
+| 3 | Invisibilidade + tarefas semanais | 29 | ~369 | ~382 | ~382 |
+| 3 | Invisível + tarefas, Corym Mines sempre ocupada | 32 | ~353 | ~331 | ~331 |
+| 3 | Sem invisibilidade + tarefas semanais | 37 | ~306 | ~248 | ~248 |
+| 5 | Invisibilidade + tarefas semanais | 21 | ~418 | ~597 | ~598 |
+| 5 | Invisível + tarefas, Corym Mines sempre ocupada | 22 | ~380 | ~518 | ~519 |
+| 5 | Sem invisibilidade + tarefas semanais | 27 | ~347 | ~386 | ~386 |
 
-TC por personagem = 0,88 × o preço mediano no level 100 (magic level até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **381 TC por mês**, e uns 381 num mundo Optional PvP verde (×1,00).
+TC por personagem = 0,88 × o preço mediano no level 100 (magic level até 5 de diferença do da rota, porque ali o preço quase não muda com o skill) − a taxa de 50 TC (contando 1 em 5 leilões sem venda) + o gold que sobra, a 47.000 gold por Tibia Coin. Com 3 horas por dia isso dá uns **382 TC por mês**, e uns 382 num mundo Optional PvP verde (×1,00).
 
 Fora da conta:
 - **O tempo de premium.** Se você mantém premium só para isso, desconte.
@@ -196,28 +196,28 @@ Outra forma de fazer um personagem que vale a pena vender é deixar ele no level
 | 56–57 | ~161 | 7 | 57 TC | nada | – |
 | 58–59 | ~195 | 11 | 57 TC | nada | – |
 | 60–61 | ~236 | 33 | 57 TC | nada | – |
-| 62–63 | ~285 | 20 | 66 TC | nada | – |
-| 64–65 | ~346 | 32 | 57 TC | nada | – |
+| 62–63 | ~285 | 19 | 66 TC | nada | – |
+| 64–65 | ~346 | 29 | 57 TC | nada | – |
 | 66–67 | ~418 | 26 | 58 TC | nada | – |
-| 68–69 | ~506 | 28 | 59 TC | nada | – |
-| 70–71 | ~613 | 70 | 100 TC | ~26 | 0,04 |
-| 72–73 | ~742 | 48 | 95 TC | ~21 | 0,03 |
-| 74–75 | ~898 | 54 | 64 TC | nada | – |
-| 76–77 | ~1086 | 42 | 101 TC | ~26 | 0,02 |
+| 68–69 | ~506 | 25 | 58 TC | nada | – |
+| 70–71 | ~613 | 68 | 100 TC | ~26 | 0,04 |
+| 72–73 | ~742 | 47 | 100 TC | ~26 | 0,03 |
+| 74–75 | ~898 | 51 | 66 TC | nada | – |
+| 76–77 | ~1086 | 42 | 102 TC | ~27 | 0,02 |
 | 78–79 | ~1314 | 32 | 158 TC | ~76 | 0,06 |
-| 80–81 | ~1591 | 38 | 225 TC | ~136 | 0,09 |
+| 80–81 | ~1591 | 40 | 225 TC | ~136 | 0,09 |
 | 82–83 | ~1925 | 24 | 281 TC | ~185 | 0,10 |
-| 84–85 | ~2329 | 21 | 258 TC | ~165 | 0,07 |
+| 84–85 | ~2329 | 20 | 256 TC | ~162 | 0,07 |
 | 86–87 | ~2819 | 10 | 406 TC | ~294 | 0,10 |
 | 88–89 | ~3411 | 3 | 201 TC | ~114 | 0,03 |
 | 90–91 | ~4127 | 4 | 2112 TC | ~1796 | 0,44 |
 
 Os dias contam a partir de magic level 0, com 12 horas por dia (30 de mana por minuto). TC depois das taxas = 0,88 × a mediana − a taxa de 50 TC (contando 1 em 5 leilões sem venda).
 
-Subir até o 100 leva 29 dias e 87 horas de jogo, por uns 368 TC (a venda mais o gold que sobra), uns 12,7 TC por dia. Então, para um sorcerer, subir de level é a renda:
+Subir até o 100 leva 29 dias e 87 horas de jogo, por uns 369 TC (a venda mais o gold que sobra), uns 12,7 TC por dia. Então, para um sorcerer, subir de level é a renda:
 - **Espace as vendas.** Uma conta só pode ter um leilão por vez.
-- **Não continue treinando o level 100.** Nos levels 90 a 110, sorcerers com magic level 70–79 foram vendidos por uma mediana de 110 TC (100 vendas), não mais que os 224 TC do magic level 53–58, então centenas de dias de treino extra não compensam.
-- **Os preços de level baixo vêm de poucas vendas** (3–70 por skill), e são melhores na Europa.
+- **Não continue treinando o level 100.** Nos levels 90 a 110, sorcerers com magic level 70–79 foram vendidos por uma mediana de 110 TC (100 vendas), não mais que os 226 TC do magic level 53–58, então centenas de dias de treino extra não compensam.
+- **Os preços de level baixo vêm de poucas vendas** (3–68 por skill), e são melhores na Europa.
 
 ## Como os números são feitos
 - **A rota:** uma simulação dia a dia com o modelo do guia de sorcerer (o apêndice dele) no level e skill reais do personagem. XP × a stamina verde (+50%); skill só do treino offline, com as fórmulas da TibiaWiki (30 de mana por minuto offline, mais a mana gasta caçando). O modelo de sorcerer ainda não foi conferido com hunts de sorcerer: o loot dele vem dos testes dos knights, então trate a rota como uma primeira estimativa.
