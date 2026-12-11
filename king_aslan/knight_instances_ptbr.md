@@ -3,7 +3,7 @@
 O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas**: cópias privadas de hunts reais, um menu por faixa de level. Ninguém divide o respawn com você. Este guia estima quanto um knight solo faz em cada uma, de 50 em 50 levels, com o mesmo modelo dos [guias públicos de knight](../README.md), calibrado com uma hunt testada (veja Hunts testadas). Mais hunts testadas deixam os números melhores.
 
 ## Resumo
-- Melhor Raw XP por hora entre as instâncias que o knight típico aguenta com segurança: 50: 459k (Stonerefiner); 100: 1,38M (Ravenous Lava Lurker); 150: 1,61M (Hero Fortress); 200: 1,80M (Hero Fortress); 250: 3,04M (Asura Mirror); 300: 3,43M (Asura Mirror); 400: 4,10M (Winter Court); 500: 5,87M (Winter Court); 600: 6,12M (Winter Court); 800: 7,03M (Nagas); 1000: 7,73M (Nagas).
+- Melhor Raw XP por hora entre as instâncias que o knight típico aguenta com segurança: 50: 459k (Stonerefiner); 100: 1,38M (Ravenous Lava Lurker); 150: 1,61M (Hero Fortress); 200: 1,80M (Hero Fortress); 250: 2,88M (Asura Mirror); 300: 3,35M (Asura Mirror); 400: 4,10M (Winter Court); 500: 5,87M (Winter Court); 600: 6,12M (Winter Court); 800: 7,03M (Nagas); 1000: 7,73M (Nagas).
 - **Perigo:** algumas instâncias batem mais forte do que o knight típico da faixa aguenta. Elas continuam nas tabelas, marcadas como **Difícil** ou **Mortal**: um set melhor, imbuements de proteção, mais levels ou um time resolvem.
 - **O macro que os números usam** (o macro helper do King Aslan):
   - Dois ou mais monstros: `exori gran` > `exori scu` > `exori mas`. Abaixo do level 90 (sem `exori gran` ainda) o `exori` entra no lugar. Num A/B testado no level 300 (instância de Heroes), o `exori mas` no terceiro slot matou 11% mais rápido que o `exori min`.
@@ -19,7 +19,7 @@ O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas*
 - **A instância** é modelada como a hunt real que ela copia: monstros e spawns do mapa open-source do Canary, com link no tibiamaps.io em cada nome. A cópia do King Aslan pode ter só uma parte dela; as Notas dizem os monstros principais, então confira no jogo.
 - **O personagem** é o knight típico dos guias públicos: o equipamento e a curva de skill deles abaixo do level 500, e a partir do 500 um knight 500+ comprado, com espada elemental escolhida para os monstros. Kit: Basic Vampirism e dois Basic Voids (capacete e arma). Roda do Destino: augment do Groundshaker (cooldown do `exori mas` de 8 para 6 segundos) a partir do 100, Combat Mastery a partir do 300.
 - **Puxadas:** cada instância é testada com puxadas de 1 (o grupo de cada spawn) até 8 monstros pela rota dos spawns, com o respawn nos tempos de spawn do próprio Canary (o King Aslan roda em Canary; ainda não medido). A tabela mostra a puxada com mais XP que continua segura; quando nenhuma é segura, as mais seguras (até 10 pontos acima do menor perigo). **Box** é a média de monstros por puxada que você realmente consegue.
-- **Perigo** é o quanto a sua vida cai na pior rodada que aparece mais ou menos uma vez em 1.000 rodadas (uns 30 minutos de luta) na puxada do percentil 90: cada golpe sorteado do jeito que o servidor sorteia (a maioria cai no meio da faixa; o golpe máximo de um monstro é raro), os golpes da rodada espalhados pelos 2 segundos dela e a sua cura regular mais forte (`exura ico`) uma vez por segundo; as potions não entram, então são margem extra. É uma parte da sua vida. **Seguro** é até 40%, **Difícil** até 80%, **Mortal** acima disso.
+- **Perigo** é o quanto a sua vida cai na pior rodada que aparece mais ou menos uma vez em 1.000 rodadas (uns 30 minutos de luta) na puxada do percentil 90: cada golpe sorteado do jeito que o servidor sorteia (a maioria cai no meio da faixa; o golpe máximo de um monstro é raro), os golpes da rodada espalhados pelos 2 segundos dela e a sua cura regular mais forte (`exura ico`) uma vez por segundo; as potions não entram, então são margem extra. Onde um terço ou mais dos monstros te paralisam (asuras, furies e outros), o Perigo usa a pior puxada, mais um monstro chegando e nenhuma cura no meio: paralisado, você não consegue recuar nem sair dos beams. É uma parte da sua vida. **Seguro** é até 40%, **Difícil** até 80%, **Mortal** acima disso.
 - Cada faixa mostra as instâncias sugeridas a partir do level dela, mais as 5 melhores Seguras ou Difíceis sugeridas para levels menores (o level do menu é um mínimo sugerido, não um limite), todas no primeiro level da faixa. No fim da faixa o seu personagem está mais forte.
 - **A partir do level 400 os números são pessimistas.** O knight típico não tem nenhuma das defesas de fim de jogo (perks de defesa da Roda do Destino, equipamento com tier da Forja, imbuements de proteção, gems completas), então leva muito mais dano que um personagem real e paga isso em potions. Compare as instâncias entre si em vez de confiar no ouro.
 
@@ -44,10 +44,10 @@ Melhor XP segura: Stonerefiner (459k). Melhor lucro seguro: Stonerefiner (222k).
 | Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (36%) | 459k | 330k | 108k | 222k | 3,3 | Stonerefiner 100% |
-| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (39%) | 439k | 225k | 182k | 43k | 2,6 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (27%) | 429k | 0 | 131k | -131k | 1 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki) |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (23%) | 240k | 73k | 80k | -7k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Difícil (68%) | 638k | 336k | 403k | -67k | 3,5 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18%; mais lucro um grupo por vez: -39k/h |
+| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Difícil (75%) | 461k | 236k | 183k | 53k | 3,0 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Mortal (380%) | 1,13M | 699k | 1,26M | -558k | 4,3 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28%; mais lucro um grupo por vez: -496k/h |
 
 Sem números aqui: Gazer Spectre.
@@ -61,7 +61,7 @@ Melhor XP segura: Ravenous Lava Lurker (1,38M). Melhor lucro seguro: Hero Fortre
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (19%) | 1,38M | 0 | 574k | -574k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -72k/h |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (38%) | 1,37M | 721k | 365k | 356k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (15%) | 625k | 449k | 113k | 336k | 3,3 | Stonerefiner 100% |
-| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (28%) | 620k | 318k | 166k | 152k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
+| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (35%) | 594k | 304k | 187k | 117k | 3,0 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (9%) | 301k | 92k | 82k | 9k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Mortal (183%) | 2,13M | 1,32M | 1,21M | 106k | 4,3 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28% |
 
@@ -75,7 +75,7 @@ Melhor XP segura: Hero Fortress (1,61M). Melhor lucro seguro: Hero Fortress (528
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (23%) | 1,61M | 851k | 323k | 528k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (26%) | 1,10M | 536k | 268k | 268k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
-| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (17%) | 704k | 360k | 145k | 215k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
+| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (27%) | 704k | 360k | 145k | 215k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (9%) | 702k | 505k | 103k | 402k | 3,3 | Stonerefiner 100% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (11%) | 487k | 0 | 109k | -109k | 1,9 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -35k/h |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (5%) | 340k | 104k | 77k | 26k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
@@ -93,7 +93,7 @@ Melhor XP segura: Hero Fortress (1,80M). Melhor lucro seguro: Hero Fortress (647
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (16%) | 1,80M | 950k | 303k | 647k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (19%) | 1,23M | 600k | 261k | 339k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (6%) | 844k | 607k | 92k | 514k | 3,3 | Stonerefiner 100% |
-| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (12%) | 819k | 419k | 132k | 287k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
+| [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (20%) | 819k | 419k | 132k | 287k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (8%) | 552k | 0 | 93k | -93k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -20k/h |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (3%) | 393k | 120k | 71k | 49k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Difícil (44%) | 1,96M | 1,47M | 704k | 766k | 3,1 | Werelion 51%, Werelioness 49% |
@@ -103,25 +103,25 @@ Sem números aqui: Burster Spectre.
 
 ## Levels 250–300
 
-Melhor XP segura: Asura Mirror (3,04M). Melhor lucro seguro: Iksupan (996k).
+Melhor XP segura: Asura Mirror (2,88M). Melhor lucro seguro: Iksupan (996k).
 
 | Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (34%) | 3,04M | 1,28M | 679k | 603k | 3,5 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (39%) | 2,88M | 1,20M | 630k | 569k | 2,9 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Seguro (35%) | 2,06M | 1,54M | 663k | 876k | 3,1 | Werelion 51%, Werelioness 49% |
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (37%) | 2,00M | 1,30M | 872k | 430k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (13%) | 1,84M | 969k | 284k | 686k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
-| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (37%) | 1,79M | 1,14M | 447k | 694k | 1,7 | Fury 100% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (38%) | 1,76M | 1,06M | 885k | 172k | 2,2 | **mais de uma potion por segundo: não dá para caçar assim**; Undead Dragon 27%, Nightmare 20%, Dark Torturer 17%; mais lucro um grupo por vez: 207k/h |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (16%) | 1,71M | 1,33M | 338k | 996k | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (37%) | 1,41M | 475k | 660k | -185k | 1,4 | Sphinx 56%, Crypt Warden 44% |
 | [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (15%) | 1,25M | 611k | 246k | 365k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (37%) | 1,10M | 716k | 352k | 364k | 1,6 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (79%) | 3,40M | 2,10M | 1,17M | 929k | 5,6 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28% |
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Difícil (58%) | 3,32M | 1,64M | 1,42M | 220k | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Difícil (74%) | 3,24M | 1,97M | 1,47M | 499k | 4,0 | **mais de uma potion por segundo: não dá para caçar assim**; Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15%; mais lucro com puxadas de até 3: 601k/h |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Difícil (47%) | 2,63M | 1,31M | 1,11M | 194k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
 | [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Difícil (77%) | 1,88M | 843k | 1,57M | -728k | 2,6 | **mais de uma potion por segundo: não dá para caçar assim**; Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20%; mais lucro um grupo por vez: -339k/h |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Difícil (52%) | 1,82M | 874k | 1,41M | -538k | 2,0 | **mais de uma potion por segundo: não dá para caçar assim**; Adult Goanna 32%, Young Goanna 24%, Manticore 22%; mais lucro um grupo por vez: -157k/h |
+| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (51%) | 1,79M | 1,14M | 447k | 694k | 1,7 | Fury 100% |
 | [Flimsy](https://tibiamaps.io/map#33494,31433,8:2) | 250 | Difícil (75%) | 1,58M | 801k | 2,21M | -1,41M | 2,7 | **mais de uma potion por segundo: não dá para caçar assim**; Flimsy Lost Soul 59%, Mean Lost Soul 41%; recebe 48% do dano físico: uma arma elemental ajuda; mais lucro um grupo por vez: -669k/h |
 | [Ripper Spectre](https://tibiamaps.io/map#32712,32242,10:2) | 150 | Difícil (51%) | 1,23M | 663k | 1,09M | -431k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Ripper Spectre 59%, Arachnophobica 41%; mais lucro um grupo por vez: -223k/h |
 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 250 | Difícil (54%) | 73k | 37k | 1,42M | -1,39M | 2,0 | **mais de uma potion por segundo: não dá para caçar assim**; Ripper Spectre 35%, Gazer Spectre 31%, Arachnophobica 27%; recebe 43% do dano físico: uma arma elemental ajuda; mais lucro com puxadas de até 2: -1,34M/h |
@@ -129,17 +129,16 @@ Melhor XP segura: Asura Mirror (3,04M). Melhor lucro seguro: Iksupan (996k).
 
 ## Levels 300–350
 
-Melhor XP segura: Asura Mirror (3,43M). Melhor lucro seguro: Iksupan (1,09M).
+Melhor XP segura: Asura Mirror (3,35M). Melhor lucro seguro: Iksupan (1,09M).
 
 | Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (36%) | 3,43M | 1,45M | 642k | 806k | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (40%) | 3,35M | 1,39M | 615k | 780k | 3,4 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (39%) | 2,88M | 1,43M | 1,05M | 382k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (30%) | 2,22M | 1,44M | 812k | 633k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (40%) | 2,22M | 1,44M | 812k | 633k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Seguro (29%) | 2,17M | 1,63M | 596k | 1,03M | 3,1 | Werelion 51%, Werelioness 49% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (36%) | 2,05M | 1,23M | 902k | 324k | 2,4 | **mais de uma potion por segundo: não dá para caçar assim**; Undead Dragon 27%, Nightmare 20%, Dark Torturer 17%; mais lucro um grupo por vez: 350k/h |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (11%) | 1,96M | 1,03M | 257k | 775k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
-| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (31%) | 1,92M | 1,23M | 398k | 831k | 1,7 | Fury 100% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (13%) | 1,79M | 1,39M | 305k | 1,09M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (31%) | 1,57M | 529k | 619k | -90k | 1,4 | Sphinx 56%, Crypt Warden 44% |
 | [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (12%) | 1,29M | 628k | 217k | 411k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
@@ -148,6 +147,7 @@ Melhor XP segura: Asura Mirror (3,43M). Melhor lucro seguro: Iksupan (1,09M).
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Difícil (48%) | 3,64M | 1,80M | 1,36M | 446k | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (65%) | 3,57M | 2,21M | 1,08M | 1,13M | 5,6 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28% |
 | [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Difícil (64%) | 2,10M | 940k | 1,52M | -583k | 2,6 | **mais de uma potion por segundo: não dá para caçar assim**; Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20%; mais lucro um grupo por vez: -247k/h |
+| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (43%) | 1,92M | 1,23M | 398k | 831k | 1,7 | Fury 100% |
 | [Flimsy](https://tibiamaps.io/map#33494,31433,8:2) | 250 | Difícil (62%) | 1,75M | 886k | 2,15M | -1,27M | 2,7 | **mais de uma potion por segundo: não dá para caçar assim**; Flimsy Lost Soul 59%, Mean Lost Soul 41%; recebe 48% do dano físico: uma arma elemental ajuda; mais lucro um grupo por vez: -588k/h |
 | [Ripper Spectre](https://tibiamaps.io/map#32712,32242,10:2) | 150 | Difícil (42%) | 1,38M | 743k | 1,06M | -313k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Ripper Spectre 59%, Arachnophobica 41%; mais lucro um grupo por vez: -147k/h |
 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 250 | Difícil (53%) | 83k | 41k | 918k | -877k | 2,8 | **mais de uma potion por segundo: não dá para caçar assim**; Gazer Spectre 42%, Ripper Spectre 26%, Arachnophobica 20%; recebe 33% do dano físico: uma arma elemental ajuda; mais lucro um grupo por vez: -329k/h |
@@ -160,14 +160,14 @@ Melhor XP segura: Winter Court (3,85M). Melhor lucro seguro: Iksupan (1,24M).
 | Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (39%) | 3,85M | 1,91M | 1,32M | 587k | 4,3 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (31%) | 3,66M | 1,54M | 625k | 920k | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (38%) | 3,68M | 1,53M | 612k | 921k | 4,1 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (38%) | 3,40M | 1,69M | 1,15M | 541k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (36%) | 2,69M | 905k | 1,21M | -304k | 2,0 | **mais de uma potion por segundo: não dá para caçar assim**; Sphinx 56%, Crypt Warden 44%; mais lucro um grupo por vez: -28k/h |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Seguro (39%) | 2,47M | 1,85M | 617k | 1,23M | 3,5 | Werelion 51%, Werelioness 49% |
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (26%) | 2,42M | 1,57M | 799k | 776k | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (35%) | 2,42M | 1,57M | 799k | 776k | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (30%) | 2,23M | 1,34M | 891k | 445k | 2,4 | **mais de uma potion por segundo: não dá para caçar assim**; Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Seguro (37%) | 2,18M | 1,04M | 1,33M | -282k | 2,0 | **mais de uma potion por segundo: não dá para caçar assim**; Adult Goanna 32%, Young Goanna 24%, Manticore 22%; mais lucro um grupo por vez: 16k/h |
-| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (26%) | 2,14M | 1,36M | 404k | 961k | 1,7 | Fury 100% |
+| [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Seguro (37%) | 2,14M | 1,36M | 404k | 961k | 1,7 | Fury 100% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (9%) | 2,11M | 1,11M | 256k | 859k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (11%) | 1,99M | 1,55M | 307k | 1,24M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Ripper Spectre](https://tibiamaps.io/map#32712,32242,10:2) | 150 | Seguro (36%) | 1,49M | 803k | 1,04M | -241k | 2,9 | **mais de uma potion por segundo: não dá para caçar assim**; Ripper Spectre 59%, Arachnophobica 41%; mais lucro um grupo por vez: -96k/h |
@@ -186,10 +186,9 @@ Melhor XP segura: Winter Court (4,10M). Melhor lucro seguro: Were Lions (1,35M).
 | Instância | A partir do level | Perigo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (36%) | 4,10M | 2,03M | 1,31M | 720k | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (27%) | 3,82M | 1,62M | 594k | 1,02M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (36%) | 3,92M | 1,63M | 592k | 1,04M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (37%) | 3,20M | 1,53M | 1,25M | 278k | 3,2 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (36%) | 3,05M | 1,53M | 1,07M | 461k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (33%) | 2,85M | 1,72M | 1,21M | 507k | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (40%) | 2,52M | 1,52M | 975k | 549k | 2,5 | **mais de uma potion por segundo: não dá para caçar assim**; Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (38%) | 2,45M | 1,67M | 1,51M | 163k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7%; mais lucro um grupo por vez: 246k/h |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (40%) | 2,43M | 1,36M | 1,37M | -17k | 2,2 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26%; mais lucro um grupo por vez: 152k/h |
@@ -200,6 +199,7 @@ Melhor XP segura: Winter Court (4,10M). Melhor lucro seguro: Were Lions (1,35M).
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Difícil (50%) | 4,11M | 2,50M | 1,54M | 964k | 4,6 | **mais de uma potion por segundo: não dá para caçar assim**; Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15%; mais lucro com puxadas de até 3: 1,16M/h |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (49%) | 3,95M | 2,44M | 1,02M | 1,43M | 5,6 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28% |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (54%) | 3,83M | 2,27M | 1,51M | 760k | 3,3 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (51%) | 2,85M | 1,72M | 1,21M | 507k | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (65%) | 2,56M | 1,46M | 2,61M | -1,14M | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: -516k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (49%) | 2,54M | 1,56M | 1,54M | 18k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13%; mais lucro um grupo por vez: 101k/h |
 
@@ -213,11 +213,10 @@ Melhor XP segura: Winter Court (5,08M). Melhor lucro seguro: Were Lions (1,44M).
 |---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (40%) | 5,08M | 2,51M | 1,53M | 984k | 5,6 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (40%) | 4,10M | 2,50M | 1,31M | 1,19M | 4,0 | **mais de uma potion por segundo: não dá para caçar assim**; Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15%; mais lucro com puxadas de até 3: 1,27M/h |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (32%) | 4,01M | 1,67M | 552k | 1,12M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (40%) | 3,93M | 1,97M | 1,32M | 653k | 4,8 | **mais de uma potion por segundo: não dá para caçar assim**; Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (24%) | 3,93M | 1,66M | 556k | 1,10M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (39%) | 3,69M | 1,76M | 1,36M | 397k | 3,8 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Seguro (29%) | 3,66M | 1,82M | 1,07M | 747k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (36%) | 3,40M | 2,06M | 1,37M | 684k | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (39%) | 2,90M | 1,62M | 1,58M | 32k | 2,8 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26%; mais lucro um grupo por vez: 212k/h |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (36%) | 2,63M | 1,59M | 947k | 640k | 2,5 | **mais de uma potion por segundo: não dá para caçar assim**; Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (34%) | 2,53M | 1,73M | 1,46M | 263k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7%; mais lucro um grupo por vez: 307k/h |
@@ -227,6 +226,7 @@ Melhor XP segura: Winter Court (5,08M). Melhor lucro seguro: Were Lions (1,44M).
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (40%) | 1,77M | 1,09M | 917k | 171k | 2,1 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (67%) | 5,48M | 2,19M | 2,53M | -341k | 6,2 | **mais de uma potion por segundo: não dá para caçar assim**; Naga Warrior 45%, Makara 33%, Naga Archer 22%; mais lucro um grupo por vez: -257k/h |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (47%) | 3,96M | 2,35M | 1,47M | 881k | 3,3 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (45%) | 2,95M | 1,79M | 1,18M | 607k | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (57%) | 2,69M | 1,54M | 2,58M | -1,04M | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: -457k/h |
 
 Sem números aqui: Pumin Seal, Undead Seal.
@@ -242,11 +242,11 @@ Melhor XP segura: Winter Court (5,87M). Melhor lucro seguro: Were Hyenas (1,95M)
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (32%) | 4,73M | 2,37M | 1,09M | 1,29M | 5,1 | **mais de uma potion por segundo: não dá para caçar assim**; Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (33%) | 4,54M | 2,16M | 1,17M | 993k | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (39%) | 4,52M | 2,68M | 1,24M | 1,44M | 3,3 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (25%) | 4,43M | 1,85M | 380k | 1,47M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (36%) | 4,34M | 2,68M | 732k | 1,95M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (18%) | 4,32M | 1,82M | 378k | 1,45M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (40%) | 4,13M | 2,38M | 1,64M | 742k | 2,8 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (35%) | 4,06M | 2,45M | 1,15M | 1,30M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (33%) | 3,57M | 1,99M | 1,43M | 561k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (35%) | 3,41M | 2,06M | 945k | 1,12M | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (40%) | 3,28M | 2,02M | 1,30M | 719k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
 | [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (31%) | 3,15M | 2,15M | 1,23M | 919k | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (27%) | 3,10M | 1,87M | 752k | 1,12M | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
@@ -268,11 +268,11 @@ Melhor XP segura: Winter Court (5,99M). Melhor lucro seguro: Were Hyenas (2,03M)
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (29%) | 4,86M | 2,44M | 1,05M | 1,38M | 5,1 | **mais de uma potion por segundo: não dá para caçar assim**; Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (30%) | 4,67M | 2,23M | 1,14M | 1,08M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (35%) | 4,63M | 2,75M | 1,21M | 1,54M | 3,3 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (23%) | 4,57M | 1,90M | 352k | 1,55M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (38%) | 4,44M | 2,56M | 1,68M | 872k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (16%) | 4,40M | 1,86M | 353k | 1,51M | 4,3 | Dawnfire Asura 37%, Midnight Asura 28%, Hellspawn 26% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (33%) | 4,39M | 2,72M | 688k | 2,03M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (32%) | 4,14M | 2,50M | 1,11M | 1,39M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (38%) | 3,79M | 2,11M | 1,47M | 643k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (32%) | 3,49M | 2,11M | 911k | 1,20M | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Seguro (38%) | 3,37M | 1,93M | 2,04M | -119k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: 91k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (36%) | 3,35M | 2,06M | 1,26M | 803k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
 | [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (28%) | 3,24M | 2,21M | 1,20M | 1,01M | 3,4 | **mais de uma potion por segundo: não dá para caçar assim**; Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
@@ -294,10 +294,10 @@ Melhor XP segura: Winter Court (6,12M). Melhor lucro seguro: Were Hyenas (2,12M)
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (26%) | 4,96M | 2,49M | 1,02M | 1,47M | 5,1 | **mais de uma potion por segundo: não dá para caçar assim**; Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (28%) | 4,78M | 2,28M | 1,11M | 1,17M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (32%) | 4,75M | 2,82M | 1,18M | 1,64M | 3,3 | **mais de uma potion por segundo: não dá para caçar assim**; True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (21%) | 4,57M | 1,90M | 336k | 1,57M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (28%) | 4,56M | 1,54M | 1,20M | 341k | 3,0 | **mais de uma potion por segundo: não dá para caçar assim**; Sphinx 56%, Crypt Warden 44%; mais lucro um grupo por vez: 445k/h |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (35%) | 4,56M | 2,63M | 1,65M | 973k | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (30%) | 4,48M | 2,77M | 650k | 2,12M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (29%) | 4,27M | 2,58M | 1,09M | 1,49M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (38%) | 4,27M | 2,58M | 1,09M | 1,49M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (35%) | 3,89M | 2,17M | 1,44M | 732k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Seguro (40%) | 3,56M | 2,03M | 2,09M | -60k | 3,8 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: 153k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (33%) | 3,46M | 2,13M | 1,24M | 891k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
@@ -321,9 +321,9 @@ Melhor XP segura: Winter Court (6,27M). Melhor lucro seguro: Were Hyenas (2,22M)
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (26%) | 5,08M | 3,09M | 1,06M | 2,04M | 4,6 | **mais de uma potion por segundo: não dá para caçar assim**; Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15%; mais lucro com puxadas de até 3: 2,13M/h |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (25%) | 4,90M | 2,34M | 1,08M | 1,26M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (32%) | 4,69M | 2,70M | 1,62M | 1,08M | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (19%) | 4,66M | 1,94M | 321k | 1,62M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (26%) | 4,61M | 1,55M | 1,15M | 408k | 3,0 | **mais de uma potion por segundo: não dá para caçar assim**; Sphinx 56%, Crypt Warden 44%; mais lucro um grupo por vez: 496k/h |
-| [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (28%) | 4,57M | 2,83M | 611k | 2,22M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (27%) | 4,40M | 2,66M | 1,06M | 1,60M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (35%) | 4,40M | 2,66M | 1,06M | 1,60M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (32%) | 3,99M | 2,22M | 1,40M | 820k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Seguro (37%) | 3,68M | 2,10M | 2,06M | 41k | 3,8 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: 219k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (30%) | 3,52M | 2,17M | 1,19M | 975k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
@@ -349,8 +349,8 @@ Melhor XP segura: Nagas (6,75M). Melhor lucro seguro: Were Hyenas (2,32M).
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (24%) | 5,01M | 2,39M | 1,05M | 1,34M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (30%) | 4,83M | 2,78M | 1,59M | 1,19M | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (24%) | 4,72M | 1,59M | 1,11M | 480k | 3,0 | **mais de uma potion por segundo: não dá para caçar assim**; Sphinx 56%, Crypt Warden 44%; mais lucro um grupo por vez: 543k/h |
-| [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (26%) | 4,67M | 2,89M | 575k | 2,32M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (25%) | 4,46M | 2,70M | 1,02M | 1,68M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (18%) | 4,70M | 1,96M | 312k | 1,65M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (33%) | 4,46M | 2,70M | 1,02M | 1,68M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (29%) | 4,09M | 2,28M | 1,37M | 908k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Seguro (34%) | 3,78M | 2,16M | 2,02M | 135k | 3,8 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: 280k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (28%) | 3,64M | 2,24M | 1,17M | 1,07M | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
@@ -375,8 +375,8 @@ Melhor XP segura: Nagas (6,89M). Melhor lucro seguro: Were Hyenas (2,39M).
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (22%) | 5,13M | 2,45M | 1,01M | 1,43M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Seguro (28%) | 4,97M | 2,86M | 1,57M | 1,30M | 3,1 | **mais de uma potion por segundo: não dá para caçar assim**; Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Seguro (22%) | 4,83M | 1,63M | 1,08M | 554k | 3,0 | **mais de uma potion por segundo: não dá para caçar assim**; Sphinx 56%, Crypt Warden 44%; mais lucro um grupo por vez: 584k/h |
-| [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (24%) | 4,73M | 2,92M | 533k | 2,39M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
-| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (23%) | 4,60M | 2,78M | 995k | 1,79M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
+| [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (17%) | 4,83M | 2,01M | 298k | 1,71M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
+| [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (30%) | 4,60M | 2,78M | 995k | 1,79M | 4,7 | **mais de uma potion por segundo: não dá para caçar assim**; Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Seguro (27%) | 4,17M | 2,33M | 1,33M | 993k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Seguro (32%) | 3,89M | 2,22M | 1,99M | 233k | 3,8 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 40%, Juggernaut 35%, Hellflayer 25%; mais lucro um grupo por vez: 344k/h |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Seguro (26%) | 3,70M | 2,28M | 1,13M | 1,15M | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
