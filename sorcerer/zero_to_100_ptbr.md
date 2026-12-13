@@ -190,22 +190,22 @@ Outra forma de fazer um personagem que vale a pena vender é deixar ele no level
 | Skill | Dias de treino offline | Vendas | Mediana | TC depois das taxas | TC por dia |
 |---|---|---|---|---|---|
 | 46–47 | ~62 | 4 | 57 TC | nada | – |
-| 50–51 | ~90 | 5 | 57 TC | nada | – |
+| 50–51 | ~90 | 4 | 57 TC | nada | – |
 | 52–53 | ~110 | 8 | 57 TC | nada | – |
 | 54–55 | ~133 | 6 | 88 TC | ~15 | 0,12 |
 | 56–57 | ~161 | 7 | 57 TC | nada | – |
 | 58–59 | ~195 | 11 | 57 TC | nada | – |
-| 60–61 | ~236 | 33 | 57 TC | nada | – |
-| 62–63 | ~285 | 19 | 66 TC | nada | – |
-| 64–65 | ~346 | 29 | 57 TC | nada | – |
+| 60–61 | ~236 | 34 | 57 TC | nada | – |
+| 62–63 | ~285 | 20 | 66 TC | nada | – |
+| 64–65 | ~346 | 27 | 57 TC | nada | – |
 | 66–67 | ~418 | 26 | 58 TC | nada | – |
 | 68–69 | ~506 | 25 | 58 TC | nada | – |
-| 70–71 | ~613 | 68 | 100 TC | ~26 | 0,04 |
+| 70–71 | ~613 | 66 | 100 TC | ~26 | 0,04 |
 | 72–73 | ~742 | 47 | 100 TC | ~26 | 0,03 |
 | 74–75 | ~898 | 51 | 66 TC | nada | – |
 | 76–77 | ~1086 | 42 | 102 TC | ~27 | 0,02 |
-| 78–79 | ~1314 | 32 | 158 TC | ~76 | 0,06 |
-| 80–81 | ~1591 | 40 | 225 TC | ~136 | 0,09 |
+| 78–79 | ~1314 | 31 | 165 TC | ~83 | 0,06 |
+| 80–81 | ~1591 | 41 | 228 TC | ~138 | 0,09 |
 | 82–83 | ~1925 | 24 | 281 TC | ~185 | 0,10 |
 | 84–85 | ~2329 | 20 | 256 TC | ~162 | 0,07 |
 | 86–87 | ~2819 | 10 | 406 TC | ~294 | 0,10 |
@@ -217,7 +217,7 @@ Os dias contam a partir de magic level 0, com 12 horas por dia (30 de mana por m
 Subir até o 100 leva 29 dias e 87 horas de jogo, por uns 369 TC (a venda mais o gold que sobra), uns 12,7 TC por dia. Então, para um sorcerer, subir de level é a renda:
 - **Espace as vendas.** Uma conta só pode ter um leilão por vez.
 - **Não continue treinando o level 100.** Nos levels 90 a 110, sorcerers com magic level 70–79 foram vendidos por uma mediana de 110 TC (100 vendas), não mais que os 226 TC do magic level 53–58, então centenas de dias de treino extra não compensam.
-- **Os preços de level baixo vêm de poucas vendas** (3–68 por skill), e são melhores na Europa.
+- **Os preços de level baixo vêm de poucas vendas** (3–66 por skill), e são melhores na Europa.
 
 ## Como os números são feitos
 - **A rota:** uma simulação dia a dia com o modelo do guia de sorcerer (o apêndice dele) no level e skill reais do personagem. XP × a stamina verde (+50%); skill só do treino offline, com as fórmulas da TibiaWiki (30 de mana por minuto offline, mais a mana gasta caçando). O modelo de sorcerer ainda não foi conferido com hunts de sorcerer: o loot dele vem dos testes dos knights, então trate a rota como uma primeira estimativa.

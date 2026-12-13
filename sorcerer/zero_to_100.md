@@ -190,22 +190,22 @@ Another way to make a character worth selling is to leave it at level 8 and only
 | Skill | Days of offline training | Sales | Median | TC after fees | TC per day |
 |---|---|---|---|---|---|
 | 46–47 | ~62 | 4 | 57 TC | nothing | – |
-| 50–51 | ~90 | 5 | 57 TC | nothing | – |
+| 50–51 | ~90 | 4 | 57 TC | nothing | – |
 | 52–53 | ~110 | 8 | 57 TC | nothing | – |
 | 54–55 | ~133 | 6 | 88 TC | ~15 | 0.12 |
 | 56–57 | ~161 | 7 | 57 TC | nothing | – |
 | 58–59 | ~195 | 11 | 57 TC | nothing | – |
-| 60–61 | ~236 | 33 | 57 TC | nothing | – |
-| 62–63 | ~285 | 19 | 66 TC | nothing | – |
-| 64–65 | ~346 | 29 | 57 TC | nothing | – |
+| 60–61 | ~236 | 34 | 57 TC | nothing | – |
+| 62–63 | ~285 | 20 | 66 TC | nothing | – |
+| 64–65 | ~346 | 27 | 57 TC | nothing | – |
 | 66–67 | ~418 | 26 | 58 TC | nothing | – |
 | 68–69 | ~506 | 25 | 58 TC | nothing | – |
-| 70–71 | ~613 | 68 | 100 TC | ~26 | 0.04 |
+| 70–71 | ~613 | 66 | 100 TC | ~26 | 0.04 |
 | 72–73 | ~742 | 47 | 100 TC | ~26 | 0.03 |
 | 74–75 | ~898 | 51 | 66 TC | nothing | – |
 | 76–77 | ~1086 | 42 | 102 TC | ~27 | 0.02 |
-| 78–79 | ~1314 | 32 | 158 TC | ~76 | 0.06 |
-| 80–81 | ~1591 | 40 | 225 TC | ~136 | 0.09 |
+| 78–79 | ~1314 | 31 | 165 TC | ~83 | 0.06 |
+| 80–81 | ~1591 | 41 | 228 TC | ~138 | 0.09 |
 | 82–83 | ~1925 | 24 | 281 TC | ~185 | 0.10 |
 | 84–85 | ~2329 | 20 | 256 TC | ~162 | 0.07 |
 | 86–87 | ~2819 | 10 | 406 TC | ~294 | 0.10 |
@@ -217,7 +217,7 @@ Days count from magic level 0, at 12 hours a day (30 mana a minute). TC after fe
 Raising to 100 takes 29 days and 87 hours of play, for about 369 TC (the sale plus the gold left), about 12.7 TC per day. So for a sorcerer, raising is the income:
 - **Space out the sales.** An account can have only one auction at a time.
 - **Don't keep training the level 100.** At levels 90 to 110, sorcerers with magic level 70–79 sold for a median of 110 TC (100 sales), no more than the 226 TC of magic level 53–58, so hundreds of days of extra training don't pay.
-- **Low-level prices rest on few sales** (3–68 per skill), and they're best in Europe.
+- **Low-level prices rest on few sales** (3–66 per skill), and they're best in Europe.
 
 ## How the numbers are made
 - **The route:** a day-by-day simulation with the sorcerer guide's model (its appendix) at the character's real level and skill. XP × green stamina (+50%); skill from offline training only, with TibiaWiki's formulas (30 mana a minute offline, plus the mana spent hunting). The sorcerer model hasn't been checked against sorcerer hunts yet: its loot comes from the knights' tests, so treat the route as a first estimate.

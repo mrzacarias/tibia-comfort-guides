@@ -170,35 +170,35 @@ TC after fees and gear = 0.88 × the median − the 50 TC fee (counted for 1 in 
 
 If you'd rather keep the knight, [Comfortable solo hunting at 100+](comfort_solo_100.md) picks up from level 100.
 
-How much the world changes the price: each sale's price compared with the median for its level and skill (1042 sales; world groups with 30 or more):
+How much the world changes the price: each sale's price compared with the median for its level and skill (1028 sales; world groups with 30 or more):
 
 | World type | Sales | Price vs the median |
 |---|---|---|
-| Green BattlEye | 823 | ×1.03 |
-| Yellow BattlEye | 219 | ×0.85 |
-| Optional PvP | 435 | ×1.05 |
-| Open PvP | 455 | ×1.00 |
+| Green BattlEye | 813 | ×1.06 |
+| Yellow BattlEye | 215 | ×0.83 |
+| Optional PvP | 427 | ×1.05 |
+| Open PvP | 449 | ×1.00 |
 | Retro Open PvP | 140 | ×0.99 |
-| North America | 266 | ×1.01 |
-| Europe | 431 | ×1.00 |
-| South America | 341 | ×1.00 |
+| North America | 265 | ×1.01 |
+| Europe | 425 | ×1.00 |
+| South America | 335 | ×1.00 |
 
 **Create the character on any world with green BattlEye (the world type and region change the price by less than 10%).** Never yellow BattlEye. List the auction for 2 to 4 days, ending on a Tuesday or Wednesday in the evening of the world's region, not in the hours just before server save, when prices are lowest.
 
 ## Profit
 | Hours a day | Plan | Days per character | TC per character | TC per month | On an Optional PvP, green world |
 |---|---|---|---|---|---|
-| 2 | Stealth Ring + weekly tasks | 26 | ~337 | ~389 | ~409 |
-| 2 | Ring + tasks, Corym Mines always taken | 50 | ~329 | ~197 | ~204 |
-| 2 | No ring + weekly tasks | 50 | ~435 | ~261 | ~268 |
-| 3 | Stealth Ring + weekly tasks | 18 | ~429 | ~715 | ~752 |
+| 2 | Stealth Ring + weekly tasks | 26 | ~337 | ~389 | ~410 |
+| 2 | Ring + tasks, Corym Mines always taken | 50 | ~328 | ~197 | ~204 |
+| 2 | No ring + weekly tasks | 50 | ~434 | ~261 | ~268 |
+| 3 | Stealth Ring + weekly tasks | 18 | ~429 | ~715 | ~754 |
 | 3 | Ring + tasks, Corym Mines always taken | 36 | ~401 | ~334 | ~346 |
 | 3 | No ring + weekly tasks | 36 | ~475 | ~396 | ~408 |
-| 5 | Stealth Ring + weekly tasks | 14 | ~498 | ~1067 | ~1118 |
-| 5 | Ring + tasks, Corym Mines always taken | 28 | ~566 | ~606 | ~624 |
+| 5 | Stealth Ring + weekly tasks | 14 | ~498 | ~1067 | ~1120 |
+| 5 | Ring + tasks, Corym Mines always taken | 28 | ~566 | ~606 | ~625 |
 | 5 | No ring + weekly tasks | 28 | ~699 | ~749 | ~767 |
 
-TC per character = 0.88 × the median price at level 100 (sword within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **715 TC a month**, and about 752 on an Optional PvP, green world (×1.06).
+TC per character = 0.88 × the median price at level 100 (sword within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **715 TC a month**, and about 754 on an Optional PvP, green world (×1.07).
 
 Not counted:
 - **Premium time.** If you keep premium only for this, subtract it.
@@ -212,22 +212,22 @@ Another way to make a character worth selling is to leave it at level 8 and only
 
 | Skill | Days of offline training | Sales | Median | TC after fees | TC per day |
 |---|---|---|---|---|---|
-| 94–95 | ~146 | 52 | 75 TC | ~4 | 0.02 |
-| 96–97 | ~176 | 119 | 100 TC | ~26 | 0.14 |
-| 98–99 | ~213 | 181 | 103 TC | ~28 | 0.13 |
-| 100–101 | ~258 | 717 | 133 TC | ~55 | 0.21 |
-| 102–103 | ~312 | 381 | 161 TC | ~79 | 0.25 |
-| 104–105 | ~378 | 468 | 202 TC | ~115 | 0.30 |
-| 106–107 | ~457 | 414 | 211 TC | ~123 | 0.27 |
-| 108–109 | ~553 | 395 | 301 TC | ~202 | 0.37 |
-| 110–111 | ~669 | 573 | 451 TC | ~334 | 0.50 |
-| 112–113 | ~810 | 276 | 533 TC | ~407 | 0.50 |
-| 114–115 | ~980 | 308 | 851 TC | ~686 | 0.70 |
-| 116–117 | ~1185 | 145 | 1301 TC | ~1082 | 0.91 |
-| 118–119 | ~1434 | 119 | 2013 TC | ~1709 | 1.19 |
-| 120–121 | ~1735 | 114 | 2999 TC | ~2577 | 1.48 |
+| 94–95 | ~146 | 51 | 75 TC | ~4 | 0.02 |
+| 96–97 | ~176 | 115 | 100 TC | ~26 | 0.14 |
+| 98–99 | ~213 | 177 | 102 TC | ~27 | 0.13 |
+| 100–101 | ~258 | 715 | 131 TC | ~53 | 0.20 |
+| 102–103 | ~312 | 379 | 160 TC | ~78 | 0.25 |
+| 104–105 | ~378 | 466 | 202 TC | ~115 | 0.31 |
+| 106–107 | ~457 | 411 | 213 TC | ~125 | 0.27 |
+| 108–109 | ~553 | 394 | 301 TC | ~202 | 0.37 |
+| 110–111 | ~669 | 570 | 451 TC | ~334 | 0.50 |
+| 112–113 | ~810 | 280 | 556 TC | ~427 | 0.53 |
+| 114–115 | ~980 | 305 | 851 TC | ~686 | 0.70 |
+| 116–117 | ~1185 | 143 | 1301 TC | ~1082 | 0.91 |
+| 118–119 | ~1434 | 121 | 2013 TC | ~1709 | 1.19 |
+| 120–121 | ~1735 | 115 | 2998 TC | ~2576 | 1.48 |
 | 122–123 | ~2100 | 30 | 3836 TC | ~3313 | 1.58 |
-| 124–125 | ~2541 | 12 | 9109 TC | ~7953 | 3.13 |
+| 124–125 | ~2541 | 13 | 8218 TC | ~7169 | 2.82 |
 
 Days count from sword 16, at 12 hours a day. TC after fees = 0.88 × the median − the 50 TC fee (counting 1 in 5 auctions not selling).
 
@@ -238,8 +238,8 @@ Compared side by side:
 So raising is the income, and a trained level 8 is a passive extra on the side:
 - **Train several at once.** Characters on one account can train offline at the same time, each with its own daily login, and they all share the account's premium. On the account you already use for raising, they cost no extra premium.
 - **Space out the sales.** An account can have only one auction at a time.
-- **Don't keep training the level 100.** At levels 90 to 110, knights with skill 100–109 sold for a median of 201 TC (1048 sales), no more than the 301 TC of skill 76–81, so hundreds of days of extra training don't pay.
-- **Low-level prices rest on few sales** (12–717 per skill), and they're best in South America.
+- **Don't keep training the level 100.** At levels 90 to 110, knights with skill 100–109 sold for a median of 201 TC (1047 sales), no more than the 302 TC of skill 76–81, so hundreds of days of extra training don't pay.
+- **Low-level prices rest on few sales** (13–715 per skill), and they're best in South America.
 
 ## How the numbers are made
 - **The route:** a day-by-day simulation with the knight guide's model (its appendix) at the character's real level and skill. XP × green stamina (+50%); skill from offline training only, with TibiaWiki's formulas.
