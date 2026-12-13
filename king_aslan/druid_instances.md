@@ -16,7 +16,7 @@ King Aslan (an Open Tibia server on client 15.25) has **instanced hunts**: priva
   - Stance: Elemental Synthesis (`utito dru`): 10% of your magic level added to ice and earth.
   - Healing: `exura` at 90% health, `exura gran` at 80%, `exura vita` at 60%; great mana potion at 70% mana, strong health potion at 50% health. Spells go whenever they're ready and potions pay for the rest, with no cap, so **Profit/h can be negative**.
 - **Staff shots give mana since 15.25** (about 32k mana an hour with a dream blossom staff), so a druid's supplies stay well below a knight's in the same instance.
-- **No imbuements in the numbers** (as the tested hunts), no Magic Shield.
+- **No imbuements in the numbers** (as the tested hunts), no Magic Shield. A cheap imbuement set worth adding: Basic Vampirism (5% life leech) and Basic Void (3% mana leech) on the weapon, Basic Void on the helmet; it lowers the supplies, not the XP.
 - **Loot is NPC prices only.** King Aslan's Market is thin and its prices differ a lot from Global's, so only what NPCs pay is counted. Items no NPC buys count as zero: selling them on the Market adds to Profit/h. King Aslan drops **twice** Global's loot, and Loot/h counts that.
 - **Calibrated on real hunts:** the model killed 2.55 times slower than the tested druid at level ~220 to 227 (magic level 83) and 2.8 times slower at 300 (magic level 92), with the macro casting every 2 seconds, area looting, a dense private instance. The guide uses the average of the two, 2.67: kills, XP, loot and supplies per hour are 2.67 times the model's, as far as the respawn allows; supplies per kill are cut to 82%.
 - **Raw XP** is the monsters' base experience, before King Aslan's experience rate and any bonus.
