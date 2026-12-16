@@ -12,7 +12,7 @@ This guide takes a new paladin from character creation to level 100 as fast as c
 - **The hunting grounds come from the paladin guide's Good for XP lists** (Section 1, and Section 1a with the ring): each day, the best one for your level and skill.
 
 ## Day 0: create the character
-1. **Pick the world first:** a world with Optional PvP and green BattlEye, in North America or Europe. It decides the price later (see "Selling the character"), and moving later costs a world transfer.
+1. **Pick the world first:** a world with Optional PvP and green BattlEye, ideally in North America. It decides the price later (see "Selling the character"), and moving later costs a world transfer.
 2. **On Newhaven, the starting island**, do the [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (1,600 experience and a Guardian Ring) and the [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest) before you leave. You can't go back.
 3. **On Targuna, at level 8, train offline first:** use the Training Statue and log out for 12 hours. That takes distance from about 16 to 46 and shielding from 12 to 36, which more than doubles your damage.
 
@@ -161,7 +161,7 @@ How much the world changes the price: each sale's price compared with the median
 | Europe | 76 | ×0.97 |
 | South America | 57 | ×0.89 |
 
-**Create the character on a world with Optional PvP and green BattlEye, in North America or Europe.** Never yellow BattlEye. Also end the auction in the evening of the world's region, not in the hours just before server save, when prices are lowest.
+**Create the character on a world with Optional PvP and green BattlEye, ideally in North America.** Never yellow BattlEye. Also end the auction in the evening of the world's region, not in the hours just before server save, when prices are lowest.
 
 ## Profit
 | Hours a day | Plan | Days per character | TC per character | TC per month | On an Optional PvP, green world |

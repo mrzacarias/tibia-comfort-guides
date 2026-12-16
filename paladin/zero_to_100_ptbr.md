@@ -12,7 +12,7 @@ Este guia leva um paladin novo da criação do personagem até o level 100 o mai
 - **As hunts vêm das listas Bom para XP do guia de paladin** (Seção 1, e Seção 1a com o ring): a cada dia, a melhor para o seu level e skill.
 
 ## Dia 0: crie o personagem
-1. **Escolha o mundo primeiro:** um mundo Optional PvP com BattlEye verde, na América do Norte ou na Europa. Ele decide o preço depois (veja "Vendendo o personagem"), e mudar depois custa uma transferência de mundo.
+1. **Escolha o mundo primeiro:** um mundo Optional PvP com BattlEye verde, de preferência na América do Norte. Ele decide o preço depois (veja "Vendendo o personagem"), e mudar depois custa uma transferência de mundo.
 2. **Em Newhaven, a ilha inicial**, faça a [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (1.600 de experiência e um Guardian Ring) e a [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest) antes de sair. Não dá para voltar.
 3. **Em Targuna, no level 8, treine offline primeiro:** use a Training Statue e deslogue por 12 horas. Isso leva o distance de uns 16 para 46 e o shielding de 12 para 36, o que mais que dobra o seu dano.
 
@@ -161,7 +161,7 @@ Quanto o mundo muda o preço: o preço de cada venda comparado com a mediana do 
 | Europa | 76 | ×0,97 |
 | América do Sul | 57 | ×0,89 |
 
-**Crie o personagem em um mundo Optional PvP com BattlEye verde, na América do Norte ou na Europa.** Nunca BattlEye amarelo. Termine o leilão à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
+**Crie o personagem em um mundo Optional PvP com BattlEye verde, de preferência na América do Norte.** Nunca BattlEye amarelo. Termine o leilão à noite na região do mundo, não nas horas logo antes do server save, quando os preços são os mais baixos.
 
 ## Lucro
 | Horas por dia | Plano | Dias por personagem | TC por personagem | TC por mês | Num mundo Optional PvP verde |
