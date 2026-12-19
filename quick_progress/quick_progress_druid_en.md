@@ -1,0 +1,216 @@
+# Elder Druid by level band, 0 to 1000
+
+Short druid guide, one block per level band: where to hunt, what to wear, how to set up healing and attacks, imbuements, Wheel of Destiny and when to move on. For Global and Open Tibia servers. [Em português](quick_progress_druid_ptbr.md).
+
+## Before you start
+
+- **Numbers are a model, and servers differ a lot.** Raw XP/h comes from a Canary-based model of a typical druid with modest gear: the best NPC rod, then Dream Blossom Staff from 80, the spell order below with the best kit per hunt, half boxes against a wall; no stamina bonus, boosts, prey or events. XP rates, loot, profit and market prices change a lot from server to server. Tested druid fights (levels 215–227) ran about 2.5 times faster than the model, so treat the numbers as a ranking, not a promise.
+- **Safety rule:** every hunt listed keeps its biggest round (the 90th percentile pull) within about 50% of your health plus Magic Shield. Keep Magic Shield up the whole hunt: without it, the worst round can take more than your health. Pull at most what fits a half box against a wall (about 4 monsters next to you). Keep health and mana above about 60%; leave when they keep falling under that.
+- **When a hunt hits too hard:** check Magic Shield first, then pull into a corner (3 monsters next to you) or kite the melee monsters: in the model about 2% and 5% of your health off the worst round for a mage. From level 200 the druid familiar (utevo gran res dru, 3,000 mana; 15 minutes, then 30 minutes of cooldown) has 20,000 health, heals itself and pulls the monsters within 2 squares onto itself (40% chance every 2 seconds): a real break while it lasts. The numbers here leave it out.
+- **Magic Shield** (utamo vita, level 14): for 3 minutes damage drains mana before health, up to 300 + 7.6 x level + 7 x magic level. The safety rule counts it, so keep it on; it costs mana potions. Since June 2026 the **Mana Buffer** also saves you from a killing hit by draining your mana: leave right away when it fires.
+- **Access:** the "Access" line names the quest a Global character needs. Most OTs open these areas already.
+- **Premium and promotion:** promotion at level 20 (20k gold): less loss on death, faster regeneration, the stances and, from 51, the Wheel of Destiny.
+- **Stance:** one at a time, from level 20. Elemental Synthesis (utito dru: +10% of your magic level added to ice and earth) for hunting; Rejuvenation (+10% self-healing) when a hunt hits too hard.
+- **Train magic level offline every time you log out** (a Training Statue with Magic Level + Shielding), and use the exercise rods you get as rewards: OTs hand out a lot of them. Magic level moves damage more than level.
+- **Blessings:** buy them; each death without them costs far more. Where and what to say: [blessings, step by step](../knight/guide.md#blessings-step-by-step).
+- **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](../sorcerer/guide.md#task-board-bounty-and-weekly-tasks).
+- **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
+- **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you).
+- **More detail:** there is no full druid guide yet. Mage gear and the Task Board are in the [full sorcerer guide](../sorcerer/guide.md); King Aslan instances in the [druid instances guide](../king_aslan/druid_instances.md).
+
+## Level 0–50: Newhaven and Targuna
+
+**Hunt**
+
+- **Newhaven:** rush the first levels and do its two quests before you leave (you can't go back): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) and [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
+- **Targuna:** do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) and the Reliable Ram mount (Burning Heat, level 12). With the hunting along the way they take you close to level 50 on OTs (higher rates); on Global, to about 20–25, and Targuna's hunts carry you on from there.
+- **Main: [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2)**: ~46k → ~55k → ~60k Raw XP/h (level 20 → 30 → 40). Biggest round: 12% of your HP + Magic Shield. 86 spawns. Supplies ~1k/h, loot ~54k/h. Monsters: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Access: Targuna, then Sterling's sea turtle (free). Pirates in the open; plenty of room for waves.
+- [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2): ~42k → ~47k → ~52k Raw XP/h (level 20 → 30 → 40). Biggest round: 8% of your HP + Magic Shield. 39 spawns. Supplies ~2k/h, loot ~31k/h. Monsters: Infernoid Blob, Infernoid Hound, Infernoid Soul. Access: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (Burning Heat mission, from level 12). Targuna, portal in Emiliana's house. Weak fire monsters; they drop plenty of basic potions you will use later.
+- [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2): ~35k → ~39k → ~43k Raw XP/h (level 20 → 30 → 40). Biggest round: 7% of your HP + Magic Shield. 57 spawns. Supplies ~1k/h, loot ~46k/h. Monsters: Lizard Henchman, Lizard Magician, Lizard Swordmaster. Access: Targuna depot, on the island. The safest of the three.
+- [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2): ~65k → ~84k → ~107k Raw XP/h (level 30 → 40 → 50). Biggest round: 20% of your HP + Magic Shield. 39 spawns. Supplies ~1k/h, loot ~8k/h. Monsters: Iron Servant Replica. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers; no level needed). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope. Little loot.
+- [Killer Caiman Cave (Farmine)](https://tibiamaps.io/map#33137,31448,7:2): ~92k → ~118k → ~141k Raw XP/h (level 30 → 40 → 50). Biggest round: 46% of your HP + Magic Shield. 22 spawns. Supplies ~86k/h, loot ~23k/h. Monsters: Killer Caiman. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges. From 30, with Magic Shield on: the most XP here.
+
+**Gear**
+
+- **Free:** Guardian Ring and Legion Helmet (Newhaven quests), Adventurer Backpack and the Reliable Ram (Targuna).
+- **Realistic:** the best rod an NPC sells for your level: Snakebite Rod (6, earth), Moonlight Rod (13, ice), Necrotic Rod (19, death), Northwind Rod (22, ice, 2 slots), Terra Rod (26, earth), Hailstorm Rod (33, ice), Springsprout Rod (37, earth), Underworld Rod (42, death, 2 slots); Spellbook of Enlightenment (30: magic level +1), then Spellbook of Warding (40: magic level +1, more defense); Focus Cape or Spirit Cloak (magic level +1); an elemental set from 35–40 (Magma, Glacier, Lightning or Terra Legs and Boots: +6% and +5% against one element, less against another); Platinum Amulet.
+- **Cheap:** the rod for your level, Spellbook, Focus Cape (magic level +1), Zaoan Legs, Warrior Helmet, Fur Boots.
+- **Impact:** magic level is your damage. Each magic level adds about 2.9% spell damage at level 40 (magic level 33), so a +1 spellbook or cape is worth about one level of training.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura (level 8) at 90% HP; exura gran (20) at 70%; exura vita (30) at 40%. Health Potion at 50% when the spells are not enough.
+- **Mana:** Mana Potion at 60%.
+- **Best damage:** stance Elemental Synthesis (utito dru, 20: +10% magic level for ice and earth). 2+: exevo frigo hur (18: Ice Wave, every 4 s) > Avalanche rune (30), or Stone Shower rune (28) where ice is weak. 1: exori frigo (8: Ice Strike), or exori tera (13: Terra Strike) where ice is weak. Waves hit a cone in front of you: let the monsters bunch up, then face them.
+- **Never auto attack alone:** always keep at least one attack spell going with your rod, even a weak one (exevo infir frigo hur: Chill Out, level 1, 8 mana, a small area; or exori infir tera: Mud Attack, level 1, 6 mana; until exori frigo at 8). Anything hitting along with the rod, however cheap and weak, about doubles your damage early on.
+- **Cheap supplies:** skip the runes: the waves and strikes only cost mana.
+
+**Imbuements:** skip for now; they cost more than they save at this level.
+
+**Wheel of Destiny:** opens at 51 (promoted, premium).
+
+**Move on when:** Targuna quests done, level 50, and gold for Stealth Rings. Promotion at 20 first (20k gold, King Tibianus in Thais): it also unlocks the stances.
+
+## Level 50–120: Stonerefiners, then the forks
+
+**Hunt**
+
+- **Main: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~191k → ~220k → ~228k → ~246k Raw XP/h (level 50 → 70 → 100 → 120). Biggest round: none with a Stealth Ring (they can't see you); without it, one bad pull is more than your whole HP. 49 spawns. Supplies 6 Stealth Rings an hour, plus mana potions for your spells, loot ~106k/h. Monsters: Stonerefiner. Kit: both forks. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. Always wear the Stealth Ring here (about 6 an hour). The Corym Vanguards on the way down can see you: carry a few health potions. Instances help a lot on new servers, where it is always full.
+- [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~150k → ~179k Raw XP/h (level 50 → 70). Biggest round: 50% of your HP + Magic Shield. 33 spawns. Supplies ~93k/h, loot ~113k/h. Monsters: Mutated Rat, Mutated Tiger, Undead Gladiator. Access: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (mission 5 started, which opens the Arena and Zoo Quarter gate). Yalahar 193 / ~48 s.
+- [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2): ~232k → ~262k Raw XP/h (level 70 → 100). Biggest round: 38% of your HP + Magic Shield. 105 spawns. Supplies ~52k/h, loot ~93k/h. Monsters: Roaring Lion, Ancient Scarab, Scarab. Kit: both forks. Access: [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (it opens the portal to the hunting ground). Darashia 172 / ~45 s. From 70; big area.
+- [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2): ~545k → ~586k Raw XP/h (level 100 → 120). Biggest round: 41% of your HP + Magic Shield. 120 spawns. Supplies ~124k/h, loot ~193k/h. Monsters: Necromancer, Vile Grandmaster, Renegade Knight. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope. From 100: the most XP here.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~501k → ~557k Raw XP/h (level 100 → 120). Biggest round: 50% of your HP + Magic Shield. 293 spawns. Supplies ~255k/h, loot ~353k/h. Monsters: Broken Shaper, Twisted Shaper. Kit: both forks. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. From 100. Magic Shield up and mana potions ready.
+
+**Gear**
+
+- **Realistic:** Glacial Rod (65: ice, magic level +1) or Muck Rod (65: earth, +1), then Dream Blossom Staff (80: energy, 2 slots); Spellbook of Mind Control (50: magic level +2), Spellscroll of Prophecies (70: +3) or Spellbook of Dark Mysteries (80: +3); an elemental robe (50: +8% against one element, −8% against another) or Calopteryx Cape (80: magic level +1, ice 5%); Batwing Hat (50: magic level +1), then Yalahari Mask (80: magic level +2); Oriental Shoes (80: speed +15); Butterfly Ring. Stealth Rings for Corym Mines.
+- **Cheap:** Underworld Rod, Spellbook of Warding, Focus Cape, Zaoan Legs, Batwing Hat, elemental boots.
+- **Impact:** Spellbook of Warding to Spellbook of Dark Mysteries is magic level +2, about +3.2% spell damage at level 80 (magic level 58).
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies (druids cannot drink Strong Health Potions).
+- **Mana:** best: Strong Mana Potion (50) at 70%, Great Mana Potion from 80, Superior Mana Potion from 100. Cheap: the same at 50%.
+- **Best damage:** Elemental Synthesis on. 6+: exevo gran mas frigo (60: Eternal Winter, every 40 s) first. From 80: exevo fur tera 1+ (Forked Thorns: your target and up to 5 more within 4 squares, every 6 s); from 90: exevo fur frigo 1+ (Forked Glacier: your target and up to 6 more) before it. 2+: exevo gran frigo hur (40: Strong Ice Wave) > Avalanche rune. 1: exori gran frigo (80: Strong Ice Strike) > exori frigo.
+- **Cheap supplies:** skip Eternal Winter (1,050 mana) and the runes.
+
+**Imbuements:** from about 80–100, when the loot pays: Basic Void (3% mana leech) on the helmet and the rod, Basic Vampirism (5% life leech) on the armor.
+
+**Wheel of Destiny:** 1 point a level from 51 (hit points, mana and capacity per point). Your Wheel goes to the forks' upgrade (Forked Spells: both forks), which sits in two slices: the first full slice gives stage 1 (−2 s cooldown: every 4 s), both give stage 2 (+1 target). A slice opens only once a slice next to it is full. Start now on the way to the first one: South-West quarter, the small slice touching the center (Strong Ice Wave +6% base damage at 50 points, level 100), then a 75 slice next to it, then the middle 100 slice (stage 1 at 225 points, level 275). Hover a slice in game to check its fork icon.
+
+**Move on when:** level 120.
+
+## Level 120–200: both forks
+
+**Hunt**
+
+- **Main: [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2)**: ~586k → ~617k → ~684k Raw XP/h (level 120 → 150 → 200). Biggest round: 36% of your HP + Magic Shield. 120 spawns. Supplies ~125k/h, loot ~207k/h. Monsters: Necromancer, Vile Grandmaster, Renegade Knight. Kit: both forks. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~823k → ~906k Raw XP/h (level 150 → 200). Biggest round: 39% of your HP + Magic Shield. 267 spawns. Supplies ~240k/h, loot ~230k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: both forks. Access: Carlin 77 / ~19 s. From 150: the most XP here; no quest, close to the depot.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~557k → ~603k → ~752k Raw XP/h (level 120 → 150 → 200). Biggest round: 44% of your HP + Magic Shield. 293 spawns. Supplies ~255k/h, loot ~392k/h. Monsters: Broken Shaper, Twisted Shaper. Kit: both forks. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Big area, great loot.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~621k → ~797k Raw XP/h (level 150 → 200). Biggest round: 43% of your HP + Magic Shield. 318 spawns. Supplies ~178k/h, loot ~301k/h. Monsters: Iks Chuka, Iks Aucar, Iks Pututu. Kit: both forks. Access: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (only the City of Gold mission: no level needed, 5 Nails and a key you assemble). Port Hope 232 / ~1.0 min. From 150; huge area.
+
+**Gear**
+
+- **Realistic:** Dream Blossom Staff, then Deepling Ceremonial Dagger (180: ice, magic level +1, 2 slots); Spellbook of Vigilance (130: +3, earth 3%), Book of Lies (150: +4, 1 slot) or Spirit Guide (180: +4, energy 6%); Royal Scale Robe (100: +2, fire 5%), Furious Frock (130: +2) or Dream Shroud (180: +3, energy 10%); keep the Yalahari Mask (+2, 1 slot for Void; Gill Gugel also gives +2 but has no imbuement slot); Gill Legs (150: +1) or Soulful Legs (180: +1, holy 8%); Make-Do Boots (150: +1, ice 6%) or Pair of Dreamwalkers (180: +1, earth 8%); Foxtail Amulet (100: physical 5%), Butterfly Ring.
+- **Cheap:** keep the 50–120 set.
+- **Impact:** every magic level from gear is about +1.1% spell damage at level 150 (magic level 85); a full set of +2 and +3 pieces adds about +10.8%.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies.
+- **Mana:** best: Superior Mana Potion at 70%, Ultimate Mana Potion from 130 if mana runs short. Cheap: Great Mana Potion at 50%.
+- **Best damage (the fork rotation):** Elemental Synthesis on. Both forks first: exevo fur frigo 1+ (Forked Glacier) > exevo fur tera 1+ (Forked Thorns) > exevo gran frigo hur 2+ > exori gran frigo 1+ > exori frigo; 6+: exevo gran mas frigo (Eternal Winter) first. Forks chain from your target to the monsters near it, so there's nothing to aim. **Where one element is weak**, drop that fork and give its turn to a rune of the strong element: no Thorns + Avalanche 2+ where earth is weak; no Glacier + Stone Shower 2+ where ice is weak, and there the ice spells swap to their earth versions (exevo gran mas tera: Wrath of Nature, exevo tera hur: Terra Wave, exori gran tera, exori tera). Each hunt line names its kit.
+- **Cheap supplies:** skip Eternal Winter and drink mana potions at 50%; runes only where an element is weak.
+
+**Imbuements:** the basic kit: Basic Void + Basic Vampirism on the 2-slot staff, Basic Void on the helmet, Basic Vampirism on the armor. Area damage splits the leech between the monsters hit.
+
+**Wheel of Destiny:** keep filling the South-West quarter toward its middle 100 slice: Forked Spells stage 1 at 225 points (level 275). Bonus points bring it closer: 5 from [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) in Thais (say hi, tasks, rewards: he gives 2,500 Hunting Task Points once, enough for 5 Wheel points), 10 from [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (any vocation; it ends at level 275, 847.8k XP, slow).
+
+**Move on when:** level 200.
+
+## Level 200–300
+
+**Hunt**
+
+- **Main: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~906k → ~925k → ~971k Raw XP/h (level 200 → 250 → 300). Biggest round: 31% of your HP + Magic Shield. 267 spawns. Supplies ~231k/h, loot ~253k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Carlin 77 / ~19 s. No quest, close to the depot.
+- [Misguided Camp](https://tibiamaps.io/map#32509,32356,8:2): ~820k → ~911k → ~911k Raw XP/h (level 200 → 250 → 300). Biggest round: 50% of your HP + Magic Shield. 146 spawns. Supplies ~291k/h, loot ~150k/h. Monsters: Misguided Bully, Misguided Thief. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Thais, through the water vortex under the Outlaw Camp.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~983k → ~1.08M Raw XP/h (level 250 → 300). Biggest round: 47% of your HP + Magic Shield. 30 spawns. Supplies ~346k/h, loot ~558k/h. Monsters: Werebear, Werebadger, Wereboar. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads. From 250; few spawns: one team at a time.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~797k → ~817k → ~832k Raw XP/h (level 200 → 250 → 300). Biggest round: 46% of your HP + Magic Shield. 318 spawns. Supplies ~186k/h, loot ~386k/h. Monsters: Iks Chuka, Iks Aucar, Iks Pututu. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (only the City of Gold mission: no level needed, 5 Nails and a key you assemble). Port Hope 232 / ~1.0 min. Huge area.
+
+**Gear**
+
+- **Realistic:** Rod of Destruction (200: ice, 2 slots), Cobra Rod (220: earth, magic level +2) or Deepling Fork (230: ice, +2), then Naga Rod (250: ice, +2, ice magic level +1) or Lion Rod (270: +2); an elemental raiment (200: +4, +8% against one element, −8% against another), Bear Skin (230: +4, earth 11%) or Stoic Iks Cuirass (250: +4, death 5%); Gnome Helmet (200: +2, 2 slots) or Eldritch Hood (250: +2, earth 7%, 2 slots); Gnome Legs (200: +2, energy 7%) or Midnight Sarong (250: +2, ice 7%); Mutant Bone Boots (250: +1, death 3%); Creamy Grimoire (200: +3, Magic Shield +150 and +3%) or Lion Spellbook (220: +4, physical 3%, ice 7%).
+- **Cheap:** the 120–200 set.
+- **Impact:** a +4 armor over a +2 one is about +1.8% spell damage at level 250 (magic level 98).
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%.
+- **Mana:** Superior Mana Potion at 70%; Ultimate Mana Potion when the pool outgrows it.
+- **Best damage (the fork rotation):** Elemental Synthesis on. Both forks first: exevo fur frigo 1+ (Forked Glacier) > exevo fur tera 1+ (Forked Thorns) > exevo gran frigo hur 2+ > exori gran frigo 1+ > exori frigo; 6+: exevo gran mas frigo (Eternal Winter) first. Forks chain from your target to the monsters near it, so there's nothing to aim. **Where one element is weak**, drop that fork and give its turn to a rune of the strong element: no Thorns + Avalanche 2+ where earth is weak; no Glacier + Stone Shower 2+ where ice is weak, and there the ice spells swap to their earth versions (exevo gran mas tera: Wrath of Nature, exevo tera hur: Terra Wave, exori gran tera, exori tera). Each hunt line names its kit.
+- **From 275 (Wheel stage 1):** each fork every 4 s, so the two forks alone fill every turn: Strong Ice Wave and the strikes only come in when a fork has no target.
+
+**Imbuements:** 2-slot helmet now: Void + Basic Epiphany (+1 magic level); rod Void + Vampirism; armor Vampirism. Rich: Intricate Void (5%), Vampirism (10%) and Epiphany (+2).
+
+**Wheel of Destiny:** Forked Spells stage 1 at level 275 (225 points). Then step 2, the North-East quarter: its 50 and a 75 slice, then its middle 100 slice: stage 2 at 450 points (level 500).
+
+**Move on when:** level 300.
+
+## Level 300–400
+
+**Hunt**
+
+- **Main: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1.21M → ~1.31M → ~1.33M Raw XP/h (level 300 → 350 → 400). Biggest round: 49% of your HP + Magic Shield. 249 spawns. Supplies ~327k/h, loot ~611k/h. Monsters: Wereboar, Werebear, Werebadger. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Edron 316 / ~1.3 min. Big area, great loot.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1.08M → ~1.21M → ~1.24M Raw XP/h (level 300 → 350 → 400). Biggest round: 41% of your HP + Magic Shield. 30 spawns. Supplies ~323k/h, loot ~613k/h. Monsters: Werebear, Werebadger, Wereboar. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads.
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~1.13M → ~1.15M Raw XP/h (level 350 → 400). Biggest round: 43% of your HP + Magic Shield. 161 spawns. Supplies ~222k/h, loot ~421k/h. Monsters: Quara Predator, Quara Hydromancer, Quara Pincher. Kit: ice is weak here: Forked Thorns + Stone Shower and the earth spells, no Glacier. Access: Liberty Bay 172 / ~43 s. From 350.
+- [Lycanthrope Grounds](https://tibiamaps.io/map#33186,31915,7:2): ~1.08M → ~1.15M Raw XP/h (level 350 → 400). Biggest round: 49% of your HP + Magic Shield. 92 spawns. Supplies ~278k/h, loot ~564k/h. Monsters: Werebadger, Werebear, Wereboar. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Edron 150 / ~38 s. From 350.
+
+**Gear**
+
+- **Realistic:** Falcon Rod (300: earth, magic level +3), Inferniarch Rod (300: +3, earth magic level +1) or Amber Rod (330: ice, +2, ice magic level +2); Eldritch Tome (300: +4, earth magic level +1, Magic Shield +80 and +8%) or Stag Scrolls (350: +5); Midnight Tunic (300: +4, physical 3%) or Mystical Dragon Robe (300: +3, earth magic level +1, fire 12%); Falcon Circlet (300: +2, fire 9%, 2 slots); Mutant Bone Kilt (300: +2, physical 3%); Stag Boots (350: +1, earth magic level +1, energy 8%).
+- **Cheap:** the 200–300 set.
+- **Impact:** Lion Spellbook to Stag Scrolls is magic level +1, about +0.8% at level 350; Powerful Epiphany (+4) gives about +3.3%, so spend on imbuements first.
+
+**Rotation (RTC/KTC):** as 200–300; exura max vita (300: Restoration) at 40% HP.
+
+**Imbuements:** Intricate set; Powerful Void (8%), Vampirism (25%) and Epiphany (+4) when they pay.
+
+**Wheel of Destiny:** step 2: the North-East slices toward Forked Spells stage 2 (level 500), gems in the sockets you pass.
+
+**Move on when:** level 400.
+
+## Level 400–600
+
+**Hunt**
+
+- **Main: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1.33M → ~1.33M → ~1.39M Raw XP/h (level 400 → 500 → 600). Biggest round: 39% of your HP + Magic Shield. 249 spawns. Supplies ~336k/h, loot ~670k/h. Monsters: Wereboar, Werebear, Werebadger. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Edron 316 / ~1.3 min.
+- [Formorgar Mines (-2)](https://tibiamaps.io/map#32146,31120,9:2): ~1.17M → ~1.39M → ~1.42M Raw XP/h (level 400 → 500 → 600). Biggest round: 46% of your HP + Magic Shield. 33 spawns. Supplies ~453k/h, loot ~439k/h. Monsters: Hellspawn, Behemoth, Demon. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (needed before the Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (up to mission 9 (Formorgar Mines 1)). Svargrond, on foot over the ice, then down into the Formorgar Mines. Few spawns: one team at a time.
+- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1.23M → ~1.26M Raw XP/h (level 500 → 600). Biggest round: 49% of your HP + Magic Shield. 92 spawns. Supplies ~355k/h, loot ~428k/h. Monsters: Lich, Fire Elemental, Behemoth. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel). From 500.
+- [Lycanthrope Grounds](https://tibiamaps.io/map#33186,31915,7:2): ~1.15M → ~1.20M → ~1.24M Raw XP/h (level 400 → 500 → 600). Biggest round: 46% of your HP + Magic Shield. 92 spawns. Supplies ~275k/h, loot ~602k/h. Monsters: Werebadger, Werebear, Wereboar. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Edron 150 / ~38 s.
+
+**Gear**
+
+- **Realistic:** Soulhexer (400: ice, magic level +4) or Crypt Jaw (450: +4); Arboreal Tome (400: +5, ice magic level +1, energy 6%); Soulshroud (400: +4, death 10%, 2 slots); Arboreal Crown (400: +3, ice 9%, 2 slots); Soulstrider (400: +3, fire 10%); Sanguine Galoshes (500: +2, speed +10, fire 8%). Guardian gems in the Wheel (resistances).
+- **Cheap:** the 300–400 set.
+- **Impact:** the numbers here assume the 200 band's armor, so every magic level and protection on top is extra.
+
+**Rotation (RTC/KTC):** as 300–400. From 500 (Wheel stage 2) each fork hits one more monster.
+
+**Imbuements:** the Powerful set: Powerful Void, Vampirism and Epiphany.
+
+**Wheel of Destiny:** Forked Spells stage 2 at level 500 (450 points: step 2 done). Then the South-West quarter's revelation, Twin Bursts (Ice Burst and Terra Burst: a ring of damage around you); hover its slices in game for the points it needs, then gems.
+
+**Move on when:** level 600.
+
+## Level 600–800
+
+**Hunt**
+
+- **Main: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1.79M → ~1.96M Raw XP/h (level 600 → 800). Biggest round: 47% of your HP + Magic Shield. 109 spawns. Supplies ~440k/h, loot ~397k/h. Monsters: Dawnfire Asura, Midnight Asura, Hellspawn. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: no quest (Port Hope, east of the Kha'zeel Pass).
+- [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1.56M → ~1.73M Raw XP/h (level 600 → 800). Biggest round: 37% of your HP + Magic Shield. 51 spawns. Supplies ~348k/h, loot ~584k/h. Monsters: Diremaw, Deepworm. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6). Few spawns.
+- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1.26M → ~1.67M Raw XP/h (level 600 → 800). Biggest round: 41% of your HP + Magic Shield. 92 spawns. Supplies ~345k/h, loot ~439k/h. Monsters: Lich, Fire Elemental, Behemoth. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel).
+- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1.39M → ~1.44M Raw XP/h (level 600 → 800). Biggest round: 27% of your HP + Magic Shield. 249 spawns. Supplies ~312k/h, loot ~702k/h. Monsters: Wereboar, Werebear, Werebadger. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: Edron 316 / ~1.3 min.
+
+**Gear:** Sanguine Rod (600: earth, magic level +4, ice and earth magic level +1) and the 400–600 set, with Forge tiers (each tier adds onslaught, ruse or momentum).
+
+**Rotation (RTC/KTC):** as 400–600.
+
+**Imbuements:** the Powerful set.
+
+**Wheel of Destiny:** Twin Bursts and gems.
+
+**Move on when:** level 800.
+
+## Level 800–1000
+
+**Hunt** (model numbers at 800; the model ends there)
+
+- **Main: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1.96M Raw XP/h (level 800). Biggest round: 46% of your HP + Magic Shield. 109 spawns. Supplies ~411k/h, loot ~433k/h. Monsters: Dawnfire Asura, Midnight Asura, Hellspawn. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: no quest (Port Hope, east of the Kha'zeel Pass).
+- [Ancient Ancestorial Grounds](https://tibiamaps.io/map#33572,31417,14:2): ~1.92M Raw XP/h (level 800). Biggest round: 39% of your HP + Magic Shield. 125 spawns. Supplies ~506k/h, loot ~533k/h. Monsters: Deathling Spellsinger, Deathling Scout. Kit: ice is weak here: Forked Thorns + Stone Shower and the earth spells, no Glacier. Access: [The Secret Library Quest](https://tibia.fandom.com/wiki/The_Secret_Library_Quest), its deathling part (level 250).
+- [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1.73M Raw XP/h (level 800). Biggest round: 28% of your HP + Magic Shield. 51 spawns. Supplies ~344k/h, loot ~645k/h. Monsters: Diremaw, Deepworm. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6).
+- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1.67M Raw XP/h (level 800). Biggest round: 41% of your HP + Magic Shield. 92 spawns. Supplies ~356k/h, loot ~584k/h. Monsters: Lich, Fire Elemental, Behemoth. Kit: earth is weak here: Forked Glacier + Avalanche, no Thorns. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel).
+- **Not modelled:** the end-game areas of the [Rotten Blood Quest](https://tibia.fandom.com/wiki/Rotten_Blood_Quest) and the [Soul War Quest](https://tibia.fandom.com/wiki/Soul_War_Quest). Their hits are far over 50% of the modelled druid's health, so they need better gear, Forge tiers, Magic Shield and defensive Wheel picks first.
+
+**Gear:** Moonsilver Spirit Mask (800: magic level +4, physical 3%, energy 8%) on top of the 600–800 set. **Rotation, imbuements:** as 600–800.
+
+**Wheel of Destiny:** bonus points bring every step down; the new cap is 160: Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.
