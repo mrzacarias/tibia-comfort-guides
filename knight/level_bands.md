@@ -13,7 +13,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 - **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](guide.md#task-board-bounty-and-weekly-tasks).
 - **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you). Wheel and RTC walkthrough for knights (Portuguese video): [Pacifista Tibiano](https://www.youtube.com/watch?v=tgddRwgvpJQ).
-- **Every rotation has a cheap version.** The best one kills fastest; the cheap one spends far fewer potions, which matters most before level 150 and on servers where potions are expensive.
+- **Every rotation has a cheap version.** The best one kills fastest; the cheap one spends far fewer potions, which matters most before level 150, while the loot is still small.
 - **More detail:** routes, every hunting ground per band and how the model works are in the [full knight guide](guide.md), [box hunting at 90+](box_hunting_90.md) and [the long game](progression.md).
 
 ## Level 0–50: Newhaven and Targuna
@@ -21,10 +21,10 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 **Hunt**
 
 - **Newhaven:** rush the first levels and do its two quests before you leave (you can't go back): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) and [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
-- **Targuna:** do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) and the Reliable Ram mount (Burning Heat, level 12). With the hunting along the way they take you close to level 50.
+- **Targuna:** do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) and the Reliable Ram mount (Burning Heat, level 12). With the hunting along the way they take you close to level 50 on OTs (higher rates); on Global, to about 20–25, and Targuna's hunts carry you on from there.
 - **Main: [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2)**: ~53k → ~57k → ~63k Raw XP/h (level 20 → 30 → 40). Biggest round: 12% of your HP. 39 spawns. Supplies ~3k/h, loot ~39k/h. Monsters: Infernoid Blob, Infernoid Hound, Infernoid Soul. Access: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (Burning Heat mission, from level 12). Targuna, portal in Emiliana's house. Fire monsters, weak, and they drop plenty of basic health and mana potions you will use later.
 - [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2): ~42k → ~51k Raw XP/h (level 20 → 30). Biggest round: 12% of your HP. 86 spawns. Supplies ~5k/h, loot ~48k/h. Monsters: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Access: Targuna, then Sterling's sea turtle (free). More gold, a bit less XP.
-- [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2): ~132k Raw XP/h (level 40). Biggest round: none with a Stealth Ring (they can't see you); without it, 114% of your HP. 49 spawns. Supplies none, loot ~73k/h. Monsters: Stonerefiner. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. From 40, if you can pay the rings (one every 10 minutes): about twice the XP of Targuna. Main hunt of the next band.
+- [Edron Earth Elemental Cave (-1)](https://tibiamaps.io/map#33158,31719,8:2): ~89k → ~123k Raw XP/h (level 40 → 50). Biggest round: 33% of your HP. 17 spawns. Supplies ~25k/h, loot ~21k/h. Monsters: Earth Elemental. Access: Edron 317 / ~1.3 min. From 40; few spawns.
 
 **Gear**
 
@@ -44,13 +44,13 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Wheel of Destiny:** opens at 51 (promoted, premium).
 
-**Move on when:** Targuna quests done, level 40–50, and gold for Stealth Rings. Promotion at 20 first (20k gold, King Tibianus in Thais).
+**Move on when:** Targuna quests done, level 50, and gold for Stealth Rings. Promotion at 20 first (20k gold, King Tibianus in Thais).
 
 ## Level 50–120: Stonerefiners
 
 **Hunt**
 
-- **Main: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~195k → ~214k Raw XP/h (level 50 → 60). Biggest round: none with a Stealth Ring (they can't see you); without it, 91% of your HP. 49 spawns. Supplies none, loot ~109k/h. Monsters: Stonerefiner. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. About the same up to 120. Always wear the Stealth Ring here (about 6 an hour). The Corym Vanguards on the way down can see you: carry a few health potions. Instances help a lot on new servers, where it is always full.
+- **Main: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~195k → ~214k Raw XP/h (level 50 → 60). Biggest round: none with a Stealth Ring (they can't see you); without it, 91% of your HP. 49 spawns. Supplies 6 Stealth Rings an hour, plus mana potions if you cast past your regeneration, loot ~109k/h. Monsters: Stonerefiner. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. About the same up to 120. Always wear the Stealth Ring here (about 6 an hour). The Corym Vanguards on the way down can see you: carry a few health potions. Instances help a lot on new servers, where it is always full.
 - [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~166k → ~204k Raw XP/h (level 50 → 70). Biggest round: 36% of your HP. 33 spawns. Supplies ~24k/h, loot ~147k/h. Monsters: Mutated Rat, Mutated Tiger, Undead Gladiator. Access: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (mission 5 started, which opens the Arena and Zoo Quarter gate). Yalahar 193 / ~48 s.
 - [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2): ~311k → ~355k Raw XP/h (level 90 → 120). Biggest round: 39% of your HP. 55 spawns. Supplies ~30k/h, loot ~131k/h. Monsters: Yielothax. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) up to mission 2 (Farmine, then the portal on top of the Raging Mage tower in southern Zao).
 - [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2): ~413k → ~461k Raw XP/h (level 100 → 120). Biggest round: 40% of your HP. 17 spawns. Supplies ~45k/h, loot ~71k/h. Monsters: Dragon Lord. Access: Darashia 227 / ~0.9 min. Few spawns: one team at a time. Skin the dragon lords with an Obsidian Knife.
@@ -99,7 +99,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** always the basic kit: Basic Void on weapon and helmet (6% mana leech), Basic Vampirism on the armor (5% life leech). Area damage splits the leech between the monsters hit. With money to spare: Basic Strike (critical) on a second weapon slot, about +1% damage; Basic Slash (+1 sword) is about +0.9%.
 
-**Wheel of Destiny:** keep every point in Combat Mastery's quarter. Some OTs sell Promotion Scrolls for task points, which brings Combat Mastery much earlier; on Global the 50 extra points come from [Bakragore](https://tibia.fandom.com/wiki/Bakragore) only.
+**Wheel of Destiny:** Combat Mastery I at about 170 on the new Wheel (Winter Update; Global and RubinOT): every point in its quarter, plus 5 extra points from the 2,500 task points an NPC in Thais gives you. [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) gives 10 more points to any vocation (it ends at level 275, 847.8k XP, slow). Servers still on the old Wheel: Combat Mastery at 300 (250 points in its quarter). What it does: +1% damage per 12% of the target's missing health, doubled two-handed; less damage taken at low health, doubled with a shield.
 
 **Move on when:** level 200 and Supreme Health Potions affordable; Forbidden Temple (Carlin) is the next main hunt.
 
@@ -126,9 +126,9 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** basic kit; Cobra Sword has 2 slots: Basic Void + Basic Vampirism on it, Basic Void on the helmet, and the armor slot for a protection of the hunt's main element. Rich: Intricate Void (5%) and Intricate Strike (about +2% damage).
 
-**Wheel of Destiny:** still Combat Mastery's quarter. At 300 you have its 250 points.
+**Wheel of Destiny:** Fierce Berserk's augment (exori gran −30 mana), then hit points. Old Wheel: still Combat Mastery's quarter until 300.
 
-**Move on when:** level 300 and Combat Mastery on.
+**Move on when:** level 300.
 
 ## Level 300–400
 
@@ -154,7 +154,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** 2-slot pieces now: weapon Void + Vampirism, helmet Void + Basic Slash, armor Vampirism + a protection. Rich: Intricate Void (5%) and Vampirism (10%), Powerful Strike (about +4.5% damage) in place of the weapon's Vampirism once the armor leeches.
 
-**Wheel of Destiny:** Combat Mastery I at 300 (+1% damage per 12% of the target's missing health, doubled two-handed; less damage taken at low health, doubled with a shield). Then Fierce Berserk's augment (exori gran −30 mana) around 350.
+**Wheel of Destiny:** points toward Combat Mastery's second stage, gems in the sockets you pass. Old Wheel: Combat Mastery I at 300, Fierce Berserk's augment around 350.
 
 **Move on when:** level 400; Asura Palace and the Deeplings Library open up.
 
@@ -177,7 +177,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** Powerful Void (8%) and Powerful Vampirism (25%) when they pay; Powerful Strike on the weapon; protections of the hunt's element on the armor.
 
-**Wheel of Destiny:** Combat Mastery II at 550 (500 points in its quarter: +1% per 10% instead of 12%). Gems in the sockets you pass.
+**Wheel of Destiny:** Combat Mastery II (+1% per 10% instead of 12%): 550 on the old Wheel (500 points in its quarter), earlier on the new one. Gems in the sockets you pass.
 
 **Move on when:** level 600.
 
@@ -212,4 +212,4 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Gear, rotation, imbuements:** as 600–800.
 
-**Wheel of Destiny:** Combat Mastery III needs its whole quarter (1,000 points): level 1,050, or 1,000 with all 50 Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore).
+**Wheel of Destiny:** Combat Mastery III needs its whole quarter: on the old Wheel 1,000 points (level 1,050, or 1,000 with all 50 Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore)), earlier on the new one.

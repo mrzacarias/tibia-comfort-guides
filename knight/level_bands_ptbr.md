@@ -13,7 +13,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 - **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
 - **Charms:** libere conforme os charm points chegam; o que cada um faz na [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (os helpers dos clients):** toda rotação abaixo está como cura por % de vida, pots por % de vida ou mana, e ataques em ordem de prioridade com o mínimo de monstros ("2+" = dois ou mais em volta). Wheel e RTC de knight em vídeo: [Pacifista Tibiano](https://www.youtube.com/watch?v=tgddRwgvpJQ).
-- **Toda rotação tem uma versão barata.** A melhor mata mais rápido; a barata gasta bem menos pot, o que pesa mais antes do level 150 e em servidor onde pot é cara.
+- **Toda rotação tem uma versão barata.** A melhor mata mais rápido; a barata gasta bem menos pot, o que pesa mais antes do level 150, enquanto o loot ainda é pequeno.
 - **Mais detalhe:** rotas, todas as hunts por faixa e como o modelo funciona estão no [guia completo de knight](guide_ptbr.md), [box hunting no 90+](box_hunting_90_ptbr.md) e [o jogo longo](progression_ptbr.md).
 
 ## Level 0–50: Newhaven e Targuna
@@ -21,10 +21,10 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 **Hunt**
 
 - **Newhaven:** pegue os primeiros levels rápido e faça as duas quests antes de sair (não dá pra voltar): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) e [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
-- **Targuna:** faça as três missões da [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) e a montaria Reliable Ram (Burning Heat, level 12). Com a hunt no caminho, elas te deixam perto do level 50.
+- **Targuna:** faça as três missões da [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) e a montaria Reliable Ram (Burning Heat, level 12). Com a hunt no caminho, elas te deixam perto do level 50 em OT (rate maior); no Global, lá pelo 20–25, e as hunts de Targuna te levam daí pra frente.
 - **Principal: [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2)**: ~53k → ~57k → ~63k Raw XP/h (level 20 → 30 → 40). Pior round: 12% da sua vida. 39 spawns. Supplies ~3k/h, loot ~39k/h. Monstros: Infernoid Blob, Infernoid Hound, Infernoid Soul. Acesso: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal na casa da Emiliana. Monstros de fogo, fracos, e dropam bastante pot básica de vida e mana que você vai usar depois.
 - [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2): ~42k → ~51k Raw XP/h (level 20 → 30). Pior round: 12% da sua vida. 86 spawns. Supplies ~5k/h, loot ~48k/h. Monstros: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Acesso: Targuna, depois a tartaruga do Sterling (grátis). Mais gold, um pouco menos de XP.
-- [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2): ~132k Raw XP/h (level 40). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, 114% da sua vida. 49 spawns. Supplies nenhum, loot ~73k/h. Monstros: Stonerefiner. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. A partir do 40, se puder pagar os anéis (um a cada 10 minutos): uns 2x a XP de Targuna. Hunt principal da próxima faixa.
+- [Edron Earth Elemental Cave (-1)](https://tibiamaps.io/map#33158,31719,8:2): ~89k → ~123k Raw XP/h (level 40 → 50). Pior round: 33% da sua vida. 17 spawns. Supplies ~25k/h, loot ~21k/h. Monstros: Earth Elemental. Acesso: Edron 317 / ~1.3 min. A partir do 40; poucos spawns.
 
 **Gear**
 
@@ -44,13 +44,13 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Wheel of Destiny:** abre no 51 (promovido, premium).
 
-**Avance quando:** quests de Targuna feitas, level 40–50 e gold pros Stealth Rings. Promotion no 20 antes (20k de gold, King Tibianus em Thais).
+**Avance quando:** quests de Targuna feitas, level 50 e gold pros Stealth Rings. Promotion no 20 antes (20k de gold, King Tibianus em Thais).
 
 ## Level 50–120: Stonerefiners
 
 **Hunt**
 
-- **Principal: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~195k → ~214k Raw XP/h (level 50 → 60). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, 91% da sua vida. 49 spawns. Supplies nenhum, loot ~109k/h. Monstros: Stonerefiner. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. Mais ou menos igual até o 120. Sempre com Stealth Ring aqui (uns 6 por hora). Os Corym Vanguards na descida te veem: leve algumas pots de vida. Instância ajuda MUITO em servidor novo, onde está sempre lotado.
+- **Principal: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~195k → ~214k Raw XP/h (level 50 → 60). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, 91% da sua vida. 49 spawns. Supplies 6 Stealth Rings por hora, mais mana pot se você castar além da regeneração, loot ~109k/h. Monstros: Stonerefiner. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. Mais ou menos igual até o 120. Sempre com Stealth Ring aqui (uns 6 por hora). Os Corym Vanguards na descida te veem: leve algumas pots de vida. Instância ajuda MUITO em servidor novo, onde está sempre lotado.
 - [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~166k → ~204k Raw XP/h (level 50 → 70). Pior round: 36% da sua vida. 33 spawns. Supplies ~24k/h, loot ~147k/h. Monstros: Mutated Rat, Mutated Tiger, Undead Gladiator. Acesso: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (missão 5 iniciada, o que abre o portão do Arena and Zoo Quarter). Yalahar 193 / ~48 s.
 - [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2): ~311k → ~355k Raw XP/h (level 90 → 120). Pior round: 39% da sua vida. 55 spawns. Supplies ~30k/h, loot ~131k/h. Monstros: Yielothax. Acesso: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao).
 - [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2): ~413k → ~461k Raw XP/h (level 100 → 120). Pior round: 40% da sua vida. 17 spawns. Supplies ~45k/h, loot ~71k/h. Monstros: Dragon Lord. Acesso: Darashia 227 / ~0.9 min. Poucos spawns: um time por vez. Tire o couro dos dragon lords com Obsidian Knife.
@@ -99,7 +99,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** sempre o kit básico: Basic Void na arma e no capacete (6% de mana leech), Basic Vampirism na armadura (5% de life leech). Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) num segundo slot da arma, uns +1% de dano; Basic Slash (+1 sword) dá uns +0,9%.
 
-**Wheel of Destiny:** todo ponto no quarto do Combat Mastery. Alguns OTs vendem Promotion Scrolls por task points, o que adianta muito o Combat Mastery; no Global os 50 pontos extras só vêm do [Bakragore](https://tibia.fandom.com/wiki/Bakragore).
+**Wheel of Destiny:** Combat Mastery I por volta do 170 na Wheel nova (Winter Update; Global e RubinOT): todo ponto no quarto dele, mais 5 pontos extras dos 2.500 task points que um NPC em Thais te dá. A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Servidores ainda na Wheel antiga: Combat Mastery no 300 (250 pontos no quarto). O que faz: +1% de dano a cada 12% de vida que o alvo perdeu, dobrado com duas mãos; menos dano recebido com pouca vida, dobrado com escudo.
 
 **Avance quando:** level 200 e Supreme Health Potion cabendo no bolso; Forbidden Temple (Carlin) é a próxima hunt principal.
 
@@ -126,9 +126,9 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** kit básico; a Cobra Sword tem 2 slots: Basic Void + Basic Vampirism nela, Basic Void no capacete, e o slot da armadura pra proteção do elemento principal da hunt. Com grana: Intricate Void (5%) e Intricate Strike (uns +2% de dano).
 
-**Wheel of Destiny:** ainda o quarto do Combat Mastery. No 300 você tem os 250 pontos dele.
+**Wheel of Destiny:** augment do Fierce Berserk (exori gran −30 de mana), depois vida. Wheel antiga: ainda o quarto do Combat Mastery até o 300.
 
-**Avance quando:** level 300 e Combat Mastery ativo.
+**Avance quando:** level 300.
 
 ## Level 300–400
 
@@ -154,7 +154,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** peças de 2 slots agora: arma Void + Vampirism, capacete Void + Basic Slash, armadura Vampirism + proteção. Com grana: Intricate Void (5%) e Vampirism (10%), Powerful Strike (uns +4,5% de dano) no lugar do Vampirism da arma quando a armadura já der leech.
 
-**Wheel of Destiny:** Combat Mastery I no 300 (+1% de dano a cada 12% de vida que o alvo perdeu, dobrado com duas mãos; menos dano recebido com pouca vida, dobrado com escudo). Depois o augment do Fierce Berserk (exori gran −30 de mana) por volta do 350.
+**Wheel of Destiny:** pontos rumo ao segundo estágio do Combat Mastery, gemas nos encaixes pelo caminho. Wheel antiga: Combat Mastery I no 300, augment do Fierce Berserk por volta do 350.
 
 **Avance quando:** level 400; Asura Palace e Deeplings Library liberam.
 
@@ -177,7 +177,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** Powerful Void (8%) e Powerful Vampirism (25%) quando pagar; Powerful Strike na arma; proteção do elemento da hunt na armadura.
 
-**Wheel of Destiny:** Combat Mastery II no 550 (500 pontos no quarto: +1% a cada 10% em vez de 12%). Gemas nos encaixes pelo caminho.
+**Wheel of Destiny:** Combat Mastery II (+1% a cada 10% em vez de 12%): 550 na Wheel antiga (500 pontos no quarto), antes na nova. Gemas nos encaixes pelo caminho.
 
 **Avance quando:** level 600.
 
@@ -212,4 +212,4 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Gear, rotação, imbuements:** igual ao 600–800.
 
-**Wheel of Destiny:** Combat Mastery III pede o quarto inteiro (1.000 pontos): level 1.050, ou 1.000 com os 50 Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore).
+**Wheel of Destiny:** Combat Mastery III pede o quarto inteiro: na Wheel antiga 1.000 pontos (level 1.050, ou 1.000 com os 50 Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore)), antes na nova.
