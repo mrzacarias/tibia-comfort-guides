@@ -15,7 +15,7 @@ Short version of the sorcerer guides, one block per level band: where to hunt, w
 - **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](../sorcerer/guide.md#task-board-bounty-and-weekly-tasks).
 - **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you).
-- **Spells, not runes.** A sorcerer's attacks only cost mana. Runes help only between levels 30 and 38, before the waves; after that, in these hunts, your spells already kill as fast as the monsters respawn. The cheap rotation skips Hell's Core and drinks later.
+- **Runes with Death Echo.** An Avalanche rune (or Great Fireball where ice is weak) between Death Echo casts is a strong combo, and runes cost less than the mana potions extra spells burn: keep them in the rotation for a long time. The Raw XP/h numbers count waves in those turns, so treat them as a ranking. The cheap rotation skips Hell's Core and drinks later.
 - **More detail:** every hunting ground per band and how the model works are in the [full sorcerer guide](../sorcerer/guide.md) and [0 to 100](../sorcerer/zero_to_100.md).
 
 ## Level 0–50: Newhaven and Targuna
@@ -40,7 +40,7 @@ Short version of the sorcerer guides, one block per level band: where to hunt, w
 
 - **Heal:** exura (level 8) at 90% HP; exura gran (20) at 70%; exura vita (30) at 40%. Health Potion at 50% when the spells are not enough.
 - **Mana:** Mana Potion at 60%.
-- **Best damage:** 2+: exevo vis hur (38: Energy Wave, every 8 s) > exevo gran flam hur (38: Great Fire Wave, every 4 s) > exevo flam hur (18: Fire Wave). From 30 to 38 add an Avalanche or Great Fireball rune after exevo flam hur: about +13% Raw XP/h at Aragonia (level 30). From 38 the two waves fill every turn and runes add nothing. 1: a strike on the element the monster is weakest to: exori flam (8), exori vis (12), exori mort (16). Waves hit a cone in front of you: let the monsters bunch up, then face them.
+- **Best damage:** 2+: exevo vis hur (38: Energy Wave, every 8 s) > exevo gran flam hur (38: Great Fire Wave, every 4 s) > Avalanche or Great Fireball rune (30) > exevo flam hur (18: Fire Wave). The rune adds about +13% Raw XP/h at Aragonia (level 30); keep runes in the rotation from here on. 1: a strike on the element the monster is weakest to: exori flam (8), exori vis (12), exori mort (16). Waves hit a cone in front of you: let the monsters bunch up, then face them.
 - **Never auto attack alone:** always keep at least one attack spell going with your wand, even a weak infir one (exori infir vis: level 1, 6 mana, until exori flam at 8). Anything hitting along with the wand, however cheap and weak, about doubles your damage early on.
 - **Cheap supplies:** skip the runes: the waves and strikes only cost mana.
 
@@ -71,8 +71,8 @@ Short version of the sorcerer guides, one block per level band: where to hunt, w
 
 - **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies (sorcerers cannot drink Strong Health Potions).
 - **Mana:** best: Strong Mana Potion (50) at 70%, Great Mana Potion from 80, Superior Mana Potion from 100. Cheap: the same at 50%.
-- **Best damage:** stance Master of Flames (uteta flam) on: fire spells +4% base damage. 8+: exevo gran mas flam (60: Hell's Core, every 40 s) first. 2+: exevo vis hur > exevo gran flam hur. 1: strike on the weakest element.
-- **Cheap supplies:** skip Hell's Core (1,100 mana); waves and strikes only.
+- **Best damage:** stance Master of Flames (uteta flam) on: fire spells +4% base damage. 8+: exevo gran mas flam (60: Hell's Core, every 40 s) first. 2+: exevo vis hur > exevo gran flam hur > Avalanche or Great Fireball rune. 1: strike on the weakest element.
+- **Cheap supplies:** skip Hell's Core (1,100 mana).
 
 **Imbuements:** from about 80–100, when the loot pays: Basic Void (3% mana leech) on the helmet and the wand, Basic Vampirism (5% life leech) on the armor.
 
@@ -100,9 +100,9 @@ Short version of the sorcerer guides, one block per level band: where to hunt, w
 
 - **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies.
 - **Mana:** best: Superior Mana Potion at 70%, Ultimate Mana Potion from 130 if mana runs short. Cheap: Great Mana Potion at 50%.
-- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Then exevo vis hur > exevo gran flam hur on 2+. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
+- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Between Echo casts, an Avalanche rune (or Great Fireball where ice is weak) on 2+: Death Echo + Avalanche is the core combo, and runes cost less than the mana potions extra spells burn. Keep runes in the rotation for a long time. Waves (exevo vis hur > exevo gran flam hur) when the monsters line up in front of you. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
 - **Second stance (175):** Sap Strength, on top of the elemental one: every monster you hit deals 10% less damage. The comfort pick; Expose Weakness (+8% elemental pierce) for more damage.
-- **Cheap supplies:** skip Hell's Core and drink mana potions at 50%; the combo and the waves only cost mana.
+- **Cheap supplies:** skip Hell's Core and drink mana potions at 50%; keep Death Echo + Avalanche.
 
 **Imbuements:** the basic kit: Basic Void + Basic Vampirism on the 2-slot wand, Basic Void on the helmet, Basic Vampirism on the armor. Area damage splits the leech between the monsters hit.
 
@@ -130,7 +130,7 @@ Short version of the sorcerer guides, one block per level band: where to hunt, w
 
 - **Heal:** exura gran at 90% HP; exura vita at 50%.
 - **Mana:** Superior Mana Potion at 70%; Ultimate Mana Potion when the pool outgrows it.
-- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Then exevo vis hur > exevo gran flam hur on 2+. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
+- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Between Echo casts, an Avalanche rune (or Great Fireball where ice is weak) on 2+: Death Echo + Avalanche is the core combo, and runes cost less than the mana potions extra spells burn. Keep runes in the rotation for a long time. Waves (exevo vis hur > exevo gran flam hur) when the monsters line up in front of you. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
 - **From 275 (Wheel stage 1):** Death Echo every 4 s, the same rhythm as exevo gran flam hur, so under Master of Flames the two simply alternate.
 
 **Imbuements:** 2-slot helmet now: Void + Basic Epiphany (+1 magic level); wand Void + Vampirism; armor Vampirism. Rich: Intricate Void (5%), Vampirism (10%) and Epiphany (+2).

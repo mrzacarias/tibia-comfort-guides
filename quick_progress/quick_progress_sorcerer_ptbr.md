@@ -15,7 +15,7 @@ Versão curta dos guias de sorcerer, um bloco por faixa de level: onde caçar, o
 - **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](../sorcerer/guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
 - **Charms:** libere conforme os charm points chegam; o que cada um faz na [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (os helpers dos clients):** toda rotação abaixo está como cura por % de vida, pots por % de vida ou mana, e ataques em ordem de prioridade com o mínimo de monstros ("2+" = dois ou mais em volta).
-- **Magia, não runa.** Os ataques do sorcerer só custam mana. Runa só ajuda entre os levels 30 e 38, antes das waves; depois disso, nessas hunts, suas magias já matam tão rápido quanto os monstros nascem. A rotação barata pula o Hell's Core e bebe mais tarde.
+- **Runa junto do Death Echo.** Uma runa Avalanche (ou Great Fireball onde gelo é fraco) entre os Death Echo é um combo forte, e runa custa menos que as mana pots que magia extra queima: mantenha na rotação por muito tempo. Os números de Raw XP/h contam waves nesses turnos, então use como ranking. A rotação barata pula o Hell's Core e bebe mais tarde.
 - **Mais detalhe:** todas as hunts por faixa e como o modelo funciona estão no [guia completo de sorcerer](../sorcerer/guide_ptbr.md) e no [0 a 100](../sorcerer/zero_to_100_ptbr.md).
 
 ## Level 0–50: Newhaven e Targuna
@@ -40,7 +40,7 @@ Versão curta dos guias de sorcerer, um bloco por faixa de level: onde caçar, o
 
 - **Cura:** exura (level 8) com 90% de vida; exura gran (20) com 70%; exura vita (30) com 40%. Health Potion com 50% quando as magias não bastam.
 - **Mana:** Mana Potion com 60%.
-- **Melhor dano:** 2+: exevo vis hur (38: Energy Wave, a cada 8 s) > exevo gran flam hur (38: Great Fire Wave, a cada 4 s) > exevo flam hur (18: Fire Wave). Do 30 ao 38 coloque uma runa Avalanche ou Great Fireball depois do exevo flam hur: uns +13% de Raw XP/h em Aragonia (level 30). A partir do 38 as duas waves ocupam todo turno e runa não soma nada. 1: uma strike no elemento mais fraco do monstro: exori flam (8), exori vis (12), exori mort (16). Waves batem num cone na sua frente: deixe os monstros juntarem e vire pra eles.
+- **Melhor dano:** 2+: exevo vis hur (38: Energy Wave, a cada 8 s) > exevo gran flam hur (38: Great Fire Wave, a cada 4 s) > runa Avalanche ou Great Fireball (30) > exevo flam hur (18: Fire Wave). A runa dá uns +13% de Raw XP/h em Aragonia (level 30); mantenha runa na rotação daqui pra frente. 1: uma strike no elemento mais fraco do monstro: exori flam (8), exori vis (12), exori mort (16). Waves batem num cone na sua frente: deixe os monstros juntarem e vire pra eles.
 - **Nunca só no auto attack:** tenha sempre pelo menos uma magia de ataque junto da wand, mesmo uma infir fraca (exori infir vis: level 1, 6 de mana, até o exori flam no 8). Qualquer coisa batendo junto com a wand, por mais barata e fraca, praticamente dobra seu dano no começo do jogo.
 - **Supplies baratos:** pule as runas: as waves e strikes só custam mana.
 
@@ -71,8 +71,8 @@ Versão curta dos guias de sorcerer, um bloco por faixa de level: onde caçar, o
 
 - **Cura:** exura gran com 90% de vida; exura vita com 50%. Health Potion só em emergência (sorcerer não bebe Strong Health Potion).
 - **Mana:** melhor: Strong Mana Potion (50) com 70%, Great Mana Potion a partir do 80, Superior Mana Potion a partir do 100. Barato: as mesmas com 50%.
-- **Melhor dano:** stance Master of Flames (uteta flam) ligada: magias de fogo +4% de dano base. 8+: exevo gran mas flam (60: Hell's Core, a cada 40 s) primeiro. 2+: exevo vis hur > exevo gran flam hur. 1: strike no elemento mais fraco.
-- **Supplies baratos:** pule o Hell's Core (1.100 de mana); só waves e strikes.
+- **Melhor dano:** stance Master of Flames (uteta flam) ligada: magias de fogo +4% de dano base. 8+: exevo gran mas flam (60: Hell's Core, a cada 40 s) primeiro. 2+: exevo vis hur > exevo gran flam hur > runa Avalanche ou Great Fireball. 1: strike no elemento mais fraco.
+- **Supplies baratos:** pule o Hell's Core (1.100 de mana).
 
 **Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) no capacete e na wand, Basic Vampirism (5% de life leech) na armadura.
 
@@ -100,9 +100,9 @@ Versão curta dos guias de sorcerer, um bloco por faixa de level: onde caçar, o
 
 - **Cura:** exura gran com 90% de vida; exura vita com 50%. Health Potion só em emergência.
 - **Mana:** melhor: Superior Mana Potion com 70%, Ultimate Mana Potion a partir do 130 se a mana não fechar. Barato: Great Mana Potion com 50%.
-- **Melhor dano (o combo do Death Echo):** uma stance por hunt; cada linha de hunt diz a melhor. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, uma área 5x5 que bate de novo 1 s depois com metade) primeiro. **Master of Flames** (uteta flam): exevo gran flam hur 2+ primeiro, depois exevo mort ora: a magia de fogo transforma sua próxima magia em fogo, então o Echo bate como fogo. **Master of Thunder** (uteta vis): exevo vis hur 2+, ou exori vis no alvo, logo antes de cada exevo mort ora: um Echo de energia. Depois exevo vis hur > exevo gran flam hur com 2+. 8+: exevo gran mas flam (Hell's Core) primeiro. 1: uma strike no elemento mais fraco.
+- **Melhor dano (o combo do Death Echo):** uma stance por hunt; cada linha de hunt diz a melhor. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, uma área 5x5 que bate de novo 1 s depois com metade) primeiro. **Master of Flames** (uteta flam): exevo gran flam hur 2+ primeiro, depois exevo mort ora: a magia de fogo transforma sua próxima magia em fogo, então o Echo bate como fogo. **Master of Thunder** (uteta vis): exevo vis hur 2+, ou exori vis no alvo, logo antes de cada exevo mort ora: um Echo de energia. Entre os Echo, uma runa Avalanche (ou Great Fireball onde gelo é fraco) com 2+: Death Echo + Avalanche é o combo principal, e runa custa menos que as mana pots que magia extra queima. Mantenha runa na rotação por muito tempo. Waves (exevo vis hur > exevo gran flam hur) quando os monstros se alinham na sua frente. 8+: exevo gran mas flam (Hell's Core) primeiro. 1: uma strike no elemento mais fraco.
 - **Segunda stance (175):** Sap Strength, junto da elemental: todo monstro que você acerta dá 10% menos dano. A escolha confortável; Expose Weakness (+8% de pierce elemental) pra mais dano.
-- **Supplies baratos:** pule o Hell's Core e beba mana pot com 50%; o combo e as waves só custam mana.
+- **Supplies baratos:** pule o Hell's Core e beba mana pot com 50%; mantenha Death Echo + Avalanche.
 
 **Imbuements:** o kit básico: Basic Void + Basic Vampirism na wand de 2 slots, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos.
 
@@ -130,7 +130,7 @@ Versão curta dos guias de sorcerer, um bloco por faixa de level: onde caçar, o
 
 - **Cura:** exura gran com 90% de vida; exura vita com 50%.
 - **Mana:** Superior Mana Potion com 70%; Ultimate Mana Potion quando a mana passar dela.
-- **Melhor dano (o combo do Death Echo):** uma stance por hunt; cada linha de hunt diz a melhor. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, uma área 5x5 que bate de novo 1 s depois com metade) primeiro. **Master of Flames** (uteta flam): exevo gran flam hur 2+ primeiro, depois exevo mort ora: a magia de fogo transforma sua próxima magia em fogo, então o Echo bate como fogo. **Master of Thunder** (uteta vis): exevo vis hur 2+, ou exori vis no alvo, logo antes de cada exevo mort ora: um Echo de energia. Depois exevo vis hur > exevo gran flam hur com 2+. 8+: exevo gran mas flam (Hell's Core) primeiro. 1: uma strike no elemento mais fraco.
+- **Melhor dano (o combo do Death Echo):** uma stance por hunt; cada linha de hunt diz a melhor. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, uma área 5x5 que bate de novo 1 s depois com metade) primeiro. **Master of Flames** (uteta flam): exevo gran flam hur 2+ primeiro, depois exevo mort ora: a magia de fogo transforma sua próxima magia em fogo, então o Echo bate como fogo. **Master of Thunder** (uteta vis): exevo vis hur 2+, ou exori vis no alvo, logo antes de cada exevo mort ora: um Echo de energia. Entre os Echo, uma runa Avalanche (ou Great Fireball onde gelo é fraco) com 2+: Death Echo + Avalanche é o combo principal, e runa custa menos que as mana pots que magia extra queima. Mantenha runa na rotação por muito tempo. Waves (exevo vis hur > exevo gran flam hur) quando os monstros se alinham na sua frente. 8+: exevo gran mas flam (Hell's Core) primeiro. 1: uma strike no elemento mais fraco.
 - **A partir do 275 (estágio 1 da Wheel):** Death Echo a cada 4 s, o mesmo ritmo do exevo gran flam hur, então com Master of Flames os dois só alternam.
 
 **Imbuements:** capacete de 2 slots agora: Void + Basic Epiphany (+1 de magic level); wand Void + Vampirism; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Epiphany (+2).
