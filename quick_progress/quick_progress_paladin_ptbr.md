@@ -74,7 +74,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) e Basic Vampirism (5% de life leech) no arco, Basic Void no capacete, Basic Vampirism na armadura. Com Stealth Ring você não toma dano, então os Voids vêm primeiro.
 
-**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Coloque primeiro nos upgrades dos Barrages. O upgrade de cada Barrage fica em duas fatias: a primeira fatia cheia dá o estágio 1, as duas dão o estágio 2, e uma fatia só abre quando uma fatia vizinha está cheia. Ethereal Barrage: +10% de life leech, depois +10% de chance de crítico. Divine Barrage: +8% de dano base, depois +12%. A ordem, com os levels sem pontos bônus: (1) quarto Sudoeste (o do Divine Empowerment), a fatia pequena encostada no centro: Ethereal Barrage estágio 1 com 50 pontos, level 100. (2) quarto Sudeste (o do Avatar of Light): as fatias de 50 e 75, depois a de 100 do meio: Divine Barrage estágio 1 com 275 pontos, level 325. (3) quarto Noroeste (o do Gift of Life): as fatias de 50 e 75, depois a de 100 de baixo: Divine Barrage estágio 2 com 500 pontos, level 550. (4) quarto Nordeste (o do Divine Grenade): anel por anel até a fatia de 200 do canto: Ethereal Barrage estágio 2 com 1.075 pontos, com os estágios do Divine Grenade no caminho. Passe o mouse na fatia no jogo pra conferir o ícone do Barrage.
+**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Coloque primeiro nos upgrades dos Barrages. O upgrade de cada Barrage fica em duas fatias: a primeira fatia cheia dá o estágio 1, as duas dão o estágio 2, e uma fatia só abre quando uma fatia vizinha está cheia. Ethereal Barrage: +10% de life leech, depois +10% de chance de crítico. Divine Barrage: +8% de dano base, depois mais 12% (+20% no total). A ordem, com os levels sem pontos bônus: (1) quarto Sudoeste, a fatia pequena encostada no centro: Ethereal Barrage estágio 1 com 50 pontos, level 100. (2) quarto Sudeste: as fatias de 50 e 75, depois a de 100 do meio: Divine Barrage estágio 1 com 275 pontos, level 325. (3) quarto Noroeste: as fatias de 50 e 75, depois a de 100 de baixo: Divine Barrage estágio 2 com 500 pontos, level 550. (4) quarto Nordeste: anel por anel até a fatia de 200 do canto: Ethereal Barrage estágio 2 com 1.075 pontos. Passe o mouse na fatia no jogo pra conferir o ícone do Barrage.
 
 **Avance quando:** level 120–150, gold pro Rift Bow e pras Diamond Arrows (a partir do 150), e a missão 2 da [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) feita (Global) pros Yielothax.
 
@@ -98,13 +98,13 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 - **Cura:** exura com 90% de vida; exura gran com 80%; exura gran san com 50%. Great Spirit Potion com 40%, Ultimate Spirit Potion a partir do 130.
 - **Mana:** melhor: Great Mana Potion com 60%. Barato: Great Mana Potion com 40%.
-- **Melhor dano:** Sharpshooter ligado; Diamond Arrows. 2+: Ethereal Barrage > Divine Barrage. Um alvo: exori gran con (90: Strong Ethereal Spear, a cada 8 s) > exori con. Com a primeira revelation (Wheel, abaixo): Divine Grenade com 6+ primeiro.
+- **Melhor dano:** Sharpshooter ligado; Diamond Arrows. 2+: Ethereal Barrage > Divine Barrage. Um alvo: exori gran con (90: Strong Ethereal Spear, a cada 8 s) > exori con.
 - **Supplies baratos:** Burst Arrows em vez de Diamond. Uma Diamond Arrow a cada 2 segundos são uns 234k de gold por hora, mais do que a maioria das hunts aqui dá de loot; Burst Arrows custam só a mana pra conjurar.
 - **Preset de pânico:** exura gran san + Divine Defiance (utori hur) numa tecla, e saia andando do grupo.
 
 **Imbuements:** o kit básico: Basic Void + Basic Vampirism no arco, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) no terceiro slot do arco; Basic Precision (+1 de distance, uns +1,6%) num capacete de 2 slots.
 
-**Wheel of Destiny:** passo 2 da ordem dos Barrages (faixa 50–120): as fatias do Sudeste rumo ao Divine Barrage estágio 1 (level 325). Pontos bônus adiantam todos os passos: 5 do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel), 10 da [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (qualquer vocação; termina no level 275, 847,8k de XP, chatinha). Nessa ordem as revelations vêm depois. Se quiser uma cedo: na Wheel nova (Winter Update 2026; Global e RubinOT) 125 pontos num quarto, passando pela fatia Revelation Mastery dele, dão o estágio 1 (level 175); a Wheel antiga pede 250 (level 300). Divine Grenade (Nordeste: uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) combina com pull grande; Divine Empowerment (Sudoeste: um campo 3x3 debaixo de você por 5 s, +8% de dano enquanto você fica nele; a cada 32 s) combina com box parado. Qualquer uma empurra os passos dos Barrages uns 125 levels pra frente.
+**Wheel of Destiny:** passo 2 da ordem dos Barrages (faixa 50–120): as fatias do Sudeste rumo ao Divine Barrage estágio 1 (level 325). Pontos bônus adiantam todos os passos: 5 do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel), 10 da [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (qualquer vocação; termina no level 275, 847,8k de XP, chatinha).
 
 **Avance quando:** level 200 e as Diamond Arrows pagas pelo loot; Forbidden Temple (Carlin) é a próxima hunt principal.
 
@@ -112,7 +112,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Hunt**
 
-- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~738k → ~858k → ~885k Raw XP/h (level 200 → 250 → 300). Pior round: 40% da sua vida. 267 spawns. Supplies ~302k/h (Diamond Arrows: ~234k disso), loot ~206k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
+- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~738k → ~858k → ~889k Raw XP/h (level 200 → 250 → 300). Pior round: 40% da sua vida. 267 spawns. Supplies ~302k/h (Diamond Arrows: ~234k disso), loot ~206k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
 - [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~590k → ~824k Raw XP/h (level 200 → 300). Pior round: 28% da sua vida. 293 spawns. Supplies ~315k/h (Diamond Arrows: ~234k disso), loot ~416k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. O melhor loot da faixa.
 - [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2): ~749k → ~749k Raw XP/h (level 250 → 300). Pior round: 36% da sua vida. 28 spawns. Supplies ~253k/h (Diamond Arrows: ~234k disso), loot ~293k/h. Monstros: Werewolf, War Wolf. Acesso: [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s. A partir do 250; poucos spawns.
 - [Pits of Inferno Dragon Lair](https://tibiamaps.io/map#32788,32335,12:2): ~795k Raw XP/h (level 300). Pior round: 39% da sua vida. 37 spawns. Supplies ~299k/h (Diamond Arrows: ~234k disso), loot ~155k/h. Monstros: Dragon Lord, Dragon. Acesso: [The Pits of Inferno Quest](https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest) (primeiras missões). Venore 580 / ~2.4 min. A partir de uns 300.
@@ -127,12 +127,12 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 - **Cura:** exura com 90% de vida; exura gran com 80%; exura gran san com 50%. Ultimate Spirit Potion com 40%.
 - **Mana:** Great Mana Potion com 60% (barato: 40%).
-- **Melhor dano:** Sharpshooter ligado; Divine Grenade 6+ > Ethereal Barrage 2+ > Divine Barrage 2+; um alvo: exori gran con > exori con. Testado no level 301: Ethereal Barrage 2+ > Divine Barrage 2+ deu 7% mais XP que exevo mas san em segundo.
+- **Melhor dano:** Sharpshooter ligado; Ethereal Barrage 2+ > Divine Barrage 2+; um alvo: exori gran con > exori con. Testado no level 301: Ethereal Barrage 2+ > Divine Barrage 2+ deu 7% mais XP que exevo mas san em segundo.
 - **Supplies baratos:** Burst Arrows; Ethereal Barrage 3+ > exori con 1+.
 
 **Imbuements:** capacete de 2 slots agora: Void + Basic Precision; arco Void + Vampirism + Strike; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Precision (+2).
 
-**Wheel of Destiny:** termine o passo 2 (Divine Barrage estágio 1 no level 325), depois o passo 3 no quarto Noroeste. Os números de Raw XP/h contam o Divine Grenade a partir do 300 e deixam os upgrades dos Barrages de fora, então nessa ordem os primeiros levels rendem um pouco menos e os seguintes um pouco mais que o listado.
+**Wheel of Destiny:** termine o passo 2 (Divine Barrage estágio 1 no level 325), depois o passo 3 no quarto Noroeste. Os números de Raw XP/h contam o Divine Barrage +8% a partir do 325 e +20% a partir do 550. O life leech do Ethereal Barrage economiza poção e fica de fora deles.
 
 **Avance quando:** level 300.
 
@@ -140,9 +140,9 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Hunt**
 
-- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~885k → ~952k → ~981k Raw XP/h (level 300 → 350 → 400). Pior round: 28% da sua vida. 267 spawns. Supplies ~288k/h (Diamond Arrows: ~234k disso), loot ~247k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
-- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~824k → ~903k Raw XP/h (level 300 → 400). Pior round: 38% da sua vida. 293 spawns. Supplies ~306k/h (Diamond Arrows: ~234k disso), loot ~581k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
-- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~703k → ~856k → ~866k Raw XP/h (level 300 → 350 → 400). Pior round: 34% da sua vida. 318 spawns. Supplies ~286k/h (Diamond Arrows: ~234k disso), loot ~341k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. Área enorme.
+- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~889k → ~963k → ~983k Raw XP/h (level 300 → 350 → 400). Pior round: 28% da sua vida. 267 spawns. Supplies ~288k/h (Diamond Arrows: ~234k disso), loot ~248k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~824k → ~925k Raw XP/h (level 300 → 400). Pior round: 38% da sua vida. 293 spawns. Supplies ~306k/h (Diamond Arrows: ~234k disso), loot ~581k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~703k → ~859k → ~866k Raw XP/h (level 300 → 350 → 400). Pior round: 34% da sua vida. 318 spawns. Supplies ~286k/h (Diamond Arrows: ~234k disso), loot ~341k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. Área enorme.
 - [Pits of Inferno Dragon Lair](https://tibiamaps.io/map#32788,32335,12:2): ~795k → ~844k Raw XP/h (level 300 → 350). Pior round: 39% da sua vida. 37 spawns. Supplies ~299k/h (Diamond Arrows: ~234k disso), loot ~155k/h. Monstros: Dragon Lord, Dragon. Acesso: [The Pits of Inferno Quest](https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest) (primeiras missões). Venore 580 / ~2.4 min.
 
 **Gear**
@@ -151,7 +151,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 - **Barato:** o set do 200–300; o Lion Longbow fica perto do Falcon Bow.
 - **Impacto:** Lion Longbow para Falcon Bow é só distance +1, uns +0,6% no level 350; gaste antes em Precision e Strike.
 
-**Rotação (RTC/KTC):** igual ao 200–300; Divine Empowerment antes de um box grande se você pegou.
+**Rotação (RTC/KTC):** igual ao 200–300.
 
 **Imbuements:** set Intricate; Powerful Void (8%) e Vampirism (25%) quando pagar.
 
@@ -163,10 +163,10 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Hunt**
 
-- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,10M → ~1,28M → ~1,38M Raw XP/h (level 400 → 500 → 600). Pior round: 37% da sua vida. 249 spawns. Supplies ~306k/h (Diamond Arrows: ~234k disso), loot ~555k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min. Área grande, loot ótimo.
-- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~923k → ~1,20M → ~1,29M Raw XP/h (level 400 → 500 → 600). Pior round: 34% da sua vida. 30 spawns. Supplies ~304k/h (Diamond Arrows: ~234k disso), loot ~524k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads. Poucos spawns.
-- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~822k → ~1,10M → ~1,18M Raw XP/h (level 400 → 500 → 600). Pior round: 39% da sua vida. 161 spawns. Supplies ~286k/h (Diamond Arrows: ~234k disso), loot ~307k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
-- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,25M Raw XP/h (level 600). Pior round: 40% da sua vida. 104 spawns. Supplies ~287k/h (Diamond Arrows: ~234k disso), loot ~643k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron). A partir de uns 600.
+- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,11M → ~1,30M → ~1,39M Raw XP/h (level 400 → 500 → 600). Pior round: 37% da sua vida. 249 spawns. Supplies ~305k/h (Diamond Arrows: ~234k disso), loot ~563k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min. Área grande, loot ótimo.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~923k → ~1,20M → ~1,32M Raw XP/h (level 400 → 500 → 600). Pior round: 34% da sua vida. 30 spawns. Supplies ~303k/h (Diamond Arrows: ~234k disso), loot ~524k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads. Poucos spawns.
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~822k → ~1,10M → ~1,19M Raw XP/h (level 400 → 500 → 600). Pior round: 39% da sua vida. 161 spawns. Supplies ~285k/h (Diamond Arrows: ~234k disso), loot ~307k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,27M Raw XP/h (level 600). Pior round: 40% da sua vida. 104 spawns. Supplies ~284k/h (Diamond Arrows: ~234k disso), loot ~653k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron). A partir de uns 600.
 
 **Gear**
 
@@ -178,7 +178,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o set Powerful: Powerful Void, Vampirism, Strike e Precision.
 
-**Wheel of Destiny:** Divine Barrage estágio 2 no level 550 (500 pontos: passo 3 feito). Depois o passo 4, o quarto Nordeste: Divine Grenade estágio 1 vem com 625 pontos (level 675) na Wheel nova, 750 (level 800) na antiga.
+**Wheel of Destiny:** Divine Barrage estágio 2 no level 550 (500 pontos: passo 3 feito). Depois o passo 4, o quarto Nordeste, rumo ao Ethereal Barrage estágio 2.
 
 **Avance quando:** level 600.
 
@@ -186,10 +186,10 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Hunt**
 
-- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,38M → ~1,47M Raw XP/h (level 600 → 800). Pior round: 34% da sua vida. 249 spawns. Supplies ~284k/h (Diamond Arrows: ~234k disso), loot ~699k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
-- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,29M → ~1,38M Raw XP/h (level 600 → 800). Pior round: 36% da sua vida. 30 spawns. Supplies ~292k/h (Diamond Arrows: ~234k disso), loot ~732k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
-- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,25M → ~1,33M Raw XP/h (level 600 → 800). Pior round: 40% da sua vida. 104 spawns. Supplies ~287k/h (Diamond Arrows: ~234k disso), loot ~643k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron).
-- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~1,18M → ~1,23M Raw XP/h (level 600 → 800). Pior round: 35% da sua vida. 161 spawns. Supplies ~272k/h (Diamond Arrows: ~234k disso), loot ~441k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
+- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,39M → ~1,49M Raw XP/h (level 600 → 800). Pior round: 34% da sua vida. 249 spawns. Supplies ~282k/h (Diamond Arrows: ~234k disso), loot ~704k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,32M → ~1,40M Raw XP/h (level 600 → 800). Pior round: 36% da sua vida. 30 spawns. Supplies ~289k/h (Diamond Arrows: ~234k disso), loot ~750k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,27M → ~1,34M Raw XP/h (level 600 → 800). Pior round: 40% da sua vida. 104 spawns. Supplies ~284k/h (Diamond Arrows: ~234k disso), loot ~653k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron).
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~1,19M → ~1,23M Raw XP/h (level 600 → 800). Pior round: 35% da sua vida. 161 spawns. Supplies ~270k/h (Diamond Arrows: ~234k disso), loot ~443k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
 
 **Gear:** o set do 400–600 com tiers da Forge (cada tier soma onslaught, ruse ou momentum).
 
@@ -197,7 +197,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o set Powerful.
 
-**Wheel of Destiny:** passo 4 no quarto Nordeste: Divine Grenade estágio 1 no level 675 (Wheel antiga 800); gemas.
+**Wheel of Destiny:** passo 4: quarto Nordeste anel por anel rumo à fatia de 200 do canto; gemas.
 
 **Avance quando:** level 800.
 
@@ -205,12 +205,12 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Hunt** (números do modelo no 800; o modelo termina aí)
 
-- **Principal: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1,73M Raw XP/h (level 800). Pior round: 39% da sua vida. 109 spawns. Supplies ~322k/h (Diamond Arrows: ~234k disso), loot ~382k/h. Monstros: Dawnfire Asura, Midnight Asura, Hellspawn. Acesso: sem quest (Port Hope, a leste do Kha'zeel Pass).
-- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1,47M Raw XP/h (level 800). Pior round: 25% da sua vida. 249 spawns. Supplies ~274k/h (Diamond Arrows: ~234k disso), loot ~741k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
-- [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1,47M Raw XP/h (level 800). Pior round: 35% da sua vida. 51 spawns. Supplies ~320k/h (Diamond Arrows: ~234k disso), loot ~548k/h. Monstros: Diremaw, Deepworm. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6).
-- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,38M Raw XP/h (level 800). Pior round: 27% da sua vida. 30 spawns. Supplies ~281k/h (Diamond Arrows: ~234k disso), loot ~787k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
+- **Principal: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1,74M Raw XP/h (level 800). Pior round: 39% da sua vida. 109 spawns. Supplies ~318k/h (Diamond Arrows: ~234k disso), loot ~385k/h. Monstros: Dawnfire Asura, Midnight Asura, Hellspawn. Acesso: sem quest (Port Hope, a leste do Kha'zeel Pass).
+- [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1,53M Raw XP/h (level 800). Pior round: 35% da sua vida. 51 spawns. Supplies ~316k/h (Diamond Arrows: ~234k disso), loot ~573k/h. Monstros: Diremaw, Deepworm. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6).
+- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1,49M Raw XP/h (level 800). Pior round: 25% da sua vida. 249 spawns. Supplies ~271k/h (Diamond Arrows: ~234k disso), loot ~753k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,40M Raw XP/h (level 800). Pior round: 27% da sua vida. 30 spawns. Supplies ~278k/h (Diamond Arrows: ~234k disso), loot ~796k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
 - **Fora do modelo:** as áreas de end game da [Rotten Blood Quest](https://tibia.fandom.com/wiki/Rotten_Blood_Quest) e da [Soul War Quest](https://tibia.fandom.com/wiki/Soul_War_Quest). Os hits passam muito de 40% da vida do paladin do modelo, então pedem gear melhor, tiers da Forge e escolhas defensivas na Wheel antes.
 
 **Gear, rotação, imbuements:** igual ao 600–800.
 
-**Wheel of Destiny:** ainda o passo 4: Divine Grenade estágio 2 (a cada 20 s) com 875 pontos (level 925; Wheel antiga 1.000 pontos, level 1.050), depois a fatia de 200 do canto: Ethereal Barrage estágio 2 com 1.075 pontos (level 1.125). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50. Com os 160, o Ethereal Barrage estágio 2 vem no level 965.
+**Wheel of Destiny:** ainda o passo 4: a fatia de 200 do canto dá o Ethereal Barrage estágio 2 com 1.075 pontos (level 1.125). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50. Com os 160, o Ethereal Barrage estágio 2 vem no level 965.
