@@ -2,7 +2,7 @@
 
 This guide takes a new monk from character creation to level 100 as fast as comfort allows, and shows what the character is worth on the Char Bazaar at the end. It builds on the [monk guide](guide.md): the same comfort grades (only hunting grounds with Prep and Hunt of 0 or 1), the same hunting grounds and the same model. It assumes a premium account. Every number is an estimate; the last part explains how they're made.
 
-**In short:** hunt 3 hours a day and train offline 12 hours a day. Go through Targuna, then follow the route below with a Stealth Ring, ending in Corym Mines, and do the free Any Creature kill task and only the cheap delivery tasks. That's level 100 in about **28 days** (84 hours of hunting), with fist fighting about 78. A monk like that has sold for a median of about **300 TC**.
+**In short:** hunt 3 hours a day and train offline 12 hours a day. Go through Targuna, then follow the route below with a Stealth Ring, ending in Corym Mines, and do the free Any Creature kill task and only the cheap delivery tasks. That's level 100 in about **29 days** (87 hours of hunting), with fist fighting about 78. A monk like that has sold for a median of about **300 TC**.
 
 ## What the plan assumes
 - **3 hours of hunting a day.** They're all in green stamina (+50% experience): stamina refills offline, and 21 hours offline a day is more than the 18 hours its last 3 hours need.
@@ -20,10 +20,10 @@ This guide takes a new monk from character creation to level 100 as fast as comf
 | Levels | Hunting ground | Ring | Hours | XP/h | Gold/h |
 |---|---|---|---|---|---|
 | 8–20 | Targuna missions: [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2), [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2), [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 2.0 h | – | – |
-| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | yes | 9.0 h | ~59k | ~15k |
-| 40–60 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | yes | 21.5 h | ~82k | – |
-| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 29.0 h | ~99k | ~172k |
-| 80–100 | [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | yes | 22.5 h | ~204k | ~138k |
+| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | yes | 9.5 h | ~56k | ~15k |
+| 40–60 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | yes | 21.5 h | ~80k | – |
+| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 29.5 h | ~97k | ~171k |
+| 80–100 | [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | yes | 22.5 h | ~205k | ~138k |
 
 XP/h is raw (no low level bonus or green stamina bonus); the hours and days count green stamina's +50% (all 3 hours a day are green). Gold/h is loot minus potions and rings, with Market prices.
 
@@ -38,22 +38,22 @@ Corym Mines is popular, and the route above assumes it's free for your 3 hours e
 
 | Levels | First choice | Second | Third |
 |---|---|---|---|
-| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) (ring): ~60k XP/h, ~15k gold/h | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) (ring): ~41k XP/h, ~45k gold/h | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) (ring): ~40k XP/h, ~41k gold/h |
+| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) (ring): ~56k XP/h, ~15k gold/h | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) (ring): ~38k XP/h, ~38k gold/h | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) (ring): ~37k XP/h, ~41k gold/h |
 | 40–60 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) (ring): ~75k XP/h, ~-6k gold/h | [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) (ring): ~65k XP/h, ~78k gold/h | [Mistrock (cyclops)](https://tibiamaps.io/map#32567,31442,7:2) (ring): ~63k XP/h, ~14k gold/h |
-| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (ring): ~97k XP/h, ~176k gold/h | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (ring): ~90k XP/h, ~20k gold/h | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (ring): ~78k XP/h, ~145k gold/h |
-| 80–100 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (ring): ~101k XP/h, ~189k gold/h | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (ring): ~100k XP/h, ~25k gold/h | [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) (ring): ~98k XP/h, ~98k gold/h |
+| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (ring): ~97k XP/h, ~175k gold/h | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (ring): ~78k XP/h, ~145k gold/h | [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) (ring): ~76k XP/h, ~90k gold/h |
+| 80–100 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (ring): ~101k XP/h, ~187k gold/h | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (ring): ~100k XP/h, ~27k gold/h | [Mintwallin](https://tibiamaps.io/map#32447,32101,15:2): ~76k XP/h, ~10k gold/h |
 
 The numbers are for the route's skill at each level. If Corym Mines were taken every single day, the route would look like this:
 
 | Levels | Hunting ground | Ring | Hours | XP/h | Gold/h |
 |---|---|---|---|---|---|
 | 8–20 | Targuna missions: [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2), [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2), [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 2.0 h | – | – |
-| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | yes | 9.0 h | ~59k | ~15k |
-| 40–60 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | yes | 21.5 h | ~82k | – |
-| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 29.0 h | ~99k | ~172k |
-| 80–100 | [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | yes | 41.0 h | ~110k | ~98k |
+| 20–40 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | yes | 9.5 h | ~56k | ~15k |
+| 40–60 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | yes | 21.5 h | ~80k | – |
+| 60–80 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 29.5 h | ~97k | ~171k |
+| 80–100 | [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | yes | 41.0 h | ~103k | ~184k |
 
-That's level 100 on day 35 instead of 28, with fist fighting 80 (more days of training). It leaves 10.6M of gold instead of 8.1M, and makes less TC per month: about 254 against 270 (see "Profit").
+That's level 100 on day 35 instead of 29, with fist fighting 80 (more days of training). It leaves 12.3M of gold instead of 8.5M, and makes more TC per month: about 285 against 269 (see "Profit").
 
 ### Without the ring
 The route is slower and loots less:
@@ -61,10 +61,10 @@ The route is slower and loots less:
 | Levels | Hunting ground | Ring | Hours | XP/h | Gold/h |
 |---|---|---|---|---|---|
 | 8–20 | Targuna missions: [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2), [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2), [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 2.0 h | – | – |
-| 20–40 | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | – | 16.5 h | ~41k | ~35k |
-| 40–60 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 24.5 h | ~62k | ~15k |
-| 60–80 | [Foreigner Quarter (-1)](https://tibiamaps.io/map#32709,31308,8:2) | – | 43.5 h | ~67k | ~14k |
-| 80–100 | [Mintwallin](https://tibiamaps.io/map#32447,32101,15:2) | – | 54.5 h | ~76k | ~10k |
+| 20–40 | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | – | 17.5 h | ~38k | ~32k |
+| 40–60 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 24.5 h | ~61k | ~15k |
+| 60–80 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 45.0 h | ~63k | ~16k |
+| 80–100 | [Mintwallin](https://tibiamaps.io/map#32447,32101,15:2) | – | 66.5 h | ~76k | ~10k |
 
 ## Weekly tasks: only the cheap ones
 The **Task Board** gives each character 6 delivery tasks and 6 kill tasks a week, reset on Monday at server save (9 of each with the Permanent Weekly Task Expansion, 750 TC in the Store). The list is drawn for you: you can't choose or reroll it. A delivery task gives **half a level of experience up to level 82**, and 1,994 × your level after that. Kill tasks give the same, with a cap (200k experience for beginner tasks, 800k for adept).
@@ -77,11 +77,11 @@ The rule: **hand in a delivery only when its items cost less than what you'd loo
 
 | Level | Experience per delivery | Hunting time it replaces | Worth paying up to | Tasks that cheap |
 |---|---|---|---|---|
-| 30 | 20k | 14 min | 3k | 0% |
+| 30 | 20k | 15 min | 4k | 0% |
 | 40 | 37k | 25 min | 8k | 1% |
 | 50 | 59k | 30 min | 0k | 0% |
-| 60 | 86k | 37 min | 102k | 38% |
-| 70 | 117k | 48 min | 141k | 43% |
+| 60 | 86k | 37 min | 101k | 38% |
+| 70 | 117k | 48 min | 140k | 43% |
 | 80 | 154k | 30 min | 54k | 24% |
 | 90 | 179k | 35 min | 95k | 36% |
 | 100 | 199k | 39 min | 105k | 38% |
@@ -114,23 +114,24 @@ So: save the 3 free wildcards each week. Every second week, spend 5 on Stonerefi
 | Week | Level (ring) | Fist / shielding | Level (no ring) | Fist / shielding |
 |---|---|---|---|---|
 | 1 | 49 | 64 / 38 | 42 | 64 / 38 |
-| 2 | 68 | 71 / 42 | 59 | 71 / 42 |
-| 3 | 82 | 75 / 44 | 70 | 75 / 44 |
-| 4 | 100 | 78 / 45 | 79 | 78 / 45 |
-| 5 | 100 (28) | 78 / 45 | 86 | 80 / 47 |
-| 6 | 100 (28) | 78 / 45 | 94 | 82 / 47 |
-| 7 | 100 (28) | 78 / 45 | 100 (47) | 83 / 48 |
+| 2 | 68 | 71 / 42 | 58 | 71 / 42 |
+| 3 | 81 | 75 / 44 | 69 | 75 / 44 |
+| 4 | 99 | 78 / 45 | 77 | 78 / 45 |
+| 5 | 100 (29) | 78 / 46 | 85 | 80 / 47 |
+| 6 | 100 (29) | 78 / 46 | 91 | 82 / 47 |
+| 7 | 100 (29) | 78 / 46 | 97 | 83 / 48 |
+| 8 | 100 (29) | 78 / 46 | 100 (52) | 84 / 49 |
 
 Skills are after each day's training. Once a route reaches level 100, its column shows the day it got there.
 
 ## Which plan
 | Plan | Level 100 on day | Hours hunted | Fist at 100 | Deliveries handed in | Gold left |
 |---|---|---|---|---|---|
-| Stealth Ring + weekly tasks | 28 | 84 | 78 | ~6 | 8.1M |
-| Ring + tasks, Corym Mines always taken | 35 | 105 | 80 | ~10 | 10.6M |
-| Stealth Ring only | 30 | 90 | 78 | – | 9.2M |
-| No ring + weekly tasks | 47 | 141 | 83 | ~1 | 2.4M |
-| No ring, no tasks | 50 | 150 | 84 | – | 2.5M |
+| Stealth Ring + weekly tasks | 29 | 87 | 78 | ~6 | 8.5M |
+| Ring + tasks, Corym Mines always taken | 35 | 105 | 80 | ~11 | 12.3M |
+| Stealth Ring only | 31 | 93 | 79 | – | 9.6M |
+| No ring + weekly tasks | 52 | 156 | 84 | ~2 | 2.5M |
+| No ring, no tasks | 56 | 168 | 85 | – | 2.7M |
 
 The ring is the fastest. Without it, the route takes longer and leaves less gold at the end. Gold left = loot minus potions, rings and deliveries, without gear.
 
@@ -143,8 +144,9 @@ What monks like this sold for (sold auctions on exiva.pro, levels within 10% and
 |---|---|---|---|---|
 | 49 (end of week 1) | 64 | 5 | 57 TC | 57–284 |
 | 68 (end of week 2) | 71 | 4 | 142 TC | 107–792 |
-| 82 (end of week 3) | 75 | 13 | 401 TC | 88–936 |
-| 100 (end of week 4) | 78 | 39 | 300 TC | 101–445 |
+| 81 (end of week 3) | 75 | 12 | 451 TC | 82–968 |
+| 99 (end of week 4) | 78 | 37 | 251 TC | 101–398 |
+| 100 (level 100) | 78 | 39 | 300 TC | 101–445 |
 
 The price climbs until about level 85 and is about the same at 100; the sales before 85 are few, so that part is rough. **Sell at level 100**: the route reaches 85 only a week earlier, and level 100 has many more buyers.
 
@@ -164,17 +166,17 @@ How much the world changes the price: each sale's price compared with the median
 ## Profit
 | Hours a day | Plan | Days per character | TC per character | TC per month | On an Optional PvP, green world |
 |---|---|---|---|---|---|
-| 2 | Stealth Ring + weekly tasks | 40 | ~231 | ~173 | ~174 |
-| 2 | Ring + tasks, Corym Mines always taken | 47 | ~264 | ~168 | ~169 |
-| 2 | No ring + weekly tasks | 69 | ~96 | ~42 | ~42 |
-| 3 | Stealth Ring + weekly tasks | 28 | ~252 | ~270 | ~272 |
-| 3 | Ring + tasks, Corym Mines always taken | 35 | ~296 | ~254 | ~255 |
-| 3 | No ring + weekly tasks | 47 | ~120 | ~76 | ~77 |
-| 5 | Stealth Ring + weekly tasks | 21 | ~404 | ~577 | ~581 |
-| 5 | Ring + tasks, Corym Mines always taken | 25 | ~422 | ~507 | ~509 |
-| 5 | No ring + weekly tasks | 34 | ~132 | ~116 | ~118 |
+| 2 | Stealth Ring + weekly tasks | 41 | ~235 | ~172 | ~173 |
+| 2 | Ring + tasks, Corym Mines always taken | 49 | ~307 | ~188 | ~189 |
+| 2 | No ring + weekly tasks | 75 | ~96 | ~38 | ~39 |
+| 3 | Stealth Ring + weekly tasks | 29 | ~260 | ~269 | ~270 |
+| 3 | Ring + tasks, Corym Mines always taken | 35 | ~333 | ~285 | ~287 |
+| 3 | No ring + weekly tasks | 52 | ~118 | ~68 | ~69 |
+| 5 | Stealth Ring + weekly tasks | 21 | ~400 | ~571 | ~575 |
+| 5 | Ring + tasks, Corym Mines always taken | 25 | ~450 | ~539 | ~542 |
+| 5 | No ring + weekly tasks | 37 | ~135 | ~109 | ~111 |
 
-TC per character = 0.88 × the median price at level 100 (fist fighting within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **270 TC a month**, and about 272 on an Optional PvP, green world (×1.01).
+TC per character = 0.88 × the median price at level 100 (fist fighting within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **269 TC a month**, and about 270 on an Optional PvP, green world (×1.01).
 
 Not counted:
 - **Premium time.** If you keep premium only for this, subtract it.
@@ -201,7 +203,7 @@ Another way to make a character worth selling is to leave it at level 8 and only
 Days count from fist fighting 16, at 12 hours a day. TC after fees = 0.88 × the median − the 50 TC fee (counting 1 in 5 auctions not selling).
 
 Compared side by side:
-- **Raising to 100:** 28 days and 84 hours of play, for about 252 TC (the sale plus the gold left). About 9.0 TC per day.
+- **Raising to 100:** 29 days and 87 hours of play, for about 260 TC (the sale plus the gold left). About 9.0 TC per day.
 - **A level 8 trained to fist 114:** about 980 days of training, for about 4338 TC. That's 4.43 TC per day, about 2 times less, but it needs only about 16 hours of logins in total.
 
 So raising is the income, and a trained level 8 is a passive extra on the side:

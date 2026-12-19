@@ -281,7 +281,7 @@ Números por hora de Raw XP (sem bônus de stamina, prey ou criatura boostada) e
 | [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 1 | 649k–686k | 440k–465k | 0k | Espada: Gnome Sword (energia). Monstros: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Shaper Matriarch](https://tibia.fandom.com/wiki/Shaper_Matriarch), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). |
 
 ### Level 800+
-**Novas hunts neste level** (confortáveis agora, não no 600): Drefia (-5 a -7) (1,2M XP, 259k loot), Sunken Temple (1,0M XP, 284k loot), Vengoth Werewolf Cave (723k XP, 282k loot), Underground Glooth Factory (Rathleton, -6 a -8) (711k XP, 272k loot), Dragon Lairs (Goroma, +1 a +3) (697k XP, 127k loot), Underground Glooth Factory (Rathleton, superfície a -1) (676k XP, 387k loot).
+**Novas hunts neste level** (confortáveis agora, não no 600): Drefia (-5 a -7) (1,2M XP, 259k loot), Sunken Temple (1,0M XP, 284k loot), Vengoth Werewolf Cave (723k XP, 282k loot), Underground Glooth Factory (Rathleton, -6 a -8) (711k XP, 272k loot), Dragon Lairs (Goroma, +1 a +3) (697k XP, 127k loot), Oramond Marshes (684k XP, 195k loot).
 
 **Melhores para XP**
 

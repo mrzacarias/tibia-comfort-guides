@@ -75,7 +75,7 @@ Best safe XP: Hero Fortress (1.40M). Best safe profit: Hero Fortress (474k).
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Safe (23%) | 1.40M | 736k | 262k | 474k | 4.6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Safe (27%) | 1.03M | 526k | 228k | 297k | 3.9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (28%) | 984k | 425k | 204k | 220k | 4.1 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13%; most profit with pulls of up to 2: 242k/h |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (28%) | 1.01M | 444k | 203k | 241k | 4.2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Safe (9%) | 850k | 611k | 159k | 451k | 3.3 | Stonerefiner 100% |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Safe (5%) | 634k | 193k | 184k | 10k | 3.3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Safe (11%) | 243k | 0 | 58k | -58k | 1.9 | Ravenous Lava Lurker 100%; drops almost nothing (TibiaWiki loot statistics); most profit one group at a time: -29k/h |
@@ -92,8 +92,8 @@ Best safe XP: Hero Fortress (1.55M). Best safe profit: Stonerefiner (611k).
 |---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Safe (16%) | 1.55M | 820k | 252k | 568k | 4.6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Safe (20%) | 1.23M | 629k | 226k | 404k | 3.9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (20%) | 1.08M | 475k | 189k | 286k | 4.2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Safe (6%) | 1.06M | 761k | 161k | 600k | 3.3 | Stonerefiner 100% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (20%) | 1.06M | 456k | 191k | 265k | 4.1 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13%; most profit with pulls of up to 2: 290k/h |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Safe (3%) | 687k | 210k | 169k | 40k | 3.3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Safe (8%) | 274k | 0 | 52k | -52k | 2.0 | Ravenous Lava Lurker 100%; drops almost nothing (TibiaWiki loot statistics); most profit one group at a time: -24k/h |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Hard (44%) | 1.26M | 946k | 409k | 537k | 3.1 | Werelion 51%, Werelioness 49% |
@@ -112,7 +112,7 @@ Best safe XP: Asura Mirror (1.95M). Best safe profit: Iksupan (856k).
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Safe (16%) | 1.46M | 1.14M | 282k | 856k | 2.9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Safe (35%) | 1.45M | 1.09M | 429k | 658k | 3.1 | Werelion 51%, Werelioness 49% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Safe (16%) | 1.34M | 685k | 234k | 452k | 3.9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (16%) | 1.21M | 523k | 201k | 322k | 4.1 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (16%) | 1.25M | 549k | 199k | 350k | 4.2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (38%) | 1.05M | 629k | 463k | 166k | 2.2 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Safe (37%) | 761k | 257k | 316k | -60k | 1.4 | Sphinx 56%, Crypt Warden 44% |
 | [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Safe (37%) | 621k | 403k | 191k | 213k | 1.6 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
@@ -140,7 +140,7 @@ Best safe XP: Asura Mirror (2.69M). Best safe profit: Iksupan (1.07M).
 | [Were Lions](https://tibiamaps.io/map#33086,32309,11:2) | 150 | Safe (29%) | 1.76M | 1.32M | 456k | 861k | 3.1 | Werelion 51%, Werelioness 49% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Safe (14%) | 1.63M | 836k | 261k | 575k | 3.9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Safe (40%) | 1.58M | 1.03M | 513k | 512k | 2.9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (14%) | 1.43M | 617k | 213k | 404k | 4.2 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (14%) | 1.46M | 645k | 211k | 434k | 4.3 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (36%) | 1.40M | 841k | 550k | 291k | 2.4 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Safe (31%) | 960k | 323k | 344k | -20k | 1.4 | Sphinx 56%, Crypt Warden 44% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Safe (36%) | 719k | 345k | 343k | 2k | 1.2 | Adult Goanna 32%, Young Goanna 24%, Manticore 22% |
@@ -169,7 +169,7 @@ Best safe XP: Asura Mirror (2.93M). Best safe profit: Iksupan (1.17M).
 | [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Safe (35%) | 1.69M | 1.10M | 503k | 598k | 2.9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Safe (12%) | 1.59M | 814k | 250k | 564k | 3.9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (37%) | 1.57M | 1.00M | 305k | 698k | 1.7 | Fury 100% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (12%) | 1.51M | 653k | 212k | 441k | 4.2 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13%; most profit with pulls of up to 2: 473k/h |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (12%) | 1.55M | 682k | 209k | 473k | 4.3 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (30%) | 1.51M | 906k | 542k | 364k | 2.4 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Safe (37%) | 1.38M | 663k | 729k | -66k | 2.0 | Adult Goanna 32%, Young Goanna 24%, Manticore 22%; most profit one group at a time: 37k/h |
 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 250 | Safe (36%) | 45k | 23k | 209k | -185k | 2.0 | Gazer Spectre 47%, Ripper Spectre 26%, Arachnophobica 20%; takes 36% of physical damage: an elemental weapon helps |

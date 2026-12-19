@@ -4,7 +4,7 @@ What a solo knight builds besides levels, 50 levels at a time: the quests that o
 
 **In short:**
 - There are 833 creatures: 1,247,165 kills and 28,734 charm points to finish them all. 69% of those kills are Hard and Challenging creatures, which need a high level. Finishing everything is a goal of years, so go for the most charm points per hour in your level band.
-- Below level 100 there are 375 creatures to finish for 7,127 charm points. Doing the fastest ones first, your first 300 hours of Bestiary hunting there give about 1,589 charm points; a few slow ones take hundreds of hours each, so leave those for later.
+- Below level 100 there are 376 creatures to finish for 7,152 charm points. Doing the fastest ones first, your first 300 hours of Bestiary hunting there give about 1,589 charm points; a few slow ones take hundreds of hours each, so leave those for later.
 - **Beastly** (2,000 charm points) takes about 563 hours with creatures below level 50, fastest first.
 - Join the **Paw and Fur** hunters in Port Hope from level 6 and get an **Adventurer's Stone**: the tasks pay experience and open bosses while the same kills fill your Bestiary.
 - Hunt in a party when you can: everyone who hit a creature in the 5 minutes before it died gets the kill.
@@ -198,7 +198,7 @@ Only the hunting grounds this guide sends you to. "Level" is the quest's own min
 | [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) | 80 / 120+ | mission 3 started, which opens the Alchemist Quarter gate; mission 5 started, which opens the Arena and Zoo Quarter gate; mission 6 started, which opens the Cemetery Quarter gate; mission 8 started, which opens the Factory Quarter gate | Alchemist Quarter, Arena and Zoo Quarter (-1 to -5), Arena and Zoo Quarter (surface), Cemetery Quarter, Cemetery Quarter (-1), Factory Quarter (-1 to -2), Factory Quarter (-3 to -5), Factory Quarter (surface) | 15 | 271 |
 | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) | 0 / 25 | for Buddel's boat; needed before [the Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | Formorgar Mines (-7), Jotunar, Krimhorn barbarians (surface), Nibelor, Nibelor Crystal Spiders, Okolnir frost dragons, Ragnir barbarians, Yakchal Crypt | 15 | 251 |
 | [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | 0 / 130+ | "Nibelor 2" mission started; first mission; up to mission 9 (Formorgar Mines 1) | Formorgar Mines (-7), Jotunar, Nibelor, Nibelor Crystal Spiders, Yakchal Crypt | 10 | 156 |
-| [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) | 77 / 110+ | up to mission 2, for the Mage's Tower | Farmine Mines, Yielothax Dimension, Zao Palace, Zao Palace Antechambers | 6 | 155 |
+| [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) | 77 / 110+ | up to mission 2, for the Mage's Tower | Chazorai, Farmine Mines, Yielothax Dimension, Zao Palace, Zao Palace Antechambers | 7 | 180 |
 | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) | 40 / 70+ | mission 4 | Castle (Vengoth), Vengoth, Vengoth Werewolf Cave | 4 | 90 |
 | [Between the Lines Quest](https://tibia.fandom.com/wiki/Between_the_Lines_Quest) | 200 | for the book teleport in Edron | Book World, Crumbling Caverns | 8 | 375 |
 | [The Hidden City of Beregar Quest](https://tibia.fandom.com/wiki/The_Hidden_City_of_Beregar_Quest) | 0 / 60+ | started | Beregar Mines, Fenrock Dragon Lair | 2 | 50 |
@@ -209,9 +209,9 @@ Only the hunting grounds this guide sends you to. "Level" is the quest's own min
 | [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) | 0 / 50 | started: talk to the Corym Ratter and the Corym Servant | Corym Mines (Venore) | 1 | 25 |
 | [Dark Trails Quest](https://tibia.fandom.com/wiki/Dark_Trails_Quest) | 150+ | only the early missions, up to the minotaur task for Terrence | Oramond Fury Dungeon | 1 | 25 |
 | [Cults of Tibia Quest](https://tibia.fandom.com/wiki/Cults_of_Tibia_Quest) | 8 / 150 |  | Forbidden Temple (Carlin) | 4 | 100 |
+| [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) | 0 / 100+ |  | Zao Palace, Zao Palace Antechambers | 3 | 100 |
 | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) | 0 / 250 | 1,500 reputation with Eustacio from the Pirat Raids | Exotic Cave | 2 | 50 |
 | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest) | 0 / 100 | The Curse Spreads part; up to the Paradise Lost mission, which opens the island of Oskayaat | Last Sanctum, Murky Caverns | 5 | 200 |
-| [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) | 0 / 100+ |  | Zao Palace, Zao Palace Antechambers | 3 | 100 |
 | [An Uneasy Alliance Quest](https://tibia.fandom.com/wiki/An_Uneasy_Alliance_Quest) | 0 / 70+ |  | Zao Palace Antechambers | 1 | 25 |
 | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest) | 61 / 61 |  | Sea Serpent Area | 1 | 25 |
 | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) | 0 / 200 | Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers | Old Masonry (-1 to -2), Old Masonry (-3), Replica Dungeon | 6 | 150 |
@@ -550,7 +550,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Corrupted Skeleton | Trivial | 250 | 5 | 45 | [Cemetery Quarter](https://tibia.fandom.com/wiki/Cemetery_Quarter) | ? | ? | [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) |
 
 ### Levels 50–100
-123 creatures, 137,550 kills, 3,267 charm points, about 2,363 hours (16 without an estimate). Running total: 7,127 charm points, 5,189 hours.
+124 creatures, 138,550 kills, 3,292 charm points, about 2,376 hours (16 without an estimate). Running total: 7,152 charm points, 5,201 hours.
 
 **Quests**
 
@@ -615,7 +615,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Stampor | Medium | 1,000 | 25 | 80 | [Stampor Cave](https://tibiamaps.io/map#33166,31211,7:2) | 160 | 6.2 |  |
 | Vile Grandmaster | Medium | 1,000 | 25 | 90 | [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | 157 | 6.4 | [Cults of Tibia Quest](https://tibia.fandom.com/wiki/Cults_of_Tibia_Quest) |
 | Roaring Lion | Medium | 1,000 | 25 | 70 | [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) | 154 | 6.5 | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) |
-| Shaburak Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33290,31936,12:2) | 154 | 6.5 |  |
+| Shaburak Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33167,31648,13:2) | 154 | 6.5 |  |
 | Marid | Medium | 1,000 | 25 | 70 | [Ashta'daramai](https://tibiamaps.io/map#33101,32527,7:2) | 147 | 6.8 |  |
 | Sibang | Easy | 500 | 15 | 50 | [Banuta (surface)](https://tibiamaps.io/map#32807,32542,7:2) | 122 | 4.1 |  |
 | Quara Pincher Scout | Medium | 1,000 | 25 | 80 | [Talahu (-1 to -3)](https://tibiamaps.io/map#31953,32660,8:2) | 142 | 7.0 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
@@ -626,7 +626,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Damaged Crystal Golem | Easy | 500 | 15 | 80 | [Golem Workshop](https://tibiamaps.io/map#32943,31953,10:2) | 106 | 4.7 |  |
 | Wailing Widow | Medium | 1,000 | 25 | 60 | [Zao Wailing Widow Cave](https://tibiamaps.io/map#33223,31397,7:2) | 127 | 7.9 |  |
 | Cobra | Easy | 500 | 15 | 80 | [Talahu (surface)](https://tibiamaps.io/map#31953,32660,7:2) | 104 | 4.8 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
-| Askarak Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33290,31936,12:2) | 121 | 8.3 |  |
+| Askarak Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33167,31648,13:2) | 121 | 8.3 |  |
 | War Wolf | Easy | 500 | 15 | 80 | [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2) | 99 | 5.0 | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) |
 | Spitter | Medium | 1,000 | 25 | 80 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 119 | 8.4 |  |
 | Nightstalker | Medium | 1,000 | 25 | 80 | [Vandura Mountain (+2 to +3)](https://tibiamaps.io/map#32415,32776,5:2) | 117 | 8.5 | [Lone Medusa Quest](https://tibia.fandom.com/wiki/Lone_Medusa_Quest) |
@@ -639,6 +639,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Frost Dragon Hatchling | Medium | 1,000 | 25 | 90 | [Okolnir frost dragons](https://tibiamaps.io/map#32230,31412,7:2) | 97 | 10 | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) |
 | Efreet | Medium | 1,000 | 25 | 60 | [Efreet Territory (Magician Quarter)](https://tibiamaps.io/map#32876,31115,7:2) | 96 | 10 |  |
 | Vampire Bride | Medium | 1,000 | 25 | 95 | [Castle (Vengoth)](https://tibiamaps.io/map#32953,31465,7:2) | 94 | 11 | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) |
+| Minotaur Hunter | Medium | 1,000 | 25 | 80 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | 92 | 11 |  |
 | Clomp | Medium | 1,000 | 25 | 80 | [Krailos Steppe (ogres)](https://tibiamaps.io/map#33639,31656,7:2) | 91 | 11 |  |
 | Minotaur Cult Follower | Medium | 1,000 | 25 | 65 | [Minotaur Cult Cave (Thais)](https://tibiamaps.io/map#32496,32102,15:2) | 89 | 11 | [The Postman Missions Quest](https://tibia.fandom.com/wiki/The_Postman_Missions_Quest) |
 | Crystalcrusher | Medium | 1,000 | 25 | 80 | [Crystal Gardens](https://tibiamaps.io/map#32020,32888,9:2) | 84 | 12 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
@@ -648,11 +649,11 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Lizard High Guard | Medium | 1,000 | 25 | 85 | [Chaochai (Zao)](https://tibiamaps.io/map#33242,31164,7:2) | 81 | 12 |  |
 | Vampire Viscount | Medium | 1,000 | 25 | 60 | [Edron Vampire Crypt](https://tibiamaps.io/map#33109,31722,7:2) | 79 | 13 |  |
 | Massive Earth Elemental | Medium | 1,000 | 25 | 80 | [Truffels Garden (Gnomegate)](https://tibiamaps.io/map#32868,31835,13:2) | 79 | 13 |  |
-| Minotaur Hunter | Medium | 1,000 | 25 | 80 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | 78 | 13 |  |
 | Orc Marauder | Medium | 1,000 | 25 | 50 | [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 77 | 13 |  |
 | Corym Vanguard | Medium | 1,000 | 25 | 50 | [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 75 | 13 |  |
 | Massive Water Elemental | Medium | 1,000 | 25 | 70 | [Water Elemental Dungeon (Port Hope)](https://tibiamaps.io/map#32679,32964,7:2) | 72 | 14 |  |
 | Dwarf Geomancer | Medium | 1,000 | 25 | 60 | [Beregar Mines](https://tibiamaps.io/map#32611,31501,14:2) | 72 | 14 | [The Hidden City of Beregar Quest](https://tibia.fandom.com/wiki/The_Hidden_City_of_Beregar_Quest) |
+| Blood Beast | Medium | 1,000 | 25 | 80 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | 71 | 14 |  |
 | Lizard Legionnaire | Medium | 1,000 | 25 | 85 | [Chaochai (Zao)](https://tibiamaps.io/map#33242,31164,7:2) | 68 | 15 |  |
 | Minotaur Cult Prophet | Medium | 1,000 | 25 | 65 | [Minotaur Cult Cave (Thais)](https://tibiamaps.io/map#32496,32102,15:2) | 65 | 15 | [The Postman Missions Quest](https://tibia.fandom.com/wiki/The_Postman_Missions_Quest) |
 | Quara Hydromancer Scout | Medium | 1,000 | 25 | 70 | [Malada (-1 to -3)](https://tibiamaps.io/map#32016,32713,8:2) | 63 | 16 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
@@ -709,7 +710,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Execowtioner | Medium | 1,000 | 25 | 90 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | ? | ? |  |
 
 ### Levels 100–150
-86 creatures, 105,000 kills, 2,460 charm points, about 2,648 hours (10 without an estimate). Running total: 9,587 charm points, 7,836 hours.
+86 creatures, 105,000 kills, 2,460 charm points, about 2,431 hours (10 without an estimate). Running total: 9,612 charm points, 7,632 hours.
 
 **Quests**
 
@@ -743,8 +744,8 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Exotic Bat | Medium | 1,000 | 25 | 100 | [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2) | 278 | 3.6 | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) |
 | Iron Servant Replica | Medium | 1,000 | 25 | 110 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | 270 | 3.7 | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
 | Weakened Frazzlemaw | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (-1 to -2)](https://tibiamaps.io/map#33510,32229,8:2) | 225 | 4.4 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
-| Brimstone Bug | Medium | 1,000 | 25 | 100 | [Brimstone Bug Caves (Zao)](https://tibiamaps.io/map#33219,31100,7:2) | 195 | 5.1 |  |
 | Sea Serpent | Medium | 1,000 | 25 | 100 | [Sea Serpent Area](https://tibiamaps.io/map#31929,31069,8:2) | 191 | 5.2 | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest) |
+| Brimstone Bug | Medium | 1,000 | 25 | 100 | [Brimstone Bug Caves (Zao)](https://tibiamaps.io/map#33219,31100,7:2) | 186 | 5.4 |  |
 | Pirat Scoundrel | Medium | 1,000 | 25 | 100 | [Pirat Mine](https://tibiamaps.io/map#33883,31344,9:2) | 183 | 5.5 |  |
 | Lizard Chosen | Medium | 1,000 | 25 | 110 | [Temple of Equilibrium](https://tibiamaps.io/map#33176,31199,7:2) | 169 | 5.9 |  |
 | Twisted Pooka | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (-1 to -2)](https://tibiamaps.io/map#33510,32229,8:2) | 165 | 6.1 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
@@ -752,6 +753,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Putrid Mummy | Medium | 1,000 | 25 | 130 | [Caverna Exanima](https://tibiamaps.io/map#33294,32267,12:2) | 146 | 6.8 |  |
 | Enfeebled Silencer | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (-1 to -2)](https://tibiamaps.io/map#33510,32229,8:2) | 146 | 6.9 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
 | Metal Gargoyle | Medium | 1,000 | 25 | 110 | [Underground Glooth Factory (Rathleton, surface to -1)](https://tibiamaps.io/map#33651,31942,7:2) | 128 | 7.8 |  |
+| Lizard Zaogun | Medium | 1,000 | 25 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 124 | 8.1 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest), [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) |
 | Exotic Cave Spider | Medium | 1,000 | 25 | 100 | [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2) | 122 | 8.2 | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) |
 | Broken Shaper | Medium | 1,000 | 25 | 120 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | 121 | 8.3 |  |
 | Pixie | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (surface)](https://tibiamaps.io/map#33510,32229,7:2) | 117 | 8.5 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
@@ -761,7 +763,6 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Vulcongra | Hard | 2,500 | 50 | 110 | [Hot Spot (Kazordoon)](https://tibiamaps.io/map#32869,31908,13:2) | 130 | 19 |  |
 | Dragon Lord Hatchling | Medium | 1,000 | 25 | 100 | [Fenrock Dragon Lair](https://tibiamaps.io/map#32600,31394,15:2) | 103 | 9.7 | [The Hidden City of Beregar Quest](https://tibia.fandom.com/wiki/The_Hidden_City_of_Beregar_Quest) |
 | Chasm Spawn | Hard | 2,500 | 50 | 115 | [Warzone 4](https://tibiamaps.io/map#33548,32199,15:2) | 122 | 20 |  |
-| Lizard Zaogun | Medium | 1,000 | 25 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 93 | 11 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest), [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) |
 | Crawler | Medium | 1,000 | 25 | 140 | [Hive Outpost](https://tibiamaps.io/map#32163,32838,7:2) | 93 | 11 |  |
 | Warlock | Medium | 1,000 | 25 | 100 | [Demona](https://tibiamaps.io/map#32479,31663,14:2) | 93 | 11 |  |
 | Behemoth | Medium | 1,000 | 25 | 100 | [Vandura Mountain (+6 to +7)](https://tibiamaps.io/map#32415,32776,1:2) | 91 | 11 | [Lone Medusa Quest](https://tibia.fandom.com/wiki/Lone_Medusa_Quest) |
@@ -770,9 +771,11 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Massive Fire Elemental | Medium | 1,000 | 25 | 110 | [Hot Spot (Kazordoon)](https://tibiamaps.io/map#32869,31908,13:2) | 82 | 12 |  |
 | Rustheap Golem | Medium | 1,000 | 25 | 110 | [Underground Glooth Factory (Rathleton, surface to -1)](https://tibiamaps.io/map#33651,31942,7:2) | 81 | 12 |  |
 | Diremaw | Hard | 2,500 | 50 | 100 | [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2) | 100 | 25 |  |
+| Draken Warmaster | Medium | 1,000 | 25 | 120 | [Chazorai](https://tibiamaps.io/map#33076,31040,7:2) | 80 | 12 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) |
 | Lost Thrower | Medium | 1,000 | 25 | 130 | [Caves of the Lost](https://tibiamaps.io/map#32625,31852,14:2) | 76 | 13 |  |
 | Instable Sparkion | Medium | 1,000 | 25 | 100 | [Otherworld (Dwarf Bridge)](https://tibiamaps.io/map#32520,32021,8:2) | 75 | 13 |  |
 | Werebear | Medium | 1,000 | 25 | 100 | [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2) | 75 | 13 | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest) |
+| Draken Spellweaver | Hard | 2,500 | 50 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 92 | 27 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest), [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) |
 | War Golem | Medium | 1,000 | 25 | 110 | [Factory Quarter (-3 to -5)](https://tibiamaps.io/map#32924,31283,10:2) | 71 | 14 | [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) |
 | Lost Husher | Medium | 1,000 | 25 | 130 | [Caves of the Lost](https://tibiamaps.io/map#32625,31852,14:2) | 69 | 14 |  |
 | Shark | Medium | 1,000 | 25 | 130 | [Seacrest Grounds](https://tibiamaps.io/map#33550,31869,7:2) | 69 | 14 | [Twenty Miles Beneath the Sea Quest](https://tibia.fandom.com/wiki/Twenty_Miles_Beneath_the_Sea_Quest) |
@@ -786,7 +789,6 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Shaper Matriarch | Medium | 1,000 | 25 | 120 | [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | 53 | 19 | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
 | Werebadger | Medium | 1,000 | 25 | 100 | [Grimvale](https://tibiamaps.io/map#33333,31690,7:2) | 53 | 19 |  |
 | Lizard Dragon Priest | Medium | 1,000 | 25 | 100 | [Zao Palace Antechambers](https://tibiamaps.io/map#33163,31280,9:2) | 52 | 19 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest), [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest), [An Uneasy Alliance Quest](https://tibia.fandom.com/wiki/An_Uneasy_Alliance_Quest) |
-| Draken Warmaster | Medium | 1,000 | 25 | 105 | [Zzaion (Zao, +2 to +4)](https://tibiamaps.io/map#33316,31558,5:2) | 50 | 20 |  |
 | Glooth Golem | Medium | 1,000 | 25 | 110 | [Underground Glooth Factory (Rathleton, -2 to -3)](https://tibiamaps.io/map#33651,31942,9:2) | 49 | 20 |  |
 | Lost Basher | Medium | 1,000 | 25 | 130 | [Caves of the Lost](https://tibiamaps.io/map#32625,31852,14:2) | 48 | 21 |  |
 | Twisted Shaper | Medium | 1,000 | 25 | 120 | [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | 48 | 21 | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
@@ -795,12 +797,11 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Tunnel Tyrant | Hard | 2,500 | 50 | 130 | [Warzone 5](https://tibiamaps.io/map#33777,32192,14:2) | 49 | 51 | [Bigfoot's Burden Quest](https://tibia.fandom.com/wiki/Bigfoot's_Burden_Quest), [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) |
 | Boogy | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (surface)](https://tibiamaps.io/map#33510,32229,7:2) | 37 | 27 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
 | Dark Faun | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (-1 to -2)](https://tibiamaps.io/map#33510,32229,8:2) | 34 | 30 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
+| Insect Swarm | Easy | 500 | 15 | 110 | [Northern Zao Plantations](https://tibiamaps.io/map#33324,31090,7:2) | 24 | 21 |  |
 | Walker | Medium | 1,000 | 25 | 110 | [Underground Glooth Factory (Rathleton, -6 to -8)](https://tibiamaps.io/map#33651,31942,13:2) | 27 | 36 |  |
 | Nymph | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (surface)](https://tibiamaps.io/map#33510,32229,7:2) | 26 | 38 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
 | Young Sea Serpent | Medium | 1,000 | 25 | 130 | [Seacrest Grounds](https://tibiamaps.io/map#33550,31869,7:2) | 26 | 38 | [Twenty Miles Beneath the Sea Quest](https://tibia.fandom.com/wiki/Twenty_Miles_Beneath_the_Sea_Quest) |
-| Insect Swarm | Easy | 500 | 15 | 110 | [Northern Zao Plantations](https://tibiamaps.io/map#33324,31090,7:2) | 22 | 23 |  |
 | Eternal Guardian | Medium | 1,000 | 25 | 120 | [Deeper Banuta](https://tibiamaps.io/map#32839,32533,9:2) | 25 | 40 | [The Ape City Quest](https://tibia.fandom.com/wiki/The_Ape_City_Quest) |
-| Draken Spellweaver | Hard | 2,500 | 50 | 125 | [Zzaion (Zao, +2 to +4)](https://tibiamaps.io/map#33316,31558,5:2) | 27 | 93 |  |
 | Rot Elemental | Medium | 1,000 | 25 | 110 | [Underground Glooth Factory (Rathleton, -4 to -5)](https://tibiamaps.io/map#33651,31942,11:2) | 21 | 48 |  |
 | Pooka | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (surface)](https://tibiamaps.io/map#33510,32229,7:2) | 20 | 49 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
 | Magma Crawler | Hard | 2,500 | 50 | 120 | [Warzone 2](https://tibiamaps.io/map#33049,31938,11:2) | 24 | 106 |  |
@@ -812,7 +813,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Stone Devourer | Hard | 2,500 | 50 | 105 | [Warzone 1](https://tibiamaps.io/map#33049,31938,10:2) | 15 | 172 |  |
 | Spidris Elite | Medium | 1,000 | 25 | 125 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 7 | 138 |  |
 | Mole | Easy | 500 | 15 | 100 | [Warzone 4](https://tibiamaps.io/map#33548,32199,15:2) | 6 | 86 |  |
-| Draken Elite | Hard | 2,500 | 50 | 140 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 5 | 501 | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
+| Draken Elite | Hard | 2,500 | 50 | 140 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 7 | 362 | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
 | Goldhanded Cultist Bride | Medium | 1,000 | 25 | 100 | [Museum of Tibian Arts](https://tibia.fandom.com/wiki/Museum_of_Tibian_Arts) | ? | ? |  |
 | Diamond Servant Replica | Medium | 1,000 | 25 | 110 | [Replica Dungeon](https://tibia.fandom.com/wiki/Replica_Dungeon) | ? | ? | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
 | Golden Servant Replica | Medium | 1,000 | 25 | 110 | [Replica Dungeon](https://tibia.fandom.com/wiki/Replica_Dungeon) | ? | ? | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
@@ -825,7 +826,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Seacrest Serpent | Hard | 2,500 | 50 | 130 | [Seacrest Grounds](https://tibiamaps.io/map#33550,31869,7:2) | ? | ? | [Twenty Miles Beneath the Sea Quest](https://tibia.fandom.com/wiki/Twenty_Miles_Beneath_the_Sea_Quest) |
 
 ### Levels 150–200
-55 creatures, 83,275 kills, 1,826 charm points, about 2,452 hours (8 without an estimate). Running total: 11,413 charm points, 10,288 hours.
+55 creatures, 83,275 kills, 1,826 charm points, about 2,754 hours (7 without an estimate). Running total: 11,438 charm points, 10,386 hours.
 
 **Quests**
 
@@ -864,10 +865,10 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Crazed Winter Rearguard | Hard | 2,500 | 50 | 150 | [Court of Winter](https://tibiamaps.io/map#33698,32127,7:2) | 87 | 29 | [The Dream Courts Quest](https://tibia.fandom.com/wiki/The_Dream_Courts_Quest) |
 | Pirat Mate | Medium | 1,000 | 25 | 150 | [The Wreckoning](https://tibiamaps.io/map#33882,31221,7:2) | 67 | 15 |  |
 | Lava Lurker | Hard | 2,500 | 50 | 150 | [Gnome Deep Hub](https://tibiamaps.io/map#34013,32254,14:2) | 83 | 30 |  |
+| Ghastly Dragon | Hard | 2,500 | 50 | 195 | [Ghastly Dragon Lair](https://tibiamaps.io/map#33176,31016,7:2) | 78 | 32 |  |
 | Pirat Bombardier | Medium | 1,000 | 25 | 150 | [The Wreckoning](https://tibiamaps.io/map#33882,31221,7:2) | 61 | 16 |  |
 | Crazed Summer Rearguard | Hard | 2,500 | 50 | 150 | [Court of Summer](https://tibiamaps.io/map#33693,32207,7:2) | 75 | 34 | [The Dream Courts Quest](https://tibia.fandom.com/wiki/The_Dream_Courts_Quest) |
 | Haunted Dragon | Hard | 2,500 | 50 | 165 | [The First Dragon's Lair](https://tibiamaps.io/map#32115,32502,12:2) | 74 | 34 |  |
-| Ghastly Dragon | Hard | 2,500 | 50 | 195 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 67 | 37 | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest), [Tomes of Knowledge Quest](https://tibia.fandom.com/wiki/Tomes_of_Knowledge_Quest) |
 | Deepling Worker | Easy | 500 | 15 | 160 | [Fiehonja deeplings](https://tibiamaps.io/map#33514,31324,7:2) | 44 | 11 | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
 | Frazzlemaw | Hard | 2,500 | 50 | 150 | [Lower Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 64 | 39 |  |
 | Jellyfish | Easy | 500 | 15 | 160 | [Fiehonja deeplings](https://tibiamaps.io/map#33514,31324,7:2) | 43 | 12 | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
@@ -888,20 +889,20 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Orewalker | Hard | 2,500 | 50 | 180 | [Warzone 3](https://tibiamaps.io/map#33049,31938,12:2) | 15 | 168 |  |
 | Arachnophobica | Hard | 2,500 | 50 | 150 | [Court of Winter](https://tibiamaps.io/map#33698,32127,7:2) | 14 | 180 | [The Dream Courts Quest](https://tibia.fandom.com/wiki/The_Dream_Courts_Quest) |
 | Diabolic Imp | Medium | 1,000 | 25 | 160 | [Pits of Inferno](https://tibiamaps.io/map#32735,32297,7:2) | 11 | 92 |  |
+| Draken Abomination | Hard | 2,500 | 50 | 160 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 11 | 223 | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
 | Deepling Tyrant | Hard | 2,500 | 50 | 160 | [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) | 11 | 237 | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
 | Deepling Elite | Medium | 1,000 | 25 | 160 | [Fiehonja deeplings](https://tibiamaps.io/map#33514,31324,7:2) | 8 | 120 | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
-| Draken Abomination | Hard | 2,500 | 50 | 160 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 8 | 308 | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
+| Lizard Noble | Hard | 2,500 | 50 | 175 | [Razachai](https://tibiamaps.io/map#33082,31173,7:2) | 6 | 392 | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
 | Iks Churrascan | Medium | 1,000 | 25 | 150 | [Iksupan](https://tibia.fandom.com/wiki/Iksupan) | ? | ? | [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) |
 | Lacewing Moth | Medium | 1,000 | 25 | 150 | [Court of Summer](https://tibia.fandom.com/wiki/Court_of_Summer) | ? | ? | [The Dream Courts Quest](https://tibia.fandom.com/wiki/The_Dream_Courts_Quest) |
 | Deepling Master Librarian | Medium | 1,000 | 25 | 160 | [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) | ? | ? | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
 | Fish (Creature) | Trivial | 250 | 5 | 160 | [Fiehonja](https://tibia.fandom.com/wiki/Fiehonja) | ? | ? | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
-| Lizard Magistratus | Medium | 1,000 | 25 | 160 | [Razachai](https://tibiamaps.io/map#33070,31100,9:2) | ? | ? | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
+| Lizard Magistratus | Medium | 1,000 | 25 | 160 | [Razachai](https://tibiamaps.io/map#33082,31173,7:2) | ? | ? | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
 | Northern Pike (Creature) | Harmless | 25 | 1 | 160 | [Fiehonja](https://tibia.fandom.com/wiki/Fiehonja) | ? | ? | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest) |
-| Lizard Noble | Hard | 2,500 | 50 | 175 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | ? | ? | [Wrath of the Emperor Quest](https://tibia.fandom.com/wiki/Wrath_of_the_Emperor_Quest) |
 | Hive Overseer | Hard | 2,500 | 50 | 190 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | ? | ? |  |
 
 ### Levels 200–250
-37 creatures, 79,000 kills, 1,625 charm points, about 1,506 hours (10 without an estimate). Running total: 13,038 charm points, 11,794 hours.
+36 creatures, 78,000 kills, 1,600 charm points, about 1,497 hours (10 without an estimate). Running total: 13,038 charm points, 11,883 hours.
 
 **Quests**
 
@@ -920,7 +921,6 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Werehyaena | Medium | 1,000 | 25 | 200 | [Hyaena Lairs](https://tibiamaps.io/map#33212,32359,8:2) | 331 | 3.0 |  |
 | Massive Energy Elemental | Medium | 1,000 | 25 | 200 | [Asura Palace](https://tibiamaps.io/map#33068,32673,3:2) | 163 | 6.1 |  |
 | Werehyaena Shaman | Medium | 1,000 | 25 | 200 | [Hyaena Lairs](https://tibiamaps.io/map#33212,32359,8:2) | 129 | 7.7 |  |
-| Blood Beast | Medium | 1,000 | 25 | 200 | [Western Plains (Oramond)](https://tibiamaps.io/map#33527,31940,7:2) | 109 | 9.2 |  |
 | Devourer | Medium | 1,000 | 25 | 200 | [Rathleton New Sewers](https://tibiamaps.io/map#33641,31950,9:2) | 97 | 10 |  |
 | Clay Guardian | Medium | 1,000 | 25 | 200 | [Medusa Tower](https://tibiamaps.io/map#32860,32829,7:2) | 76 | 13 |  |
 | Sparkion | Hard | 2,500 | 50 | 200 | [Otherworld](https://tibiamaps.io/map#32171,31368,12:2) | 85 | 29 |  |
@@ -956,7 +956,7 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Silverfrost Sentinel | Hard | 2,500 | 50 | 240 | [Asura Citadel](https://tibia.fandom.com/wiki/Asura_Citadel) | ? | ? |  |
 
 ### Levels 250–300
-32 creatures, 70,250 kills, 1,430 charm points, about 2,568 hours (4 without an estimate). Running total: 14,468 charm points, 14,362 hours.
+32 creatures, 70,250 kills, 1,430 charm points, about 2,568 hours (4 without an estimate). Running total: 14,468 charm points, 14,451 hours.
 
 **Quests**
 
@@ -1010,7 +1010,7 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Raubritter Skirmisher | Hard | 2,500 | 50 | 275 | [Bloodfire Gorge](https://tibia.fandom.com/wiki/Bloodfire_Gorge) | ? | ? | [The Order of the Stag Quest](https://tibia.fandom.com/wiki/The_Order_of_the_Stag_Quest) |
 
 ### Levels 300–350
-32 creatures, 72,500 kills, 1,460 charm points, about 3,124 hours (3 without an estimate). Running total: 15,928 charm points, 17,486 hours.
+31 creatures, 70,000 kills, 1,410 charm points, about 2,854 hours (3 without an estimate). Running total: 15,878 charm points, 17,305 hours.
 
 **Quests**
 
@@ -1040,27 +1040,26 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Undead Elite Gladiator | Hard | 2,500 | 50 | 300 | [Deep Desert](https://tibiamaps.io/map#33106,32383,7:2) | 39 | 63 |  |
 | Mean Lost Soul | Hard | 2,500 | 50 | 300 | [Zarganash](https://tibiamaps.io/map#33604,31495,10:2) | 36 | 69 |  |
 | True Dawnfire Asura | Hard | 2,500 | 50 | 300 | [Asura Vaults](https://tibiamaps.io/map#32812,32755,9:2) | 35 | 72 | [Asura Palace Quest](https://tibia.fandom.com/wiki/Asura_Palace_Quest), [The Lost Brother Quest](https://tibia.fandom.com/wiki/The_Lost_Brother_Quest) |
+| Sphinx | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33834,31473,7:2) | 34 | 74 |  |
 | Evil Prospector | Hard | 2,500 | 50 | 300 | [Barren Drift](https://tibiamaps.io/map#33859,31834,8:2) | 31 | 81 | [Feaster of Souls Quest](https://tibia.fandom.com/wiki/Feaster_of_Souls_Quest) |
 | Venerable Girtablilu | Hard | 2,500 | 50 | 300 | [Ruins of Nuur](https://tibiamaps.io/map#33808,31694,8:2) | 27 | 93 |  |
 | Burning Gladiator | Hard | 2,500 | 50 | 300 | [Kilmaresh Mountains](https://tibiamaps.io/map#33838,31617,4:2) | 26 | 98 |  |
 | Adult Goanna | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33929,31576,7:2) | 25 | 98 |  |
 | Freakish Lost Soul | Hard | 2,500 | 50 | 300 | [Zarganash](https://tibiamaps.io/map#33604,31495,10:2) | 21 | 118 |  |
 | Priestess of the Wild Sun | Hard | 2,500 | 50 | 300 | [Kilmaresh Mountains](https://tibiamaps.io/map#33838,31617,4:2) | 21 | 122 |  |
-| Sphinx | Hard | 2,500 | 50 | 300 | [Issavi Sewers](https://tibiamaps.io/map#33876,31488,8:2) | 20 | 126 |  |
 | Young Goanna | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33929,31576,7:2) | 19 | 133 |  |
 | Manticore | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33929,31576,7:2) | 18 | 139 |  |
 | Feral Sphinx | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33929,31576,7:2) | 15 | 166 |  |
-| Black Sphinx Acolyte | Hard | 2,500 | 50 | 300 | [Kilmaresh Mountains](https://tibiamaps.io/map#33838,31617,4:2) | 13 | 187 |  |
 | Ogre Rowdy | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33829,31612,7:2) | 12 | 206 |  |
 | Ogre Ruffian | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33829,31612,7:2) | 11 | 237 |  |
 | Ogre Sage | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33829,31612,7:2) | 8 | 317 |  |
-| Lamassu | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33788,31534,7:2) | 6 | 391 |  |
+| Lamassu | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33834,31473,7:2) | 7 | 359 |  |
 | Flamingo | Trivial | 250 | 5 | 300 | [Green Belt](https://tibiamaps.io/map#33788,31534,7:2) | ? | ? |  |
 | Gryphon | Medium | 1,000 | 25 | 300 | [Kilmaresh Mountains](https://tibiamaps.io/map#33838,31617,4:2) | ? | ? |  |
 | Cyclursus | Hard | 2,500 | 50 | 340 | [Forsaken Crypt](https://tibia.fandom.com/wiki/Forsaken_Crypt) | ? | ? |  |
 
 ### Levels 350–400
-40 creatures, 95,500 kills, 1,925 charm points, about 2,399 hours (8 without an estimate). Running total: 17,853 charm points, 19,884 hours.
+41 creatures, 98,000 kills, 1,975 charm points, about 2,400 hours (8 without an estimate). Running total: 17,853 charm points, 19,704 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Chopper (7,200 HP).
 
@@ -1089,8 +1088,10 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Cobra Scout | Hard | 2,500 | 50 | 350 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 38 | 65 |  |
 | Blightwalker | Hard | 2,500 | 50 | 350 | [Grounds of Undeath](https://tibiamaps.io/map#33394,32336,10:2) | 38 | 66 |  |
 | Lavafungus | Hard | 2,500 | 50 | 350 | [Grotto of the Lost](https://tibiamaps.io/map#32143,31446,14:2) | 38 | 66 |  |
+| Crypt Warden | Hard | 2,500 | 50 | 350 | [Kilmaresh Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 35 | 71 |  |
 | Spectre | Medium | 1,000 | 25 | 350 | [Grounds of Despair](https://tibiamaps.io/map#33463,32798,8:2) | 27 | 37 |  |
 | Streaked Devourer | Hard | 2,500 | 50 | 350 | [Grotto of the Lost](https://tibiamaps.io/map#32143,31446,14:2) | 31 | 80 |  |
+| Black Sphinx Acolyte | Hard | 2,500 | 50 | 350 | [Issavi Sewers](https://tibiamaps.io/map#33916,31497,8:2) | 31 | 81 |  |
 | Varnished Diremaw | Hard | 2,500 | 50 | 350 | [Dwelling of the Forgotten](https://tibiamaps.io/map#32062,31462,11:2) | 30 | 82 |  |
 | Phantasm | Hard | 2,500 | 50 | 350 | [Grounds of Deceit](https://tibiamaps.io/map#33642,32686,11:2) | 28 | 89 |  |
 | Eyeless Devourer | Hard | 2,500 | 50 | 350 | [Antrum of the Fallen](https://tibiamaps.io/map#32674,31787,10:2) | 28 | 90 |  |
@@ -1099,7 +1100,6 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Defiler | Hard | 2,500 | 50 | 350 | [Grounds of Plague](https://tibiamaps.io/map#33231,31441,11:2) | 20 | 125 |  |
 | Cobra Vizier | Hard | 2,500 | 50 | 350 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 19 | 129 |  |
 | Hulking Carnisylvan | Hard | 2,500 | 50 | 350 | [Forest of Life](https://tibiamaps.io/map#32406,32494,11:2) | 17 | 146 | [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) |
-| Crypt Warden | Hard | 2,500 | 50 | 350 | [Kilmaresh Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 17 | 151 |  |
 | Afflicted Strider | Hard | 2,500 | 50 | 350 | [Antrum of the Fallen](https://tibiamaps.io/map#32674,31787,10:2) | 15 | 171 |  |
 | Flying Book | Medium | 1,000 | 25 | 350 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | 5 | 210 |  |
 | Animated Feather | Hard | 2,500 | 50 | 350 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? | ? |  |
@@ -1112,7 +1112,7 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Guardian of Tales | Hard | 2,500 | 50 | 375 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? | ? |  |
 
 ### Levels 400–450
-17 creatures, 42,500 kills, 850 charm points, about 1,213 hours (6 without an estimate). Running total: 18,703 charm points, 21,098 hours.
+17 creatures, 42,500 kills, 850 charm points, about 1,213 hours (6 without an estimate). Running total: 18,703 charm points, 20,918 hours.
 
 With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki/Ferumbras'_Ascension_Quest) (8% of the sold knights here).
 
@@ -1143,7 +1143,7 @@ With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki
 | Mitmah Seer | Hard | 2,500 | 50 | 400 | [Iksupan Last Stand](https://tibia.fandom.com/wiki/Iksupan_Last_Stand) | ? | ? |  |
 
 ### Levels 450–500
-4 creatures, 10,000 kills, 200 charm points, about 920 hours (1 without an estimate). Running total: 18,903 charm points, 22,018 hours.
+4 creatures, 10,000 kills, 200 charm points, about 920 hours (1 without an estimate). Running total: 18,903 charm points, 21,838 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Mindmasher (9,500 HP), Sugar Daddy (9,500 HP).
 
@@ -1159,7 +1159,7 @@ With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki
 | Brain Squid | Hard | 2,500 | 50 | 450 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? | ? |  |
 
 ### Levels 500+
-83 creatures, 375,000 kills, 7,500 charm points, about 18,402 hours (42 without an estimate). Running total: 26,403 charm points, 40,420 hours.
+83 creatures, 375,000 kills, 7,500 charm points, about 18,402 hours (42 without an estimate). Running total: 26,403 charm points, 40,240 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Dazed Leaf Golem (10,000 HP), Inkwing (12,000 HP), Gorga (15,000 HP), Grand Canon Dominus (15,000 HP), Preceptor Lazare (16,000 HP), Grand Commander Soeren (17,000 HP), Grand Chaplain Gaunder (18,000 HP), Sir Leonard (22,000 HP), Enusat the Onyx Wing (25,000 HP), Latrivan (25,000 HP), Thawing Dragon Lord (25,000 HP), Rakesh Moonfang (25,500 HP), Hellgorak (25,850 HP), Mozradek (28,000 HP), Tanjis (30,000 HP)…
 
@@ -1260,12 +1260,12 @@ Each class gives a title when every entry in it is done (very rare and event cre
 |---|---|---|---|---|---|---|
 | Fey | Fey Swatter | 20 | 13,905 | 386 | 100 | 459 (15 of 20) |
 | Lycanthrope | Blood Moon Hunter / Huntress | 15 | 27,000 | 575 | 250 | 118 (9 of 15) |
-| Dragon | Dragonslayer | 20 | 32,505 | 750 | 400 | 1,270 (19 of 20) |
+| Dragon | Dragonslayer | 20 | 32,505 | 750 | 400 | 968 (19 of 20) |
 | Amphibic | Coldblooded | 11 | 7,500 | 190 | 400 | 262 (10 of 11) |
 | Inkborn | Ink Eraser | 22 | 50,500 | 1,025 | 525 | 2,151 (7 of 22) |
-| Humanoid | Bipedantic | 96 | 100,020 | 2,460 | 550 | 1,869 (85 of 96) |
+| Humanoid | Bipedantic | 96 | 100,020 | 2,460 | 550 | 1,867 (85 of 96) |
 | Aquatic | Sea Bane | 40 | 42,280 | 1,051 | 600 | 787 (27 of 40) |
-| Reptile | Snake Charmer | 38 | 57,255 | 1,320 | 600 | 1,618 (34 of 38) |
+| Reptile | Snake Charmer | 38 | 57,255 | 1,320 | 600 | 2,008 (35 of 38) |
 | Bird | Death from Below | 18 | 18,280 | 421 | 600 | 809 (14 of 18) |
 | Mammal | Huntsman / Huntress | 76 | 62,395 | 1,540 | 600 | 1,795 (55 of 76) |
 | Giant | Tumbler | 18 | 25,000 | 570 | 600 | 1,173 (15 of 18) |
@@ -1273,12 +1273,12 @@ Each class gives a title when every entry in it is done (very rare and event cre
 | Plant | Weedkiller | 20 | 41,505 | 920 | 700 | 1,441 (15 of 20) |
 | Elemental | Elementalist | 26 | 44,005 | 1,010 | 740 | 1,011 (20 of 26) |
 | Slime | Ooze Blues | 13 | 20,530 | 496 | 755 | 1,653 (11 of 13) |
-| Vermin | Exterminator | 61 | 86,855 | 1,904 | 795 | 3,834 (53 of 61) |
+| Vermin | Exterminator | 61 | 86,855 | 1,904 | 795 | 3,832 (53 of 61) |
 | Demon | Demonator | 43 | 83,020 | 1,930 | 800 | 2,273 (34 of 43) |
-| Magical | Master / Mistress of Illusion | 58 | 105,515 | 2,390 | 805 | 4,589 (52 of 58) |
-| Undead | Ghosthunter / Ghosthuntress | 94 | 196,525 | 4,355 | 835 | 7,094 (66 of 94) |
+| Magical | Master / Mistress of Illusion | 58 | 105,515 | 2,390 | 805 | 4,426 (52 of 58) |
+| Undead | Ghosthunter / Ghosthuntress | 94 | 196,525 | 4,355 | 835 | 7,099 (66 of 94) |
 | Construct | Handyman / Handywoman | 36 | 59,045 | 1,431 | 950 | 3,038 (29 of 36) |
-| Human | Manhunter / Manhuntress | 96 | 148,525 | 3,485 | 1110 | 2,854 (67 of 96) |
+| Human | Manhunter / Manhuntress | 96 | 148,525 | 3,485 | 1110 | 2,748 (67 of 96) |
 
 ## Very rare creatures
 They show up only now and then (often one spawn, or a chance when you kill another creature), so you can't farm them: kill them when you meet them. 5 kills finish each.
@@ -1726,7 +1726,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Arachnophobica | Magical | Hard | 2,500 | 50 | 150 | [Court of Winter](https://tibiamaps.io/map#33698,32127,7:2) | 180 |
 | Arctic Faun (event) | Fey | Medium | 1,000 | 25 | 10 | Arctic Faun's Island. | ? |
 | Armadile | Magical | Hard | 2,500 | 50 | 95 | [Warzone 1](https://tibiamaps.io/map#33049,31938,10:2) | 145 |
-| Askarak Demon | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33290,31936,12:2) | 8.3 |
+| Askarak Demon | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33167,31648,13:2) | 8.3 |
 | Askarak Lord | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibia.fandom.com/wiki/Demonwar_Crypt) | ? |
 | Askarak Prince | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibia.fandom.com/wiki/Demonwar_Crypt) | ? |
 | Assassin | Human | Easy | 500 | 15 | 25 | [Dark Cathedral (-2 to -3)](https://tibiamaps.io/map#32664,32344,9:2) | 4.9 |
@@ -1753,11 +1753,11 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Betrayed Wraith | Undead | Medium | 1,000 | 25 | 250 | [Roshamuul Prison](https://tibiamaps.io/map#33588,32433,7:2) | 17 |
 | Biting Book | Inkborn | Hard | 2,500 | 50 | 350 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | 40 |
 | Black Sheep | Mammal | Trivial | 250 | 5 | 30 | [Cult Cave (Liberty Bay, +1 to -2)](https://tibiamaps.io/map#32359,32721,7:2) | 16 |
-| Black Sphinx Acolyte | Human | Hard | 2,500 | 50 | 300 | [Kilmaresh Mountains](https://tibiamaps.io/map#33838,31617,4:2) | 187 |
+| Black Sphinx Acolyte | Human | Hard | 2,500 | 50 | 350 | [Issavi Sewers](https://tibiamaps.io/map#33916,31497,8:2) | 81 |
 | Blemished Spawn | Vermin | Hard | 2,500 | 50 | 350 | [Antrum of the Fallen](https://tibiamaps.io/map#32674,31787,10:2) | 63 |
 | Blightwalker | Undead | Hard | 2,500 | 50 | 350 | [Grounds of Undeath](https://tibiamaps.io/map#33394,32336,10:2) | 66 |
 | Bloated Man-Maggot | Vermin | Challenging | 5,000 | 100 | 795 | [Jaded Roots](https://tibiamaps.io/map#33842,31664,14:2) | 1,094 |
-| Blood Beast | Undead | Medium | 1,000 | 25 | 200 | [Western Plains (Oramond)](https://tibiamaps.io/map#33527,31940,7:2) | 9.2 |
+| Blood Beast | Undead | Medium | 1,000 | 25 | 80 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | 14 |
 | Blood Crab | Aquatic | Easy | 500 | 15 | 30 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | 1.7 |
 | Blood Hand | Human | Medium | 1,000 | 25 | 20 | [Drefia (-5 to -7)](https://tibiamaps.io/map#33018,32443,12:2) | 37 |
 | Blood Priest | Human | Medium | 1,000 | 25 | 60 | [Vampire Crypts](https://tibiamaps.io/map#32973,32442,12:2) | 35 |
@@ -1778,7 +1778,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Branchy Crawler | Plant | Challenging | 5,000 | 100 | 675 | [Rotten Wasteland](https://tibiamaps.io/map#33975,31044,11:2) | 590 |
 | Breach Brood | Extra Dimensional | Hard | 2,500 | 50 | 200 | [Otherworld](https://tibiamaps.io/map#32171,31368,12:2) | 32 |
 | Bride of Night (very rare) | Human | Medium | 5 | 50 | 10 | Dwacatra (Kazordoon) around the Lightbringer's basin. | ? |
-| Brimstone Bug | Vermin | Medium | 1,000 | 25 | 100 | [Brimstone Bug Caves (Zao)](https://tibiamaps.io/map#33219,31100,7:2) | 5.1 |
+| Brimstone Bug | Vermin | Medium | 1,000 | 25 | 100 | [Brimstone Bug Caves (Zao)](https://tibiamaps.io/map#33219,31100,7:2) | 5.4 |
 | Brinebrute Inferniarch | Demon | Hard | 2,500 | 50 | 800 | [Azzilon Catacombs](https://tibiamaps.io/map#33792,32318,11:2) | 235 |
 | Broken Shaper | Humanoid | Medium | 1,000 | 25 | 120 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | 8.3 |
 | Broodrider Inferniarch | Demon | Hard | 2,500 | 50 | 240 | [Azzilon Castle](https://tibiamaps.io/map#33821,32341,7:2) | 81 |
@@ -1850,7 +1850,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Crypt Fiend | Undead | Challenging | 5,000 | 100 | 750 | [Unhallowed Crypt](https://tibia.fandom.com/wiki/Unhallowed_Crypt) | ? |
 | Crypt Mage | Undead | Hard | 2,500 | 50 | 350 | [Forsaken Crypt](https://tibia.fandom.com/wiki/Forsaken_Crypt) | ? |
 | Crypt Shambler | Undead | Easy | 500 | 15 | 30 | [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | 7.7 |
-| Crypt Warden | Magical | Hard | 2,500 | 50 | 350 | [Kilmaresh Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 151 |
+| Crypt Warden | Magical | Hard | 2,500 | 50 | 350 | [Kilmaresh Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 71 |
 | Crypt Warrior | Undead | Hard | 2,500 | 50 | 350 | [Bounacean Lion](https://tibiamaps.io/map#32469,32494,9:2) | 26 |
 | Crystal Spider | Magical | Medium | 1,000 | 25 | 60 | [Nibelor Crystal Spiders](https://tibiamaps.io/map#32356,31087,9:2) | 4.8 |
 | Crystal Wolf (very rare) | Magical | Medium | 5 | 50 | 30 | [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 0.5 |
@@ -1924,10 +1924,10 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Dragon Lord | Dragon | Medium | 1,000 | 25 | 50 | [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2) | 7.2 |
 | Dragon Lord Hatchling | Dragon | Medium | 1,000 | 25 | 100 | [Fenrock Dragon Lair](https://tibiamaps.io/map#32600,31394,15:2) | 9.7 |
 | Dragonling | Magical | Medium | 1,000 | 25 | 65 | [Fury Dungeon](https://tibiamaps.io/map#33303,31829,14:2) | 171 |
-| Draken Abomination | Dragon | Hard | 2,500 | 50 | 160 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 308 |
-| Draken Elite | Dragon | Hard | 2,500 | 50 | 140 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 501 |
-| Draken Spellweaver | Dragon | Hard | 2,500 | 50 | 125 | [Zzaion (Zao, +2 to +4)](https://tibiamaps.io/map#33316,31558,5:2) | 93 |
-| Draken Warmaster | Dragon | Medium | 1,000 | 25 | 105 | [Zzaion (Zao, +2 to +4)](https://tibiamaps.io/map#33316,31558,5:2) | 20 |
+| Draken Abomination | Dragon | Hard | 2,500 | 50 | 160 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 223 |
+| Draken Elite | Dragon | Hard | 2,500 | 50 | 140 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | 362 |
+| Draken Spellweaver | Dragon | Hard | 2,500 | 50 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 27 |
+| Draken Warmaster | Dragon | Medium | 1,000 | 25 | 120 | [Chazorai](https://tibiamaps.io/map#33076,31040,7:2) | 12 |
 | Draptor (very rare) | Reptile | Medium | 5 | 50 | 100 | [Muggy Plains](https://tibia.fandom.com/wiki/Muggy_Plains) | ? |
 | Dread Intruder | Extra Dimensional | Hard | 2,500 | 50 | 200 | [Otherworld](https://tibiamaps.io/map#32171,31368,12:2) | 37 |
 | Drillworm (event) | Vermin | Medium | 1,000 | 25 | 120 | [Drillworm Caves (Kazordoon)](https://tibiamaps.io/map#32658,32012,13:2) | 7.9 |
@@ -2007,7 +2007,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Gargoyle | Magical | Easy | 500 | 15 | 35 | [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 3.1 |
 | Gazer | Magical | Easy | 500 | 15 | 35 | [Vandura Bonelord Cave](https://tibiamaps.io/map#32159,32782,7:2) | 12 |
 | Gazer Spectre | Undead | Hard | 2,500 | 50 | 250 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 217 |
-| Ghastly Dragon | Dragon | Hard | 2,500 | 50 | 195 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 37 |
+| Ghastly Dragon | Dragon | Hard | 2,500 | 50 | 195 | [Ghastly Dragon Lair](https://tibiamaps.io/map#33176,31016,7:2) | 32 |
 | Ghost | Undead | Easy | 500 | 15 | 10 | [Ankrahmun Library Tomb (-6 to -8)](https://tibiamaps.io/map#33142,32838,13:2) | 21 |
 | Ghost Wolf | Undead | Easy | 500 | 15 | 8 | [Poacher Caves, Gloomy (Ferngrim's Gate)](https://tibiamaps.io/map#32754,31928,9:2) | 4.1 |
 | Ghoul | Undead | Easy | 500 | 15 | 15 | [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 4.6 |
@@ -2104,7 +2104,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Ink Blob | Inkborn | Hard | 2,500 | 50 | 350 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? |
 | Ink Splash (event) | Inkborn | Medium | 1,000 | 25 | 50 | Fields of Glory - here. | ? |
 | Insane Siren | Humanoid | Hard | 2,500 | 50 | 250 | [Dream Labyrinth](https://tibiamaps.io/map#32062,31978,13:2) | 61 |
-| Insect Swarm | Vermin | Easy | 500 | 15 | 110 | [Northern Zao Plantations](https://tibiamaps.io/map#33324,31090,7:2) | 23 |
+| Insect Swarm | Vermin | Easy | 500 | 15 | 110 | [Northern Zao Plantations](https://tibiamaps.io/map#33324,31090,7:2) | 21 |
 | Insectoid Scout | Vermin | Easy | 500 | 15 | 10 | [Insectoid Scout (own spawns)](https://tibiamaps.io/map#32208,32058,7:2) | 12 |
 | Insectoid Worker | Vermin | Medium | 1,000 | 25 | 80 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 19 |
 | Instable Breach Brood | Extra Dimensional | Medium | 1,000 | 25 | 100 | [Otherworld (Dwarf Bridge)](https://tibiamaps.io/map#32520,32021,8:2) | 8.9 |
@@ -2126,7 +2126,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Kongra | Mammal | Easy | 500 | 15 | 50 | [Banuta (surface)](https://tibiamaps.io/map#32807,32542,7:2) | 4.6 |
 | Lacewing Moth | Vermin | Medium | 1,000 | 25 | 150 | [Court of Summer](https://tibia.fandom.com/wiki/Court_of_Summer) | ? |
 | Ladybug | Vermin | Easy | 500 | 15 | 80 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 22 |
-| Lamassu | Magical | Hard | 2,500 | 50 | 300 | [Green Belt](https://tibiamaps.io/map#33788,31534,7:2) | 391 |
+| Lamassu | Magical | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33834,31473,7:2) | 359 |
 | Lancer Beetle (event) | Vermin | Medium | 1,000 | 25 | 60 | [Zao Wailing Widow Cave](https://tibiamaps.io/map#33223,31397,7:2) | 5.5 |
 | Larva | Vermin | Easy | 500 | 15 | 10 | [Mountain Tomb (-1 to -3)](https://tibiamaps.io/map#33132,32568,8:2) | 2.1 |
 | Lava Golem | Construct | Hard | 2,500 | 50 | 400 | [Warzone 2](https://tibiamaps.io/map#33049,31938,11:2) | 102 |
@@ -2147,13 +2147,13 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Lizard High Guard | Reptile | Medium | 1,000 | 25 | 85 | [Chaochai (Zao)](https://tibiamaps.io/map#33242,31164,7:2) | 12 |
 | Lizard Legionnaire | Reptile | Medium | 1,000 | 25 | 85 | [Chaochai (Zao)](https://tibiamaps.io/map#33242,31164,7:2) | 15 |
 | Lizard Magician | Reptile | Easy | 500 | 15 | 25 | [Hidden Lizard Temple](https://tibiamaps.io/map#31941,31947,9:2) | 4.4 |
-| Lizard Magistratus | Reptile | Medium | 1,000 | 25 | 160 | [Razachai](https://tibiamaps.io/map#33070,31100,9:2) | ? |
-| Lizard Noble | Reptile | Hard | 2,500 | 50 | 175 | [Razachai](https://tibiamaps.io/map#33095,31091,9:2) | ? |
+| Lizard Magistratus | Reptile | Medium | 1,000 | 25 | 160 | [Razachai](https://tibiamaps.io/map#33082,31173,7:2) | ? |
+| Lizard Noble | Reptile | Hard | 2,500 | 50 | 175 | [Razachai](https://tibiamaps.io/map#33082,31173,7:2) | 392 |
 | Lizard Sentinel | Reptile | Easy | 500 | 15 | 50 | [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | 2.8 |
 | Lizard Snakecharmer | Reptile | Medium | 1,000 | 25 | 75 | [Zzaion (Zao, surface)](https://tibiamaps.io/map#33316,31558,7:2) | 16 |
 | Lizard Swordmaster | Reptile | Easy | 500 | 15 | 25 | [Hidden Lizard Temple](https://tibiamaps.io/map#31941,31947,9:2) | 6.3 |
 | Lizard Templar | Reptile | Easy | 500 | 15 | 50 | [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | 3.2 |
-| Lizard Zaogun | Reptile | Medium | 1,000 | 25 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 11 |
+| Lizard Zaogun | Reptile | Medium | 1,000 | 25 | 130 | [Zao Palace](https://tibiamaps.io/map#33154,31263,10:2) | 8.1 |
 | Loricate Orger (event) | Giant | Medium | 1,000 | 25 | 20 | Orcsoberfest Island. | ? |
 | Lost Basher | Humanoid | Medium | 1,000 | 25 | 130 | [Caves of the Lost](https://tibiamaps.io/map#32625,31852,14:2) | 21 |
 | Lost Berserker | Humanoid | Hard | 2,500 | 50 | 150 | [Warzone 3](https://tibiamaps.io/map#33049,31938,12:2) | 125 |
@@ -2196,7 +2196,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Minotaur Cult Prophet | Humanoid | Medium | 1,000 | 25 | 65 | [Minotaur Cult Cave (Thais)](https://tibiamaps.io/map#32496,32102,15:2) | 15 |
 | Minotaur Cult Zealot | Humanoid | Medium | 1,000 | 25 | 65 | [Minotaur Cult Cave (Thais)](https://tibiamaps.io/map#32496,32102,15:2) | 17 |
 | Minotaur Guard | Humanoid | Easy | 500 | 15 | 8 | [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 6.9 |
-| Minotaur Hunter | Humanoid | Medium | 1,000 | 25 | 80 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | 13 |
+| Minotaur Hunter | Humanoid | Medium | 1,000 | 25 | 80 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | 11 |
 | Minotaur Invader (event) | Humanoid | Medium | 1,000 | 25 | 50 | [Oramond Factory Raids](https://tibiamaps.io/map#33549,31953,13:2) | ? |
 | Minotaur Mage | Humanoid | Easy | 500 | 15 | 8 | [Dusalk's Troll Clan Cave](https://tibiamaps.io/map#32663,31970,7:2) | 8.5 |
 | Misguided Bully | Humanoid | Medium | 1,000 | 25 | 150 | [Misguided Camp](https://tibiamaps.io/map#32509,32356,8:2) | 11 |
@@ -2371,7 +2371,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Seacrest Serpent | Reptile | Hard | 2,500 | 50 | 130 | [Seacrest Grounds](https://tibiamaps.io/map#33550,31869,7:2) | ? |
 | Seagull | Bird | Trivial | 250 | 5 | 12 | [Treasure Island (surface)](https://tibiamaps.io/map#32156,32948,7:2) | 3.0 |
 | Serpent Spawn | Reptile | Medium | 1,000 | 25 | 150 | [Medusa Cave](https://tibiamaps.io/map#31929,32635,10:2) | 7.1 |
-| Shaburak Demon | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33290,31936,12:2) | 6.5 |
+| Shaburak Demon | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibiamaps.io/map#33167,31648,13:2) | 6.5 |
 | Shaburak Lord | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibia.fandom.com/wiki/Demonwar_Crypt) | ? |
 | Shaburak Prince | Demon | Medium | 1,000 | 25 | 70 | [Demonwar Crypt](https://tibia.fandom.com/wiki/Demonwar_Crypt) | ? |
 | Shadow Hound (very rare) | Demon | Medium | 5 | 50 | 15 | Ramoa around the Lightbringer's basin. | ? |
@@ -2405,7 +2405,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Sparkion | Extra Dimensional | Hard | 2,500 | 50 | 200 | [Otherworld](https://tibiamaps.io/map#32171,31368,12:2) | 29 |
 | Spectre | Undead | Medium | 1,000 | 25 | 350 | [Grounds of Despair](https://tibiamaps.io/map#33463,32798,8:2) | 37 |
 | Spellreaper Inferniarch | Demon | Hard | 2,500 | 50 | 295 | [Azzilon Catacombs](https://tibiamaps.io/map#33792,32318,11:2) | 79 |
-| Sphinx | Magical | Hard | 2,500 | 50 | 300 | [Issavi Sewers](https://tibiamaps.io/map#33876,31488,8:2) | 126 |
+| Sphinx | Magical | Hard | 2,500 | 50 | 300 | [Kilmaresh Central Steppe](https://tibiamaps.io/map#33834,31473,7:2) | 74 |
 | Spider | Vermin | Trivial | 250 | 5 | 10 | [Thais Wolf Dungeon](https://tibiamaps.io/map#32347,32311,7:2) | 1.6 |
 | Spidris | Vermin | Medium | 1,000 | 25 | 95 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 49 |
 | Spidris Elite | Vermin | Medium | 1,000 | 25 | 125 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 138 |
@@ -2551,7 +2551,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 
 **How far to trust them:**
 - Kills per hour come from the map's spawns and the model, checked against real hunts only for the main guide's hunting grounds.
-- 186 creatures have no estimate: the newest areas aren't in the open map data, and some monsters are out of the model's reach (they heal faster than the typical knight hits, or physical damage barely hurts them).
+- 185 creatures have no estimate: the newest areas aren't in the open map data, and some monsters are out of the model's reach (they heal faster than the typical knight hits, or physical damage barely hurts them).
 - Other players in the same hunting ground, daily boosts and rapid-respawn events are not counted.
 - Shield Bash damage is an estimate (no published formula yet).
 

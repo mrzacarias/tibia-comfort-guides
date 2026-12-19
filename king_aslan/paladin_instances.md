@@ -146,7 +146,7 @@ Best safe XP: Were Lions (2.77M). Best safe profit: Iksupan (1.71M).
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Safe (9%) | 2.61M | 1.37M | 407k | 967k | 4.6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Safe (8%) | 2.52M | 0 | 500k | -500k | 2.0 | Ravenous Lava Lurker 100%; drops almost nothing (TibiaWiki loot statistics); most profit one group at a time: -275k/h |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (34%) | 2.33M | 1.40M | 582k | 813k | 2.2 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (13%) | 1.79M | 774k | 355k | 419k | 4.1 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (13%) | 1.80M | 793k | 350k | 442k | 4.2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Safe (34%) | 1.29M | 434k | 467k | -32k | 1.4 | Sphinx 56%, Crypt Warden 44% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Hard (75%) | 4.82M | 2.98M | 621k | 2.36M | 5.6 | Werehyaena 72%, Werehyaena Shaman 28% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Hard (62%) | 4.22M | 2.57M | 596k | 1.97M | 4.0 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
@@ -173,7 +173,7 @@ Best safe XP: Asura Mirror (3.41M). Best safe profit: Were Lions (1.76M).
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Safe (7%) | 2.74M | 0 | 498k | -498k | 2.0 | Ravenous Lava Lurker 100%; drops almost nothing (TibiaWiki loot statistics); most profit one group at a time: -274k/h |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Safe (34%) | 2.69M | 1.61M | 604k | 1.01M | 2.4 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Safe (8%) | 2.65M | 1.40M | 402k | 998k | 4.6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (11%) | 1.79M | 774k | 350k | 423k | 4.1 | Glooth Blob 26%, Blood Beast 19%, Rot Elemental 13% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Safe (11%) | 1.80M | 792k | 345k | 447k | 4.2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Safe (29%) | 1.39M | 470k | 468k | 2k | 1.4 | Sphinx 56%, Crypt Warden 44% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Safe (35%) | 1.03M | 495k | 462k | 33k | 1.2 | Adult Goanna 32%, Young Goanna 24%, Manticore 22% |
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Hard (55%) | 5.55M | 2.75M | 706k | 2.04M | 5.6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |

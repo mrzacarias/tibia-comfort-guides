@@ -281,7 +281,7 @@ Numbers per hour of raw experience (no stamina, prey or boosted bonus) and loot 
 | [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 1 | 649k–686k | 440k–465k | 0k | Sword: Gnome Sword (energy). Monsters: [Broken Shaper](https://tibia.fandom.com/wiki/Broken_Shaper), [Shaper Matriarch](https://tibia.fandom.com/wiki/Shaper_Matriarch), [Twisted Shaper](https://tibia.fandom.com/wiki/Twisted_Shaper). Warlocks; Needs the Forgotten Knowledge Quest (Death Portal in the Halls of Hope) |
 
 ### Level 800+
-**New at this level** (comfortable now, not at 600): Drefia (-5 to -7) (1.2M XP, 259k loot), Sunken Temple (1.0M XP, 284k loot), Vengoth Werewolf Cave (723k XP, 282k loot), Underground Glooth Factory (Rathleton, -6 to -8) (711k XP, 272k loot), Dragon Lairs (Goroma, +1 to +3) (697k XP, 127k loot), Underground Glooth Factory (Rathleton, surface to -1) (676k XP, 387k loot).
+**New at this level** (comfortable now, not at 600): Drefia (-5 to -7) (1.2M XP, 259k loot), Sunken Temple (1.0M XP, 284k loot), Vengoth Werewolf Cave (723k XP, 282k loot), Underground Glooth Factory (Rathleton, -6 to -8) (711k XP, 272k loot), Dragon Lairs (Goroma, +1 to +3) (697k XP, 127k loot), Oramond Marshes (684k XP, 195k loot).
 
 **Best for XP**
 
