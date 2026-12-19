@@ -41,6 +41,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 - **Mana:** Mana Potion com 40%, só se sobrar pot do loot.
 - **Munição:** Arrows, depois Burst Arrows a partir do 25 (exevo con flam: 8 flechas por 290 de mana e 3 soul points; acertam o 3x3 em volta do alvo). Conjure com a mana sobrando entre os pulls.
 - **Melhor dano:** Sharpshooter (utori con, 20: +32% de distance fighting) ligado; exori con (23) 1+; as flechas fazem a área.
+- **Nunca só no auto attack:** tenha sempre pelo menos uma magia de ataque junto do auto attack, mesmo uma infir fraca (exori infir con: level 1, 6 de mana, até o exori con no 23). Qualquer coisa batendo junto com o auto attack, por mais barata e fraca, praticamente dobra seu dano no começo do jogo.
 - **Supplies baratos:** o mesmo; já quase não custa nada. Divine Defiance (utori hur: 12% de dodge contra monstros que não estão do seu lado) no lugar do Sharpshooter quando a hunt dói.
 
 **Imbuements:** pule por enquanto; custam mais do que economizam nesse level.
@@ -73,7 +74,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) e Basic Vampirism (5% de life leech) no arco, Basic Void no capacete, Basic Vampirism na armadura. Com Stealth Ring você não toma dano, então os Voids vêm primeiro.
 
-**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Preencha fatias rumo ao quarto da sua primeira revelation (próxima faixa). Conviction perks no caminho: os 10% de life leech do Ethereal Barrage são a escolha confortável, o bônus de dano do Divine Barrage a rápida.
+**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Coloque primeiro nos upgrades dos Barrages. O upgrade de cada Barrage fica em duas fatias: a primeira fatia cheia dá o estágio 1, as duas dão o estágio 2. Ethereal Barrage: +10% de life leech, depois +10% de chance de crítico. Divine Barrage: +8% de dano base, depois +12%. Comece pela primeira fatia do Ethereal Barrage (o life leech é a escolha confortável), depois a do Divine Barrage.
 
 **Avance quando:** level 120–150, gold pro Rift Bow e pras Diamond Arrows (a partir do 150), e a missão 2 da [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) feita (Global) pros Yielothax.
 
@@ -103,7 +104,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o kit básico: Basic Void + Basic Vampirism no arco, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) no terceiro slot do arco; Basic Precision (+1 de distance, uns +1,6%) num capacete de 2 slots.
 
-**Wheel of Destiny:** sua primeira revelation. Wheel nova (Winter Update 2026; Global e RubinOT): a fatia Revelation Mastery de cada quarto dá 125 de progresso, então o estágio 1 vem com 125 pontos num quarto, no level 175; no 170 com 5 pontos extras do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel). A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Wheel antiga: estágio 1 no 300 (250 pontos). Escolha Divine Grenade (uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) pra pulls grandes, ou Divine Empowerment (um campo 3x3 debaixo de você por 5 s: +8% de dano enquanto você fica nele; a cada 32 s) se você faz box parado.
+**Wheel of Destiny:** os dois Barrages no estágio 1 primeiro (acima), depois sua primeira revelation. Wheel nova (Winter Update 2026; Global e RubinOT): a fatia Revelation Mastery de cada quarto dá 125 de progresso, então o estágio 1 vem com 125 pontos num quarto, no level 175; no 170 com 5 pontos extras do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel). A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Wheel antiga: estágio 1 no 300 (250 pontos). Escolha Divine Grenade (uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) pra pulls grandes, ou Divine Empowerment (um campo 3x3 debaixo de você por 5 s: +8% de dano enquanto você fica nele; a cada 32 s) se você faz box parado.
 
 **Avance quando:** level 200 e as Diamond Arrows pagas pelo loot; Forbidden Temple (Carlin) é a próxima hunt principal.
 
@@ -131,7 +132,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** capacete de 2 slots agora: Void + Basic Precision; arco Void + Vampirism + Strike; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Precision (+2).
 
-**Wheel of Destiny:** pontos rumo ao estágio 2 da sua revelation (375 no quarto, level 425): Divine Grenade +16% de dano e a cada 20 s, Divine Empowerment +10% e a cada 28 s. Wheel antiga: estágio 1 no 300.
+**Wheel of Destiny:** a segunda fatia de cada Barrage primeiro (estágio 2: Ethereal Barrage +10% de chance de crítico, Divine Barrage +12% de dano base), depois pontos rumo ao estágio 2 da sua revelation (375 no quarto, level 425): Divine Grenade +16% de dano e a cada 20 s, Divine Empowerment +10% e a cada 28 s. Wheel antiga: estágio 1 no 300.
 
 **Avance quando:** level 300.
 

@@ -38,6 +38,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 - **Cura:** exura ico (level 8) com 90% de vida. Health Potion com 50% de vida.
 - **Mana:** Mana Potion com 40% de mana, só se sobrar pot do loot.
 - **Melhor dano:** exori 2+ (level 35) > exori scu 2+ (30) > exori infir min 2+; um alvo: exori ico scu 1+ (Shield Bash) > exori infir min 1+. Blood Rage (utito tempo, 20: +25% de skill, +15% de dano recebido) ligado.
+- **Nunca só no auto attack:** tenha sempre pelo menos uma magia de ataque junto do auto attack, mesmo uma infir fraca (exori infir min: level 1, 6 de mana). Qualquer coisa batendo junto com o auto attack, por mais barata e fraca, praticamente dobra seu dano no começo do jogo.
 - **Supplies baratos:** exori scu 2+ > exori infir min 2+ > exori ico scu 1+, exori só com 4+. Shield Slam (exori scu) dá uns 1,7x o dano por mana do exori, e o exori infir min custa 6 de mana.
 
 **Imbuements:** pule por enquanto; custam mais do que economizam nesse level.

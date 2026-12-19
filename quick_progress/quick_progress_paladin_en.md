@@ -41,6 +41,7 @@ Short version of the paladin guides, one block per level band: where to hunt, wh
 - **Mana:** Mana Potion at 40%, only if you have spare potions from the loot.
 - **Ammunition:** Arrows, then Burst Arrows from 25 (exevo con flam: 8 arrows for 290 mana and 3 soul points; they hit the 3x3 around your target). Conjure them with spare mana between pulls.
 - **Best damage:** Sharpshooter (utori con, 20: +32% distance fighting) on; exori con (23) 1+; the arrows do the area.
+- **Never auto attack alone:** always keep at least one attack spell going with your auto attack, even a weak infir one (exori infir con: level 1, 6 mana, until exori con at 23). Anything hitting along with the auto attack, however cheap and weak, about doubles your damage early on.
 - **Cheap supplies:** the same; it already costs almost nothing. Divine Defiance (utori hur: 12% dodge against monsters not next to you) in place of Sharpshooter when a hunt hurts.
 
 **Imbuements:** skip for now; they cost more than they save at this level.
@@ -73,7 +74,7 @@ Short version of the paladin guides, one block per level band: where to hunt, wh
 
 **Imbuements:** from about 80–100, when the loot pays: Basic Void (3% mana leech) and Basic Vampirism (5% life leech) on the bow, Basic Void on the helmet, Basic Vampirism on the armor. With the Stealth Ring you take no damage, so the Voids come first.
 
-**Wheel of Destiny:** 1 point a level from 51 (hit points, mana and capacity per point). Fill slices toward your first revelation's quarter (next band). Conviction perks on the way: Ethereal Barrage's 10% life leech is the comfort pick, Divine Barrage's damage boost the fast one.
+**Wheel of Destiny:** 1 point a level from 51 (hit points, mana and capacity per point). Put them into the Barrage upgrades first. Each Barrage's upgrade sits in two slices: the first full slice gives stage 1, both give stage 2. Ethereal Barrage: +10% life leech, then +10% critical chance. Divine Barrage: +8% base damage, then +12%. Start with Ethereal Barrage's first slice (the life leech is the comfort pick), then Divine Barrage's.
 
 **Move on when:** level 120–150, gold for a Rift Bow and for Diamond Arrows (from 150), and mission 2 of [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) done (Global) for the Yielothax.
 
@@ -103,7 +104,7 @@ Short version of the paladin guides, one block per level band: where to hunt, wh
 
 **Imbuements:** the basic kit: Basic Void + Basic Vampirism on the bow, Basic Void on the helmet, Basic Vampirism on the armor. Area damage splits the leech between the monsters hit. With money to spare: Basic Strike (critical) in the bow's third slot; Basic Precision (+1 distance, about +1.6%) on a 2-slot helmet.
 
-**Wheel of Destiny:** your first revelation. New Wheel (Winter Update 2026; Global and RubinOT): each quarter's Revelation Mastery slice adds 125 progress, so stage 1 comes with 125 points in one quarter, at level 175; at 170 with 5 extra points from [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) in Thais (say hi, tasks, rewards: he gives 2,500 Hunting Task Points once, enough for 5 Wheel points). [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) gives 10 more points to any vocation (it ends at level 275, 847.8k XP, slow). Old Wheel: stage 1 at 300 (250 points). Pick Divine Grenade (a marker under your target that explodes after 3 s with holy damage around it; every 26 s) for big pulls, or Divine Empowerment (a 3x3 field under you for 5 s: +8% damage while you stand in it; every 32 s) if you box in place.
+**Wheel of Destiny:** both Barrages at stage 1 first (above), then your first revelation. New Wheel (Winter Update 2026; Global and RubinOT): each quarter's Revelation Mastery slice adds 125 progress, so stage 1 comes with 125 points in one quarter, at level 175; at 170 with 5 extra points from [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) in Thais (say hi, tasks, rewards: he gives 2,500 Hunting Task Points once, enough for 5 Wheel points). [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) gives 10 more points to any vocation (it ends at level 275, 847.8k XP, slow). Old Wheel: stage 1 at 300 (250 points). Pick Divine Grenade (a marker under your target that explodes after 3 s with holy damage around it; every 26 s) for big pulls, or Divine Empowerment (a 3x3 field under you for 5 s: +8% damage while you stand in it; every 32 s) if you box in place.
 
 **Move on when:** level 200 and the Diamond Arrows paid by the loot; Forbidden Temple (Carlin) is the next main hunt.
 
@@ -131,7 +132,7 @@ Short version of the paladin guides, one block per level band: where to hunt, wh
 
 **Imbuements:** 2-slot helmet now: Void + Basic Precision; bow Void + Vampirism + Strike; armor Vampirism. Rich: Intricate Void (5%), Vampirism (10%) and Precision (+2).
 
-**Wheel of Destiny:** points toward stage 2 of your revelation (375 in its quarter, level 425): Divine Grenade +16% damage and every 20 s, Divine Empowerment +10% and every 28 s. Old Wheel: stage 1 at 300.
+**Wheel of Destiny:** the second slice of each Barrage first (stage 2: Ethereal Barrage +10% critical chance, Divine Barrage +12% base damage), then points toward stage 2 of your revelation (375 in its quarter, level 425): Divine Grenade +16% damage and every 20 s, Divine Empowerment +10% and every 28 s. Old Wheel: stage 1 at 300.
 
 **Move on when:** level 300.
 

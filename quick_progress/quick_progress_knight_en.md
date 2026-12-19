@@ -38,6 +38,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 - **Heal:** exura ico (level 8) at 90% HP. Health Potion at 50% HP.
 - **Mana:** Mana Potion at 40% mana, only if you have spare potions from the loot.
 - **Best damage:** exori 2+ (level 35) > exori scu 2+ (30) > exori infir min 2+; one target: exori ico scu 1+ (Shield Bash) > exori infir min 1+. Blood Rage (utito tempo, 20: +25% skill, +15% damage taken) on.
+- **Never auto attack alone:** always keep at least one attack spell going with your auto attack, even a weak infir one (exori infir min: level 1, 6 mana). Anything hitting along with the auto attack, however cheap and weak, about doubles your damage early on.
 - **Cheap supplies:** exori scu 2+ > exori infir min 2+ > exori ico scu 1+, exori only on 4+. Shield Slam (exori scu) gives about 1.7x the damage per mana of exori, and exori infir min costs 6 mana.
 
 **Imbuements:** skip for now; they cost more than they save at this level.
