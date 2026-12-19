@@ -1,0 +1,215 @@
+# Elite Knight by level band, 0 to 1000
+
+Short version of the knight guides, one block per level band: where to hunt, what to wear, how to set up healing and attacks, imbuements, Wheel of Destiny and when to move on. For Global and Open Tibia servers. [Em português](level_bands_ptbr.md).
+
+## Before you start
+
+- **Numbers are a model, and servers differ a lot.** Raw XP/h comes from a Canary-based model of a typical knight with modest gear: no stamina bonus, boosts, prey or events. XP rates, loot, profit and market prices change a lot from server to server. Tested box hunts ran 1.2 to 1.5 times faster than the model at levels 220–300, so treat the numbers as a ranking, not a promise.
+- **Safety rule:** every hunt listed keeps its biggest round (the 90th percentile pull) within about 40% of your health. Leave when your HP drops to half.
+- **Access:** the "Access" line names the quest a Global character needs. Most OTs open these areas already.
+- **Premium and promotion:** promotion at level 20 (20k gold): less loss on death, faster regeneration, promotion spells and, from 51, the Wheel of Destiny.
+- **Train skills offline every time you log out** (Training Statue, Sword Fighting + Shielding), and use the exercise weapons you get as rewards: OTs hand out a lot of them. Skill moves damage more than level early on.
+- **Blessings:** buy them; each death without them costs far more. Where and what to say: [blessings, step by step](guide.md#blessings-step-by-step).
+- **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](guide.md#task-board-bounty-and-weekly-tasks).
+- **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
+- **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you). Wheel and RTC walkthrough for knights (Portuguese video): [Pacifista Tibiano](https://www.youtube.com/watch?v=tgddRwgvpJQ).
+- **Every rotation has a cheap version.** The best one kills fastest; the cheap one spends far fewer potions, which matters most before level 150 and on servers where potions are expensive.
+- **More detail:** routes, every hunting ground per band and how the model works are in the [full knight guide](guide.md), [box hunting at 90+](box_hunting_90.md) and [the long game](progression.md).
+
+## Level 0–50: Newhaven and Targuna
+
+**Hunt**
+
+- **Newhaven:** rush the first levels and do its two quests before you leave (you can't go back): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) and [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
+- **Targuna:** do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) and the Reliable Ram mount (Burning Heat, level 12). With the hunting along the way they take you close to level 50.
+- **Main: [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2)**: ~53k → ~57k → ~63k Raw XP/h (level 20 → 30 → 40). Biggest round: 12% of your HP. 39 spawns. Supplies ~3k/h, loot ~39k/h. Monsters: Infernoid Blob, Infernoid Hound, Infernoid Soul. Access: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (Burning Heat mission, from level 12). Targuna, portal in Emiliana's house. Fire monsters, weak, and they drop plenty of basic health and mana potions you will use later.
+- [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2): ~42k → ~51k Raw XP/h (level 20 → 30). Biggest round: 12% of your HP. 86 spawns. Supplies ~5k/h, loot ~48k/h. Monsters: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Access: Targuna, then Sterling's sea turtle (free). More gold, a bit less XP.
+- [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2): ~132k Raw XP/h (level 40). Biggest round: none with a Stealth Ring (they can't see you); without it, 114% of your HP. 49 spawns. Supplies none, loot ~73k/h. Monsters: Stonerefiner. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. From 40, if you can pay the rings (one every 10 minutes): about twice the XP of Targuna. Main hunt of the next band.
+
+**Gear**
+
+- **Free:** Guardian Ring and Legion Helmet (Newhaven quests), Adventurer Backpack and the Reliable Ram (Targuna).
+- **Realistic:** Crimson Sword (20), then Blacksteel Sword (35) from the Greenhorn round of the [Barbarian Arena Quest](https://tibia.fandom.com/wiki/Barbarian_Arena_Quest) in Svargrond (1k fee, fine from about 15); Golden Armor, Zaoan Legs, Royal Helmet, Carapace Shield, Boots of Haste, Platinum Amulet.
+- **Cheap:** Spike Sword, Crown Armor, Warrior Helmet, Vampire Shield, Fur Boots.
+- **Impact:** the weapon matters most here. Crimson Sword (attack 28) to Blacksteel Sword (42) is about +47% damage at level 40 (sword 57). Armor pieces only cut what potions you need.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura ico (level 8) at 90% HP. Health Potion at 50% HP.
+- **Mana:** Mana Potion at 40% mana, only if you have spare potions from the loot.
+- **Best damage:** exori 2+ (level 35) > exori scu 2+ (30) > exori infir min 2+; one target: exori ico scu 1+ (Shield Bash) > exori infir min 1+. Blood Rage (utito tempo, 20: +25% skill, +15% damage taken) on.
+- **Cheap supplies:** exori scu 2+ > exori infir min 2+ > exori ico scu 1+, exori only on 4+. Shield Slam (exori scu) gives about 1.7x the damage per mana of exori, and exori infir min costs 6 mana.
+
+**Imbuements:** skip for now; they cost more than they save at this level.
+
+**Wheel of Destiny:** opens at 51 (promoted, premium).
+
+**Move on when:** Targuna quests done, level 40–50, and gold for Stealth Rings. Promotion at 20 first (20k gold, King Tibianus in Thais).
+
+## Level 50–120: Stonerefiners
+
+**Hunt**
+
+- **Main: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~195k → ~214k Raw XP/h (level 50 → 60). Biggest round: none with a Stealth Ring (they can't see you); without it, 91% of your HP. 49 spawns. Supplies none, loot ~109k/h. Monsters: Stonerefiner. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. About the same up to 120. Always wear the Stealth Ring here (about 6 an hour). The Corym Vanguards on the way down can see you: carry a few health potions. Instances help a lot on new servers, where it is always full.
+- [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~166k → ~204k Raw XP/h (level 50 → 70). Biggest round: 36% of your HP. 33 spawns. Supplies ~24k/h, loot ~147k/h. Monsters: Mutated Rat, Mutated Tiger, Undead Gladiator. Access: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (mission 5 started, which opens the Arena and Zoo Quarter gate). Yalahar 193 / ~48 s.
+- [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2): ~311k → ~355k Raw XP/h (level 90 → 120). Biggest round: 39% of your HP. 55 spawns. Supplies ~30k/h, loot ~131k/h. Monsters: Yielothax. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) up to mission 2 (Farmine, then the portal on top of the Raging Mage tower in southern Zao).
+- [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2): ~413k → ~461k Raw XP/h (level 100 → 120). Biggest round: 40% of your HP. 17 spawns. Supplies ~45k/h, loot ~71k/h. Monsters: Dragon Lord. Access: Darashia 227 / ~0.9 min. Few spawns: one team at a time. Skin the dragon lords with an Obsidian Knife.
+
+**Gear**
+
+- **Realistic:** Crystalline Sword (62; often cheap on the market), or Mystic Blade (60) from the Scrapper round of the [Barbarian Arena Quest](https://tibia.fandom.com/wiki/Barbarian_Arena_Quest); Magic Plate Armor, Zaoan Helmet, Zaoan Legs, Rift Shield, Guardian Boots (70), Gearwheel Chain (75), Butterfly Ring. Stealth Rings for Corym Mines.
+- **Cheap:** Relic Sword (50), Golden Armor, Royal Helmet, Boots of Haste, Platinum Amulet.
+- **Impact:** Blacksteel Sword (42) to Crystalline Sword (47) is about +11% damage at level 80 (sword 76). Zaoan Helmet and Legs take 7% off physical damage, which means fewer health potions.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura ico at 90% HP; exura gran ico (80) at 60%. Strong Health Potion (50) at 50%, Great Health Potion from 80.
+- **Mana:** best: Strong Mana Potion (50) at 60%, Great Mana Potion from 80. Cheap: Mana Potion at 40%.
+- **Best damage:** exori 2+ > exori min 2+ (70) > exori scu 2+; from 90: exori gran 2+ > exori 2+ > exori min 2+. One target: exori ico scu 1+ > exori ico 1+. Blood Rage on.
+- **Cheap supplies:** exori scu 2+ > exori 3+ > exori infir min 2+; one target: exori ico scu 1+. Use this one with basic potions until about 120: exori gran (360 mana) with Strong Mana Potions can eat the whole profit here, while this order keeps most of the XP.
+
+**Imbuements:** from about 80–100, when the loot pays: Basic Void on the weapon and on the helmet (3% mana leech each), Basic Vampirism on the armor (5% life leech). With the Stealth Ring in Corym Mines you take no damage, so the Voids come first.
+
+**Wheel of Destiny:** 1 point a level from 51. Put them in Combat Mastery's quarter (hit points slices). At 100 (50 points) take the 50-point augment of your main area spell: Groundshaker (exori mas cooldown −2 s) with the best rotation of the next bands, or Front Sweep (+40% base power) if you keep exori min.
+
+**Move on when:** level 120, gold for a Shiny Blade and a Prismatic Armor, and the City of Gold mission of the [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) done (Global) for Iksupan.
+
+## Level 120–200
+
+**Hunt**
+
+- **Main: [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2)**: ~434k → ~472k → ~519k Raw XP/h (level 120 → 160 → 200). Biggest round: 40% of your HP. 318 spawns. Supplies ~43k/h, loot ~210k/h. Monsters: Iks Chuka, Iks Aucar, Iks Pututu. Access: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (only the City of Gold mission: no level needed, 5 Nails and a key you assemble). Port Hope 232 / ~1.0 min. Huge area, rarely crowded.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~604k → ~637k Raw XP/h (level 170 → 200). Biggest round: 40% of your HP. 267 spawns. Supplies ~74k/h, loot ~169k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Access: Carlin 77 / ~19 s. From 170 it beats Iksupan; no quest, close to the depot.
+- [Fenrock Dragon Lair](https://tibiamaps.io/map#32600,31394,15:2): ~497k → ~556k Raw XP/h (level 140 → 200). Biggest round: 40% of your HP. 36 spawns. Supplies ~40k/h, loot ~76k/h. Monsters: Dragon Lord, Dragon Lord Hatchling. Access: [The Hidden City of Beregar Quest](https://tibia.fandom.com/wiki/The_Hidden_City_of_Beregar_Quest) (started). Yalahar 192 / ~48 s, Maris's boat to Fenrock.
+- [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2): ~461k → ~570k Raw XP/h (level 120 → 200). Biggest round: 33% of your HP. 17 spawns. Supplies ~42k/h, loot ~79k/h. Monsters: Dragon Lord. Access: Darashia 227 / ~0.9 min. Few spawns: one team at a time.
+
+**Gear**
+
+- **Realistic:** Shiny Blade (120; cheap on new servers), Prismatic Armor (120: physical 5%, speed +15), Zaoan Helmet, Zaoan Legs, Prismatic Shield (150: physical 4%, shielding +2), Draken Boots (80: speed +15) or Guardian Boots, Foxtail Amulet (100: physical 5%), Butterfly Ring.
+- **Cheap:** keep the Crystalline Sword, Magic Plate Armor, Rift Shield and Gearwheel Chain.
+- **Impact:** Crystalline Sword to Shiny Blade (49, sword +1) is about +4% damage at level 150 (sword 89). Foxtail, Prismatic Armor and Prismatic Shield take another 14% off physical damage: much less healing needed.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura ico at 90% HP; exura gran ico at 70%. Great Health Potion at 50%, Ultimate Health Potion from 130.
+- **Mana:** best: Great Mana Potion at 60%. Cheap: Strong Mana Potion at 40%.
+- **Best damage:** exori gran 2+ > exori 2+ > exori mas 2+ (with the Groundshaker augment); one target: exori gran ico 1+ (110, only when one monster is left) > exori ico scu 1+. Blood Rage on. Tested at 300: exori mas in the third slot gave 11% more XP than exori min.
+- **Cheap supplies:** exori scu 2+ > exori 3+ > exori min 3+; one target: exori ico scu 1+. exori gran costs 360 mana for 92 base power; exori scu 90 for 52: about twice the damage per mana.
+- **Panic preset:** Protector (utamo tempo: 15% less damage taken and dealt) + exura gran ico, on its own key.
+
+**Imbuements:** always the basic kit: Basic Void on weapon and helmet (6% mana leech), Basic Vampirism on the armor (5% life leech). Area damage splits the leech between the monsters hit. With money to spare: Basic Strike (critical) on a second weapon slot, about +1% damage; Basic Slash (+1 sword) is about +0.9%.
+
+**Wheel of Destiny:** keep every point in Combat Mastery's quarter. Some OTs sell Promotion Scrolls for task points, which brings Combat Mastery much earlier; on Global the 50 extra points come from [Bakragore](https://tibia.fandom.com/wiki/Bakragore) only.
+
+**Move on when:** level 200 and Supreme Health Potions affordable; Forbidden Temple (Carlin) is the next main hunt.
+
+## Level 200–300
+
+**Hunt**
+
+- **Main: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~637k → ~684k → ~719k Raw XP/h (level 200 → 250 → 300). Biggest round: 34% of your HP. 267 spawns. Supplies ~55k/h, loot ~178k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Access: Carlin 77 / ~19 s.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~608k → ~680k Raw XP/h (level 200 → 300). Biggest round: 34% of your HP. 293 spawns. Supplies ~85k/h, loot ~429k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Boxes with potions.
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~693k → ~722k Raw XP/h (level 250 → 300). Biggest round: 39% of your HP. 161 spawns. Supplies ~52k/h, loot ~259k/h. Monsters: Quara Predator, Quara Hydromancer, Quara Pincher. Access: Liberty Bay 172 / ~43 s.
+- [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2): ~705k → ~710k Raw XP/h (level 250 → 300). Biggest round: 36% of your HP. 27 spawns. Supplies ~38k/h, loot ~275k/h. Monsters: Werewolf, War Wolf. Access: [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (mission 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s. Boxes with potions; few spawns.
+
+**Gear**
+
+- **Realistic:** Cobra Sword (220: attack 52, sword +3, 2 slots), Fabulous Legs (225: sword +2, physical 4%), Gnome Shield (200: physical 6%, energy 8%, shielding +2); the rest as before.
+- **Cheap:** Shiny Blade and the Prismatic pieces.
+- **Impact:** Shiny Blade to Cobra Sword is about +7% damage at level 250 (sword 98); Fabulous Legs add about 1.8% more.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura ico at 90% HP; exura gran ico at 70%. Supreme Health Potion (200) at 50%; cheap: Ultimate Health Potion.
+- **Mana:** best: Great Mana Potion at 60%. Cheap: Great Mana Potion at 40%.
+- **Best damage / cheap supplies:** same as 120–200.
+
+**Imbuements:** basic kit; Cobra Sword has 2 slots: Basic Void + Basic Vampirism on it, Basic Void on the helmet, and the armor slot for a protection of the hunt's main element. Rich: Intricate Void (5%) and Intricate Strike (about +2% damage).
+
+**Wheel of Destiny:** still Combat Mastery's quarter. At 300 you have its 250 points.
+
+**Move on when:** level 300 and Combat Mastery on.
+
+## Level 300–400
+
+**Hunt**
+
+- **Main: [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2)**: ~722k → ~758k → ~778k Raw XP/h (level 300 → 350 → 400). Biggest round: 33% of your HP. 161 spawns. Supplies ~48k/h, loot ~270k/h. Monsters: Quara Predator, Quara Hydromancer, Quara Pincher. Access: Liberty Bay 172 / ~43 s.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~719k → ~766k Raw XP/h (level 300 → 400). Biggest round: 21% of your HP. 267 spawns. Supplies ~47k/h, loot ~201k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Access: Carlin 77 / ~19 s.
+- [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2): ~783k → ~786k Raw XP/h (level 350 → 400). Biggest round: 36% of your HP. 157 spawns. Supplies ~45k/h, loot ~267k/h. Monsters: Exotic Bat, Exotic Cave Spider. Access: [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) (1,500 reputation with Eustacio from the Pirat Raids). Issavi ~10 / ~5 s (+ shell). From 350.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~680k → ~754k Raw XP/h (level 300 → 400). Biggest round: 23% of your HP. 293 spawns. Supplies ~74k/h, loot ~479k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Boxes with potions.
+
+**Gear**
+
+- **Realistic (tested):** Falcon Longsword (300: two-handed, attack 56, sword +4, earth 10%, 2 slots), Lion Plate (270: sword +3, physical 6%, 2 slots), Cobra Hood (270: sword +1, physical 5%, 2 slots), Fabulous Legs, Draken Boots, Foxtail Amulet, Butterfly Ring.
+- **Cheap / safer:** Cobra Sword with a shield. The shield doubles Combat Mastery's damage reduction at low health and keeps Shield Bash and Shield Slam; the two-handed sword doubles its damage bonus (about +7% over a kill instead of +3.6%).
+- **Impact:** Cobra Sword to Falcon Longsword is about +7% damage at level 350 (sword 101), before Combat Mastery's doubling. Lion Plate and Cobra Hood add sword +4 together (about +2.8%) and 11% physical protection.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura med ico (300: 90 mana, about 3x exura ico) at 90% HP; exura gran ico at 70%. Supreme Health Potion at 50%.
+- **Mana:** Great Mana Potion at 60% (cheap: 40%).
+- **Best damage:** exori gran 2+ > exori 2+ > exori mas 2+; one target: exori gran ico 1+ > exori ico 1+ (two-handed) or exori ico scu 1+ (shield). Blood Rage on. Tested at level 300.
+- **Cheap supplies:** with a shield, exori scu 2+ > exori 2+ > exori min 3+; with two hands, exori 2+ > exori min 2+ > exori mas 3+.
+
+**Imbuements:** 2-slot pieces now: weapon Void + Vampirism, helmet Void + Basic Slash, armor Vampirism + a protection. Rich: Intricate Void (5%) and Vampirism (10%), Powerful Strike (about +4.5% damage) in place of the weapon's Vampirism once the armor leeches.
+
+**Wheel of Destiny:** Combat Mastery I at 300 (+1% damage per 12% of the target's missing health, doubled two-handed; less damage taken at low health, doubled with a shield). Then Fierce Berserk's augment (exori gran −30 mana) around 350.
+
+**Move on when:** level 400; Asura Palace and the Deeplings Library open up.
+
+## Level 400–600
+
+**Hunt**
+
+- **Main: [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2)**: ~869k → ~912k → ~1.08M Raw XP/h (level 400 → 500 → 600). Biggest round: 37% of your HP. 217 spawns. Supplies ~37k/h, loot ~602k/h. Monsters: Deepling Spellsinger, Deepling Warrior, Deepling Guard. Access: [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance).
+- [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2): ~858k → ~925k Raw XP/h (level 400 → 500). Biggest round: 39% of your HP. 109 spawns. Supplies ~41k/h, loot ~190k/h. Monsters: Dawnfire Asura, Midnight Asura, Hellspawn. Access: no quest (Port Hope, east of the Kha'zeel Pass).
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1.10M → ~1.15M Raw XP/h (level 500 → 600). Biggest round: 37% of your HP. 104 spawns. Supplies ~52k/h, loot ~567k/h. Monsters: Werebadger, Wereboar, Werebear. Access: no quest (south of Edron). From 500, boxes with potions; needs full attention.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1.05M → ~1.15M Raw XP/h (level 500 → 600). Biggest round: 24% of your HP. 30 spawns. Supplies ~58k/h, loot ~597k/h. Monsters: Werebear, Werebadger, Wereboar. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads. From 500, boxes with potions; few spawns.
+
+**Gear**
+
+- **Realistic (the model's 500+ knight):** Falcon Plate (300: physical 12%, shielding +4), Falcon Greaves (300: sword +3, physical 7%, ice 7%), Cobra Hood, Depth Calcei (150: physical 5%), Foxtail Amulet, Falcon Shield (300: physical 6%, fire 10%), and an elemental sword matched to the hunt: Gnome Sword (energy), Summerblade (fire), Winterblade (ice), Lion Longsword (earth). Guardian gems in the Wheel (resistances).
+- **Cheap:** the 300–400 set; add Falcon Greaves first (sword +3 and 7% physical in one slot).
+- **Impact:** the box numbers from 500 on assume this set; Falcon Plate, Greaves and Shield alone take about a quarter off physical damage.
+
+**Rotation (RTC/KTC):** as 300–400. With the Falcon Shield, the shield rotation (exori scu, exori ico scu) comes back.
+
+**Imbuements:** Powerful Void (8%) and Powerful Vampirism (25%) when they pay; Powerful Strike on the weapon; protections of the hunt's element on the armor.
+
+**Wheel of Destiny:** Combat Mastery II at 550 (500 points in its quarter: +1% per 10% instead of 12%). Gems in the sockets you pass.
+
+**Move on when:** level 600.
+
+## Level 600–800
+
+**Hunt**
+
+- **Main: [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2)**: ~1.15M → ~1.23M Raw XP/h (level 600 → 800). Biggest round: 36% of your HP. 104 spawns. Supplies ~44k/h, loot ~591k/h. Monsters: Werebadger, Wereboar, Werebear. Access: no quest (south of Edron). Boxes with potions; needs full attention.
+- [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2): ~1.08M → ~1.16M Raw XP/h (level 600 → 800). Biggest round: 35% of your HP. 217 spawns. Supplies ~39k/h, loot ~748k/h. Monsters: Deepling Spellsinger, Deepling Warrior, Deepling Guard. Access: [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance).
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1.15M → ~1.23M Raw XP/h (level 600 → 800). Biggest round: 25% of your HP. 30 spawns. Supplies ~52k/h, loot ~651k/h. Monsters: Werebear, Werebadger, Wereboar. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads.
+- [Lycanthrope Grounds](https://tibiamaps.io/map#33186,31915,7:2): ~1.10M → ~1.14M Raw XP/h (level 600 → 800). Biggest round: 33% of your HP. 92 spawns. Supplies ~41k/h, loot ~579k/h. Monsters: Werebadger, Werebear, Wereboar. Access: Edron 150 / ~38 s.
+
+**Gear:** the 400–600 set with Forge tiers (each tier adds onslaught, ruse or momentum). Better pieces exist, but the model stops at the Falcon set.
+
+**Rotation (RTC/KTC):** from about 675, with Front Sweep's second augment (+2 squares, up to 5 monsters): exori gran 2+ > exori min 2+ > exori 2+; exori gran ico only on a single monster.
+
+**Imbuements:** the Powerful set.
+
+**Wheel of Destiny:** Front Sweep both augments around 675; the rest in hit points and gems.
+
+**Move on when:** level 800.
+
+## Level 800–1000
+
+**Hunt** (model numbers at 800; the model ends there)
+
+- **Main: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1.60M Raw XP/h (level 800). Biggest round: 31% of your HP. 109 spawns. Supplies ~63k/h, loot ~354k/h. Monsters: Dawnfire Asura, Midnight Asura, Hellspawn. Access: no quest (Port Hope, east of the Kha'zeel Pass). Boxes with potions.
+- [Warzone 4](https://tibiamaps.io/map#33532,32258,15:2): ~1.33M Raw XP/h (level 800). Biggest round: 34% of your HP. 59 spawns. Supplies ~62k/h, loot ~537k/h. Monsters: Chasm Spawn, Drillworm, Elder Wyrm. Access: [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (Gnome Deep Hub).
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1.23M Raw XP/h (level 800). Biggest round: 32% of your HP. 104 spawns. Supplies ~34k/h, loot ~633k/h. Monsters: Werebadger, Wereboar, Werebear. Access: no quest (south of Edron).
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1.23M Raw XP/h (level 800). Biggest round: 19% of your HP. 30 spawns. Supplies ~40k/h, loot ~698k/h. Monsters: Werebear, Werebadger, Wereboar. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads.
+- **Not modelled:** the end-game areas of the [Rotten Blood Quest](https://tibia.fandom.com/wiki/Rotten_Blood_Quest) and the [Soul War Quest](https://tibia.fandom.com/wiki/Soul_War_Quest). Their hits are far over 40% of the modelled knight's health, so they need better gear, Forge tiers and defensive Wheel picks first.
+
+**Gear, rotation, imbuements:** as 600–800.
+
+**Wheel of Destiny:** Combat Mastery III needs its whole quarter (1,000 points): level 1,050, or 1,000 with all 50 Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore).
