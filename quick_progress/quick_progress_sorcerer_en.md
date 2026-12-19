@@ -1,0 +1,219 @@
+# Master Sorcerer by level band, 0 to 1000
+
+Short version of the sorcerer guides, one block per level band: where to hunt, what to wear, how to set up healing and attacks, imbuements, Wheel of Destiny and when to move on. For Global and Open Tibia servers. [Em português](quick_progress_sorcerer_ptbr.md).
+
+## Before you start
+
+- **Numbers are a model, and servers differ a lot.** Raw XP/h comes from a Canary-based model of a typical sorcerer with modest gear: the best NPC wand, then Dream Blossom Staff from 80, the spell order below with the best stance per hunt, half boxes against a wall; no stamina bonus, boosts, prey or events. XP rates, loot, profit and market prices change a lot from server to server. Tested sorcerer fights ran 1.7 to 2.7 times faster than the model at levels 220–300, so treat the numbers as a ranking, not a promise.
+- **Safety rule:** every hunt listed keeps its biggest round (the 90th percentile pull) within about 40% of your health, counting health only. Pull at most what fits a half box against a wall (about 4 monsters next to you). Leave when your HP drops to half.
+- **Magic Shield** (utamo vita, level 14): for 3 minutes damage drains mana before health, up to 300 + 7.6 x level + 7 x magic level. The numbers here leave it out, so with it on you have a wide extra margin; it costs mana potions. Since June 2026 the **Mana Buffer** also saves you once from a killing hit by draining your mana: leave right away when it fires.
+- **Access:** the "Access" line names the quest a Global character needs. Most OTs open these areas already.
+- **Premium and promotion:** promotion at level 20 (20k gold): less loss on death, faster regeneration, the elemental stances and, from 51, the Wheel of Destiny.
+- **Stances:** one elemental stance at a time: Master of Flames (fire spells +4% base damage), Master of Thunder (energy spells +4% critical chance) or Master of Decay (death spells +30% critical extra damage). Each also turns your next spell of another element into its own: cast a fire spell under Master of Flames and your next spell hits as fire. From 175 a second stance runs alongside: Sap Strength or Expose Weakness.
+- **Train magic level offline every time you log out** (a Training Statue with Magic Level + Shielding), and use the exercise wands you get as rewards: OTs hand out a lot of them. Magic level moves damage more than level.
+- **Blessings:** buy them; each death without them costs far more. Where and what to say: [blessings, step by step](../knight/guide.md#blessings-step-by-step).
+- **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](../sorcerer/guide.md#task-board-bounty-and-weekly-tasks).
+- **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
+- **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you).
+- **Spells, not runes.** A sorcerer's attacks only cost mana. Runes help only between levels 30 and 38, before the waves; after that, in these hunts, your spells already kill as fast as the monsters respawn. The cheap rotation skips Hell's Core and drinks later.
+- **More detail:** every hunting ground per band and how the model works are in the [full sorcerer guide](../sorcerer/guide.md) and [0 to 100](../sorcerer/zero_to_100.md).
+
+## Level 0–50: Newhaven and Targuna
+
+**Hunt**
+
+- **Newhaven:** rush the first levels and do its two quests before you leave (you can't go back): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) and [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
+- **Targuna:** do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) and the Reliable Ram mount (Burning Heat, level 12). With the hunting along the way they take you close to level 50 on OTs (higher rates); on Global, to about 20–25, and Targuna's hunts carry you on from there.
+- **Main: [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2)**: ~46k → ~55k → ~60k Raw XP/h (level 20 → 30 → 40). Biggest round: 31% of your HP. 86 spawns. Supplies none, loot ~53k/h. Monsters: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Access: Targuna, then Sterling's sea turtle (free). Pirates in the open; the most XP here up to 40.
+- [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2): ~37k → ~48k → ~52k Raw XP/h (level 20 → 30 → 40). Biggest round: 30% of your HP. 39 spawns. Supplies none, loot ~28k/h. Monsters: Infernoid Blob, Infernoid Hound, Infernoid Soul. Access: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (Burning Heat mission, from level 12). Targuna, portal in Emiliana's house. Weak fire monsters; they drop plenty of basic potions you will use later.
+- [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2): ~35k → ~40k → ~43k Raw XP/h (level 20 → 30 → 40). Biggest round: 19% of your HP. 57 spawns. Supplies none, loot ~46k/h. Monsters: Lizard Henchman, Lizard Magician, Lizard Swordmaster. Access: Targuna depot, on the island. The safest of the three.
+- [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2): ~51k → ~79k → ~107k Raw XP/h (level 30 → 40 → 50). Biggest round: 40% of your HP. 39 spawns. Supplies ~1k/h, loot ~6k/h. Monsters: Iron Servant Replica. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers; no level needed). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope. More XP from 40, little loot.
+
+**Gear**
+
+- **Free:** Guardian Ring and Legion Helmet (Newhaven quests), Adventurer Backpack and the Reliable Ram (Targuna).
+- **Realistic:** the best wand an NPC sells for your level: Wand of Vortex (6, energy), Wand of Dragonbreath (13, fire), Wand of Decay (19, death), Wand of Cosmic Energy (26, energy), Wand of Inferno (33, fire), Wand of Starstorm (37, energy), Wand of Voodoo (42, death); Spellbook of Enlightenment (30: magic level +1), then Spellbook of Warding (40: magic level +1, more defense); Focus Cape or Spirit Cloak (magic level +1); an elemental set from 35–40 (Magma, Glacier, Lightning or Terra Legs and Boots: +6% and +5% against one element, less against another); Platinum Amulet.
+- **Cheap:** the wand for your level, Spellbook, Heat Core, Zaoan Legs, Warrior Helmet, Fur Boots.
+- **Impact:** magic level is your damage. Each magic level adds about 2.8% spell damage at level 40 (magic level 33), so a +1 spellbook or cape is worth about one level of training.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura (level 8) at 90% HP; exura gran (20) at 70%; exura vita (30) at 40%. Health Potion at 50% when the spells are not enough.
+- **Mana:** Mana Potion at 60%.
+- **Best damage:** 2+: exevo vis hur (38: Energy Wave, every 8 s) > exevo gran flam hur (38: Great Fire Wave, every 4 s) > exevo flam hur (18: Fire Wave). From 30 to 38 add an Avalanche or Great Fireball rune after exevo flam hur: about +13% Raw XP/h at Aragonia (level 30). From 38 the two waves fill every turn and runes add nothing. 1: a strike on the element the monster is weakest to: exori flam (8), exori vis (12), exori mort (16). Waves hit a cone in front of you: let the monsters bunch up, then face them.
+- **Never auto attack alone:** always keep at least one attack spell going with your wand, even a weak infir one (exori infir vis: level 1, 6 mana, until exori flam at 8). Anything hitting along with the wand, however cheap and weak, about doubles your damage early on.
+- **Cheap supplies:** skip the runes: the waves and strikes only cost mana.
+
+**Imbuements:** skip for now; they cost more than they save at this level.
+
+**Wheel of Destiny:** opens at 51 (promoted, premium).
+
+**Move on when:** Targuna quests done, level 50, and gold for Stealth Rings. Promotion at 20 first (20k gold, King Tibianus in Thais): it also unlocks the stances.
+
+## Level 50–120: Stonerefiners
+
+**Hunt**
+
+- **Main: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~190k → ~219k → ~220k → ~240k Raw XP/h (level 50 → 70 → 100 → 120). Biggest round: none with a Stealth Ring (they can't see you); without it, one bad pull is more than your whole HP. 49 spawns. Supplies 6 Stealth Rings an hour, plus mana potions for your spells, loot ~106k/h. Monsters: Stonerefiner. Stance: Master of Flames. Access: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s. Always wear the Stealth Ring here (about 6 an hour). The Corym Vanguards on the way down can see you: carry a few health potions. Instances help a lot on new servers, where it is always full.
+- [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2): ~94k → ~124k Raw XP/h (level 50 → 70). Biggest round: 38% of your HP. 257 spawns. Supplies ~4k/h, loot ~21k/h. Monsters: Lizard Sentinel, Lizard Templar, Lizard Snakecharmer. Access: Port Hope 524 / ~2.2 min. Huge area.
+- [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2): ~107k → ~128k Raw XP/h (level 50 → 70). Biggest round: 28% of your HP. 39 spawns. Supplies ~1k/h, loot ~13k/h. Monsters: Iron Servant Replica. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers; no level needed). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope. Little loot.
+- [Killer Caiman Cave (Farmine)](https://tibiamaps.io/map#33137,31448,7:2): ~170k → ~275k Raw XP/h (level 100 → 120). Biggest round: 36% of your HP. 22 spawns. Supplies none, loot ~43k/h. Monsters: Killer Caiman. Stance: Master of Thunder. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges. From 100.
+- [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2): ~159k → ~187k Raw XP/h (level 100 → 120). Biggest round: 36% of your HP. 65 spawns. Supplies none, loot ~86k/h. Monsters: Lizard Sentinel, Lizard Templar, Cobra. Stance: Master of Flames. Access: Ankrahmun 351 / ~1.5 min. From 100.
+- [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2): ~102k → ~111k Raw XP/h (level 100 → 120). Biggest round: 40% of your HP. 45 spawns. Supplies none, loot ~473k/h. Monsters: Blood Crab. Stance: Master of Decay. Access: [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold; it also unlocks Marina's sea turtles). Liberty Bay, then a sea turtle. From 100; the best loot here.
+
+**Gear**
+
+- **Realistic:** Wand of Everblazing (65, fire) or Wand of Defiance (65, energy), then Dream Blossom Staff (80: energy, 2 slots); Spellbook of Mind Control (50: magic level +2), Spellscroll of Prophecies (70: +3) or Spellbook of Dark Mysteries (80: +3); an elemental robe (50: +8% against one element, −8% against another) or Calopteryx Cape (80: magic level +1, ice 5%); Batwing Hat (50: magic level +1), then Yalahari Mask (80: magic level +2); Oriental Shoes (80: speed +15); Butterfly Ring. Stealth Rings for Corym Mines.
+- **Cheap:** Wand of Voodoo, Spellbook of Warding, Heat Core, Zaoan Legs, Batwing Hat, elemental boots.
+- **Impact:** Spellbook of Warding to Spellbook of Dark Mysteries is magic level +2, about +3.2% spell damage at level 80 (magic level 58).
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies (sorcerers cannot drink Strong Health Potions).
+- **Mana:** best: Strong Mana Potion (50) at 70%, Great Mana Potion from 80, Superior Mana Potion from 100. Cheap: the same at 50%.
+- **Best damage:** stance Master of Flames (uteta flam) on: fire spells +4% base damage. 8+: exevo gran mas flam (60: Hell's Core, every 40 s) first. 2+: exevo vis hur > exevo gran flam hur. 1: strike on the weakest element.
+- **Cheap supplies:** skip Hell's Core (1,100 mana); waves and strikes only.
+
+**Imbuements:** from about 80–100, when the loot pays: Basic Void (3% mana leech) on the helmet and the wand, Basic Vampirism (5% life leech) on the armor.
+
+**Wheel of Destiny:** 1 point a level from 51 (hit points, mana and capacity per point). Your Wheel goes to Death Echo's upgrade, which sits in two slices: the first full slice gives stage 1 (−2 s cooldown: every 4 s), both give stage 2 (+12% base damage). A slice opens only once a slice next to it is full. Start now on the way to the first one: North-West quarter, the small slice touching the center, then the 75 slice next to it, then the middle 100 slice (stage 1 at 225 points, level 275). Hover a slice in game to check its Death Echo icon.
+
+**Move on when:** level 120: Death Echo.
+
+## Level 120–200: Death Echo
+
+**Hunt**
+
+- **Main: [Killer Caiman Cave (Farmine)](https://tibiamaps.io/map#33137,31448,7:2)**: ~275k → ~289k → ~352k Raw XP/h (level 120 → 150 → 200). Biggest round: 36% of your HP. 22 spawns. Supplies ~17k/h, loot ~69k/h. Monsters: Killer Caiman. Stance: Master of Decay. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges. The most XP for a sorcerer here.
+- [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2): ~202k → ~214k → ~233k Raw XP/h (level 120 → 150 → 200). Biggest round: 21% of your HP. 39 spawns. Supplies ~5k/h, loot ~24k/h. Monsters: Iron Servant Replica. Stance: Master of Decay. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers; no level needed). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope. The safest here, little loot.
+- [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2): ~187k → ~195k → ~214k Raw XP/h (level 120 → 150 → 200). Biggest round: 40% of your HP. 65 spawns. Supplies none, loot ~101k/h. Monsters: Lizard Sentinel, Lizard Templar, Cobra. Stance: Master of Decay. Access: Ankrahmun 351 / ~1.5 min.
+- [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2): ~156k → ~160k → ~175k Raw XP/h (level 120 → 150 → 200). Biggest round: 40% of your HP. 257 spawns. Supplies none, loot ~35k/h. Monsters: Lizard Sentinel, Lizard Templar, Lizard Snakecharmer. Stance: Master of Decay. Access: Port Hope 524 / ~2.2 min. Huge area.
+- [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2): ~111k → ~119k → ~130k Raw XP/h (level 120 → 150 → 200). Biggest round: 34% of your HP. 45 spawns. Supplies none, loot ~511k/h. Monsters: Blood Crab. Stance: Master of Decay. Access: [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold; it also unlocks Marina's sea turtles). Liberty Bay, then a sea turtle. For gold: the best loot here.
+
+**Gear**
+
+- **Realistic:** Dream Blossom Staff, then Energized Limb (180: fire, magic level +1, 2 slots) or Deepling Ceremonial Dagger (180: ice, +1); Arcane Ratbook (150: magic level +3, and Death Echo +5% critical extra damage) or Spirit Guide (180: +4, energy 6%); Royal Scale Robe (100: +2, fire 5%), Furious Frock (130: +2) or Dream Shroud (180: +3, energy 10%); Gill Gugel (150: +2, earth 6%); Gill Legs (150: +1) or Soulful Legs (180: +1, holy 8%); Pair of Nightmare Boots (140: +1, energy 6%) or Makeshift Boots (150: +1, fire 6%); Foxtail Amulet (100: physical 5%), Butterfly Ring.
+- **Cheap:** keep the 50–120 set.
+- **Impact:** every magic level from gear is about +1.1% spell damage at level 150 (magic level 85); a full set of +2 and +3 pieces adds about +10.5%.
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%. Health Potion only in emergencies.
+- **Mana:** best: Superior Mana Potion at 70%, Ultimate Mana Potion from 130 if mana runs short. Cheap: Great Mana Potion at 50%.
+- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Then exevo vis hur > exevo gran flam hur on 2+. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
+- **Second stance (175):** Sap Strength, on top of the elemental one: every monster you hit deals 10% less damage. The comfort pick; Expose Weakness (+8% elemental pierce) for more damage.
+- **Cheap supplies:** skip Hell's Core and drink mana potions at 50%; the combo and the waves only cost mana.
+
+**Imbuements:** the basic kit: Basic Void + Basic Vampirism on the 2-slot wand, Basic Void on the helmet, Basic Vampirism on the armor. Area damage splits the leech between the monsters hit.
+
+**Wheel of Destiny:** keep filling the North-West quarter toward its middle 100 slice: Death Echo stage 1 at 225 points (level 275). Bonus points bring it closer: 5 from [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) in Thais (say hi, tasks, rewards: he gives 2,500 Hunting Task Points once, enough for 5 Wheel points), 10 from [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (any vocation; it ends at level 275, 847.8k XP, slow).
+
+**Move on when:** level 200.
+
+## Level 200–300
+
+**Hunt**
+
+- **200–250:** stay in Killer Caiman Cave (above).
+- **Main: [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2)**: ~440k → ~503k Raw XP/h (level 250 → 300). Biggest round: 39% of your HP. 55 spawns. Supplies ~21k/h, loot ~185k/h. Monsters: Yielothax. Stance: Master of Thunder. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) up to mission 2 (Farmine, then the portal on top of the Raging Mage tower in southern Zao). From 250.
+- [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2): ~355k → ~582k Raw XP/h (level 250 → 300). Biggest round: 40% of your HP. 120 spawns. Supplies ~3k/h, loot ~124k/h. Monsters: Necromancer, Vile Grandmaster, Renegade Knight. Stance: Master of Flames. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope. From 250.
+- [Muggy Plains (Zao)](https://tibiamaps.io/map#33270,31165,7:2): ~328k → ~342k Raw XP/h (level 250 → 300). Biggest round: 39% of your HP. 105 spawns. Supplies ~2k/h, loot ~126k/h. Monsters: Lizard High Guard, Lizard Legionnaire, Killer Caiman. Stance: Master of Decay. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges. From 250.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~782k Raw XP/h (level 300). Biggest round: 39% of your HP. 293 spawns. Supplies ~31k/h, loot ~551k/h. Monsters: Broken Shaper, Twisted Shaper. Stance: Master of Flames. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. From 300: the next main hunt.
+
+**Gear**
+
+- **Realistic:** Wand of Destruction (200: energy, 2 slots), Lion Wand (220: ice, magic level +2), then Eldritch Wand (250: fire, +2, fire magic level +1) or Naga Wand (250: energy, +2, energy magic level +1); an elemental raiment (200: +4, +8% against one element, −8% against another), Toga Mortis (220: +4, death 6%) or Dawnfire Sherwani (270: +4, fire 10%); Gnome Helmet (200: +2, 2 slots) or Galea Mortis (220: +2, death 6%, 2 slots); Gnome Legs (200: +2, energy 7%) or Stoic Iks Faulds (250: +2, fire 6%); Alchemist's Boots (250: +1, physical 2%); Lion Spellbook (220: +4, physical 3%, ice 7%).
+- **Cheap:** the 120–200 set.
+- **Impact:** a +4 armor over a +2 one is about +1.7% spell damage at level 250 (magic level 98).
+
+**Rotation (RTC/KTC)**
+
+- **Heal:** exura gran at 90% HP; exura vita at 50%.
+- **Mana:** Superior Mana Potion at 70%; Ultimate Mana Potion when the pool outgrows it.
+- **Best damage (the Death Echo combo):** one stance per hunt; each hunt line names the best one. **Master of Decay** (uteta mort): exevo mort ora 2+ (Death Echo, a 5x5 area that hits again 1 s later for half) first. **Master of Flames** (uteta flam): exevo gran flam hur 2+ first, then exevo mort ora: the fire spell turns your next spell into fire, so the Echo hits as fire. **Master of Thunder** (uteta vis): exevo vis hur 2+, or exori vis on your target, right before each exevo mort ora: an energy Echo. Then exevo vis hur > exevo gran flam hur on 2+. 8+: exevo gran mas flam (Hell's Core) first. 1: a strike on the weakest element.
+- **From 275 (Wheel stage 1):** Death Echo every 4 s, the same rhythm as exevo gran flam hur, so under Master of Flames the two simply alternate.
+
+**Imbuements:** 2-slot helmet now: Void + Basic Epiphany (+1 magic level); wand Void + Vampirism; armor Vampirism. Rich: Intricate Void (5%), Vampirism (10%) and Epiphany (+2).
+
+**Wheel of Destiny:** Death Echo stage 1 at level 275 (225 points). Then step 2, the South-East quarter: its 50 and 75 slices, then its upper 100 slice: stage 2 at 450 points (level 500).
+
+**Move on when:** level 300.
+
+## Level 300–400
+
+**Hunt**
+
+- **Main: [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2)**: ~782k → ~823k → ~847k Raw XP/h (level 300 → 350 → 400). Biggest round: 39% of your HP. 293 spawns. Supplies ~31k/h, loot ~551k/h. Monsters: Broken Shaper, Twisted Shaper. Stance: Master of Decay. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Big area, great loot.
+- [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2): ~582k → ~749k → ~777k Raw XP/h (level 300 → 350 → 400). Biggest round: 37% of your HP. 120 spawns. Supplies ~22k/h, loot ~204k/h. Monsters: Necromancer, Vile Grandmaster, Renegade Knight. Stance: Master of Decay. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope.
+- [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2): ~503k → ~540k → ~547k Raw XP/h (level 300 → 350 → 400). Biggest round: 33% of your HP. 55 spawns. Supplies ~14k/h, loot ~212k/h. Monsters: Yielothax. Stance: Master of Flames. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) up to mission 2 (Farmine, then the portal on top of the Raging Mage tower in southern Zao).
+- [Horestis Tomb (Ankrahmun, -4 to -5)](https://tibiamaps.io/map#33062,32731,11:2): ~427k → ~475k Raw XP/h (level 350 → 400). Biggest round: 36% of your HP. 108 spawns. Supplies ~25k/h, loot ~448k/h. Monsters: Sandstone Scorpion, Elder Mummy, Grave Guard. Stance: Master of Thunder. Access: Ankrahmun 170 / ~40 s. From 350; great loot.
+
+**Gear**
+
+- **Realistic:** Falcon Wand (300: energy, magic level +3, fire 8%) or Inferniarch Wand (300: +3, fire magic level +1); Eldritch Folio (300: +4, death magic level +1: a stronger natural Death Echo) or Stag Spellbook (350: +5); Arcane Dragon Robe (300: +3, energy magic level +1, ice 12%); Falcon Circlet (300: +2, fire 9%, 2 slots) or Stag Helmet (350: +2, fire magic level +2); Dawnfire Pantaloons (300: +2, physical 3%); Norcferatu Fangstompers (270: +1, death 3%).
+- **Cheap:** the 200–300 set.
+- **Impact:** Lion Spellbook to Stag Spellbook is magic level +1, about +0.8% at level 350; Powerful Epiphany (+4) gives about +3.2%, so spend on imbuements first.
+
+**Rotation (RTC/KTC):** as 200–300; exura max vita (300: Restoration) at 40% HP.
+
+**Imbuements:** Intricate set; Powerful Void (8%), Vampirism (25%) and Epiphany (+4) when they pay.
+
+**Wheel of Destiny:** step 2: the South-East slices toward Death Echo stage 2 (level 500), gems in the sockets you pass.
+
+**Move on when:** level 400.
+
+## Level 400–600
+
+**Hunt**
+
+- **Main: [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2)**: ~847k → ~1.04M → ~1.14M Raw XP/h (level 400 → 500 → 600). Biggest round: 30% of your HP. 293 spawns. Supplies ~34k/h, loot ~597k/h. Monsters: Broken Shaper, Twisted Shaper. Stance: Master of Flames. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~1.09M → ~1.12M Raw XP/h (level 500 → 600). Biggest round: 38% of your HP. 267 spawns. Supplies ~27k/h, loot ~305k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Stance: Master of Decay. Access: Carlin 77 / ~19 s. From 500; no quest, close to the depot.
+- [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2): ~855k → ~891k Raw XP/h (level 500 → 600). Biggest round: 34% of your HP. 60 spawns. Supplies ~28k/h, loot ~580k/h. Monsters: Broken Shaper, Shaper Matriarch, Twisted Shaper. Stance: Master of Flames. Access: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope. From 500; great loot.
+- [Muggy Plains (Zao)](https://tibiamaps.io/map#33270,31165,7:2): ~593k → ~680k → ~701k Raw XP/h (level 400 → 500 → 600). Biggest round: 36% of your HP. 105 spawns. Supplies ~18k/h, loot ~227k/h. Monsters: Lizard High Guard, Lizard Legionnaire, Killer Caiman. Stance: Master of Thunder. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges.
+
+**Gear**
+
+- **Realistic:** Soultainter (400: death, magic level +4, death 12%) or Crypt Bile (450: +4); Arcanomancer Folio (400: +5, fire and energy magic level +1); Soulmantle (400: +4, physical 4%, 2 slots); Arcanomancer Regalia (400: +3, physical 3%, earth 7%); Soulshanks (400: +3, death 10%); Sanguine Boots (500: +2, death magic level +1, physical 2%, ice 8%). Guardian gems in the Wheel (resistances).
+- **Cheap:** the 300–400 set.
+- **Impact:** the numbers here assume the 200 band's armor, so every magic level and protection on top is extra.
+
+**Rotation (RTC/KTC):** as 300–400.
+
+**Imbuements:** the Powerful set: Powerful Void, Vampirism and Epiphany.
+
+**Wheel of Destiny:** Death Echo stage 2 at level 500 (450 points: step 2 done). Then Lord of Destruction, the South-West quarter's revelation: it strengthens your stance (stage 1: Master of Flames +2% fire base power, Master of Thunder +2% energy critical chance, Master of Decay +15% death critical extra damage). It only boosts the stance's own spells, so an Echo turned into fire or energy gets nothing from it; Master of Decay hunts gain the most. Stage 1: 125 points in that quarter through its Revelation Mastery slice on the new Wheel, 575 in all (level 625); old Wheel 250 (level 750).
+
+**Move on when:** level 600.
+
+## Level 600–800
+
+**Hunt**
+
+- **Main: [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2)**: ~1.14M → ~1.23M Raw XP/h (level 600 → 800). Biggest round: 30% of your HP. 293 spawns. Supplies ~20k/h, loot ~801k/h. Monsters: Broken Shaper, Twisted Shaper. Stance: Master of Decay. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- [Glooth Bandit Hideouts](https://tibiamaps.io/map#33659,31958,12:2): ~1.04M → ~1.26M Raw XP/h (level 600 → 800). Biggest round: 37% of your HP. 98 spawns. Supplies ~46k/h, loot ~366k/h. Monsters: Glooth Bandit, Glooth Brigand. Stance: Master of Flames. Access: Rathleton 104 / ~25 s.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~1.12M → ~1.17M Raw XP/h (level 600 → 800). Biggest round: 32% of your HP. 267 spawns. Supplies ~24k/h, loot ~314k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Stance: Master of Decay. Access: Carlin 77 / ~19 s.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~883k → ~995k Raw XP/h (level 600 → 800). Biggest round: 35% of your HP. 318 spawns. Supplies ~16k/h, loot ~428k/h. Monsters: Iks Chuka, Iks Aucar, Iks Pututu. Stance: Master of Thunder. Access: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (only the City of Gold mission: no level needed, 5 Nails and a key you assemble). Port Hope 232 / ~1.0 min. Huge area.
+
+**Gear:** Sanguine Coil (600: fire, magic level +4, fire and energy magic level +1) and the 400–600 set, with Forge tiers (each tier adds onslaught, ruse or momentum).
+
+**Rotation (RTC/KTC):** as 300–400.
+
+**Imbuements:** the Powerful set.
+
+**Wheel of Destiny:** Lord of Destruction stage 1 at level 625 (old Wheel 750); gems.
+
+**Move on when:** level 800.
+
+## Level 800–1000
+
+**Hunt** (model numbers at 800; the model ends there)
+
+- **Main: [Glooth Bandit Hideouts](https://tibiamaps.io/map#33659,31958,12:2)**: ~1.26M Raw XP/h (level 800). Biggest round: 38% of your HP. 98 spawns. Supplies ~38k/h, loot ~442k/h. Monsters: Glooth Bandit, Glooth Brigand. Stance: Master of Flames. Access: Rathleton 104 / ~25 s.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~1.23M Raw XP/h (level 800). Biggest round: 31% of your HP. 293 spawns. Supplies ~15k/h, loot ~868k/h. Monsters: Broken Shaper, Twisted Shaper. Stance: Master of Decay. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- [Misguided Camp](https://tibiamaps.io/map#32509,32356,8:2): ~1.17M Raw XP/h (level 800). Biggest round: 39% of your HP. 146 spawns. Supplies ~19k/h, loot ~214k/h. Monsters: Misguided Bully, Misguided Thief. Stance: Master of Decay. Access: Thais, through the water vortex under the Outlaw Camp.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~1.17M Raw XP/h (level 800). Biggest round: 24% of your HP. 267 spawns. Supplies ~18k/h, loot ~326k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Stance: Master of Decay. Access: Carlin 77 / ~19 s.
+- **Not modelled:** the end-game areas of the [Rotten Blood Quest](https://tibia.fandom.com/wiki/Rotten_Blood_Quest) and the [Soul War Quest](https://tibia.fandom.com/wiki/Soul_War_Quest). Their hits are far over 40% of the modelled sorcerer's health, so they need better gear, Forge tiers, Magic Shield and defensive Wheel picks first.
+
+**Gear:** Moonsilver Nimbus Hat (800: magic level +4, physical 3%, ice 8%) on top of the 600–800 set. **Rotation, imbuements:** as 600–800.
+
+**Wheel of Destiny:** Lord of Destruction stage 2 (Flames +3%, Thunder +3%, Decay +22.5%): 375 points in its quarter on the new Wheel, 825 in all (level 875); old Wheel 500 (level 1,000). Bonus points bring these levels down; the new cap is 160: Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.
