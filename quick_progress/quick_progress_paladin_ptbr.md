@@ -74,7 +74,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) e Basic Vampirism (5% de life leech) no arco, Basic Void no capacete, Basic Vampirism na armadura. Com Stealth Ring você não toma dano, então os Voids vêm primeiro.
 
-**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Coloque primeiro nos upgrades dos Barrages. O upgrade de cada Barrage fica em duas fatias: a primeira fatia cheia dá o estágio 1, as duas dão o estágio 2. Ethereal Barrage: +10% de life leech, depois +10% de chance de crítico. Divine Barrage: +8% de dano base, depois +12%. Comece pela primeira fatia do Ethereal Barrage (o life leech é a escolha confortável), depois a do Divine Barrage.
+**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Coloque primeiro nos upgrades dos Barrages. O upgrade de cada Barrage fica em duas fatias: a primeira fatia cheia dá o estágio 1, as duas dão o estágio 2, e uma fatia só abre quando uma fatia vizinha está cheia. Ethereal Barrage: +10% de life leech, depois +10% de chance de crítico. Divine Barrage: +8% de dano base, depois +12%. A ordem, com os levels sem pontos bônus: (1) quarto Sudoeste (o do Divine Empowerment), a fatia pequena encostada no centro: Ethereal Barrage estágio 1 com 50 pontos, level 100. (2) quarto Sudeste (o do Avatar of Light): as fatias de 50 e 75, depois a de 100 do meio: Divine Barrage estágio 1 com 275 pontos, level 325. (3) quarto Noroeste (o do Gift of Life): as fatias de 50 e 75, depois a de 100 de baixo: Divine Barrage estágio 2 com 500 pontos, level 550. (4) quarto Nordeste (o do Divine Grenade): anel por anel até a fatia de 200 do canto: Ethereal Barrage estágio 2 com 1.075 pontos, com os estágios do Divine Grenade no caminho. Passe o mouse na fatia no jogo pra conferir o ícone do Barrage.
 
 **Avance quando:** level 120–150, gold pro Rift Bow e pras Diamond Arrows (a partir do 150), e a missão 2 da [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) feita (Global) pros Yielothax.
 
@@ -104,7 +104,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o kit básico: Basic Void + Basic Vampirism no arco, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) no terceiro slot do arco; Basic Precision (+1 de distance, uns +1,6%) num capacete de 2 slots.
 
-**Wheel of Destiny:** os dois Barrages no estágio 1 primeiro (acima), depois sua primeira revelation. Wheel nova (Winter Update 2026; Global e RubinOT): a fatia Revelation Mastery de cada quarto dá 125 de progresso, então o estágio 1 vem com 125 pontos num quarto, no level 175; no 170 com 5 pontos extras do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel). A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Wheel antiga: estágio 1 no 300 (250 pontos). Escolha Divine Grenade (uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) pra pulls grandes, ou Divine Empowerment (um campo 3x3 debaixo de você por 5 s: +8% de dano enquanto você fica nele; a cada 32 s) se você faz box parado.
+**Wheel of Destiny:** passo 2 da ordem dos Barrages (faixa 50–120): as fatias do Sudeste rumo ao Divine Barrage estágio 1 (level 325). Pontos bônus adiantam todos os passos: 5 do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel), 10 da [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (qualquer vocação; termina no level 275, 847,8k de XP, chatinha). Nessa ordem as revelations vêm depois. Se quiser uma cedo: na Wheel nova (Winter Update 2026; Global e RubinOT) 125 pontos num quarto, passando pela fatia Revelation Mastery dele, dão o estágio 1 (level 175); a Wheel antiga pede 250 (level 300). Divine Grenade (Nordeste: uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) combina com pull grande; Divine Empowerment (Sudoeste: um campo 3x3 debaixo de você por 5 s, +8% de dano enquanto você fica nele; a cada 32 s) combina com box parado. Qualquer uma empurra os passos dos Barrages uns 125 levels pra frente.
 
 **Avance quando:** level 200 e as Diamond Arrows pagas pelo loot; Forbidden Temple (Carlin) é a próxima hunt principal.
 
@@ -132,7 +132,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** capacete de 2 slots agora: Void + Basic Precision; arco Void + Vampirism + Strike; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Precision (+2).
 
-**Wheel of Destiny:** a segunda fatia de cada Barrage primeiro (estágio 2: Ethereal Barrage +10% de chance de crítico, Divine Barrage +12% de dano base), depois pontos rumo ao estágio 2 da sua revelation (375 no quarto, level 425): Divine Grenade +16% de dano e a cada 20 s, Divine Empowerment +10% e a cada 28 s. Wheel antiga: estágio 1 no 300.
+**Wheel of Destiny:** termine o passo 2 (Divine Barrage estágio 1 no level 325), depois o passo 3 no quarto Noroeste. Os números de Raw XP/h contam o Divine Grenade a partir do 300 e deixam os upgrades dos Barrages de fora, então nessa ordem os primeiros levels rendem um pouco menos e os seguintes um pouco mais que o listado.
 
 **Avance quando:** level 300.
 
@@ -155,7 +155,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** set Intricate; Powerful Void (8%) e Vampirism (25%) quando pagar.
 
-**Wheel of Destiny:** pontos rumo ao estágio 2 (level 425 na Wheel nova), gemas nos encaixes pelo caminho. Wheel antiga: estágio 1 no 300.
+**Wheel of Destiny:** passo 3: as fatias do Noroeste rumo ao Divine Barrage estágio 2 (level 550), gemas nos encaixes pelo caminho.
 
 **Avance quando:** level 400; Grimvale libera.
 
@@ -178,7 +178,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o set Powerful: Powerful Void, Vampirism, Strike e Precision.
 
-**Wheel of Destiny:** estágio 2 no level 425 na Wheel nova (375 pontos no quarto mais os 125 da Revelation Mastery), 550 na antiga (500 pontos). Depois o estágio 1 da outra revelation (125 pontos no quarto dela).
+**Wheel of Destiny:** Divine Barrage estágio 2 no level 550 (500 pontos: passo 3 feito). Depois o passo 4, o quarto Nordeste: Divine Grenade estágio 1 vem com 625 pontos (level 675) na Wheel nova, 750 (level 800) na antiga.
 
 **Avance quando:** level 600.
 
@@ -197,7 +197,7 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Imbuements:** o set Powerful.
 
-**Wheel of Destiny:** gemas, depois pontos rumo ao estágio 3.
+**Wheel of Destiny:** passo 4 no quarto Nordeste: Divine Grenade estágio 1 no level 675 (Wheel antiga 800); gemas.
 
 **Avance quando:** level 800.
 
@@ -213,4 +213,4 @@ Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o 
 
 **Gear, rotação, imbuements:** igual ao 600–800.
 
-**Wheel of Destiny:** estágio 3 (Divine Grenade a cada 14 s, Divine Empowerment +12% a cada 24 s): 875 pontos no quarto na Wheel nova (level 925), 1.000 na antiga (level 1.050). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.
+**Wheel of Destiny:** ainda o passo 4: Divine Grenade estágio 2 (a cada 20 s) com 875 pontos (level 925; Wheel antiga 1.000 pontos, level 1.050), depois a fatia de 200 do canto: Ethereal Barrage estágio 2 com 1.075 pontos (level 1.125). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50. Com os 160, o Ethereal Barrage estágio 2 vem no level 965.
