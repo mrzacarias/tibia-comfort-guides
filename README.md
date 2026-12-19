@@ -4,7 +4,7 @@ Solo hunting guides for Tibia, one per vocation, sorted by how comfortable each 
 
 | Vocation | Guide | Em português | Status |
 |---|---|---|---|
-| Knight by level band, 0 to 1000 (start here) | [knight/level_bands.md](knight/level_bands.md) | [knight/level_bands_ptbr.md](knight/level_bands_ptbr.md) | The short version for Global and OT servers: per band the best hunts by Raw XP/h, gear, healing and attack rotation (best and cheap, RTC/KTC style), imbuements, Wheel of Destiny and when to move on; estimates |
+| Knight by level band, 0 to 1000 (start here) | [quick_progress/quick_progress_knight_en.md](quick_progress/quick_progress_knight_en.md) | [quick_progress/quick_progress_knight_ptbr.md](quick_progress/quick_progress_knight_ptbr.md) | The short version for Global and OT servers: per band the best hunts by Raw XP/h, gear, healing and attack rotation (best and cheap, RTC/KTC style), imbuements, Wheel of Destiny and when to move on; estimates |
 | Knight | [knight/guide.md](knight/guide.md) | [knight/guide_ptbr.md](knight/guide_ptbr.md) | Estimates, a few hunting grounds tested |
 | Sorcerer | [sorcerer/guide.md](sorcerer/guide.md) | [sorcerer/guide_ptbr.md](sorcerer/guide_ptbr.md) | Untested estimates |
 | Paladin | [paladin/guide.md](paladin/guide.md) | [paladin/guide_ptbr.md](paladin/guide_ptbr.md) | Untested estimates |

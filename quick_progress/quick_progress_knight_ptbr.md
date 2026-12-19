@@ -1,6 +1,6 @@
 # Elite Knight por faixa de level, 0 a 1000
 
-Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o que vestir, como montar cura e ataque, imbuements, Wheel of Destiny e quando avançar. Pra Global e servidores Open Tibia. [In English](level_bands.md).
+Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o que vestir, como montar cura e ataque, imbuements, Wheel of Destiny e quando avançar. Pra Global e servidores Open Tibia. [In English](quick_progress_knight_en.md).
 
 ## Antes de começar
 
@@ -9,12 +9,12 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 - **Acesso:** a linha "Acesso" diz a quest que um char de Global precisa. A maioria dos OTs já libera essas áreas.
 - **Premium e promotion:** promotion no level 20 (20k de gold): perde menos ao morrer, regenera mais rápido, magias de promotion e, a partir do 51, a Wheel of Destiny.
 - **Treine skill offline sempre que deslogar** (Training Statue, Sword Fighting + Shielding), e use as exercise weapons que você ganha de recompensa: OTs dão muitas. No início, skill mexe mais no dano que level.
-- **Blessings:** compre; cada morte sem elas custa muito mais. Onde e o que falar: [blessings, passo a passo](guide_ptbr.md#blessings-passo-a-passo).
-- **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
+- **Blessings:** compre; cada morte sem elas custa muito mais. Onde e o que falar: [blessings, passo a passo](../knight/guide_ptbr.md#blessings-passo-a-passo).
+- **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](../knight/guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
 - **Charms:** libere conforme os charm points chegam; o que cada um faz na [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (os helpers dos clients):** toda rotação abaixo está como cura por % de vida, pots por % de vida ou mana, e ataques em ordem de prioridade com o mínimo de monstros ("2+" = dois ou mais em volta). Wheel e RTC de knight em vídeo: [Pacifista Tibiano](https://www.youtube.com/watch?v=tgddRwgvpJQ).
 - **Toda rotação tem uma versão barata.** A melhor mata mais rápido; a barata gasta bem menos pot, o que pesa mais antes do level 150, enquanto o loot ainda é pequeno.
-- **Mais detalhe:** rotas, todas as hunts por faixa e como o modelo funciona estão no [guia completo de knight](guide_ptbr.md), [box hunting no 90+](box_hunting_90_ptbr.md) e [o jogo longo](progression_ptbr.md).
+- **Mais detalhe:** rotas, todas as hunts por faixa e como o modelo funciona estão no [guia completo de knight](../knight/guide_ptbr.md), [box hunting no 90+](../knight/box_hunting_90_ptbr.md) e [o jogo longo](../knight/progression_ptbr.md).
 
 ## Level 0–50: Newhaven e Targuna
 
@@ -99,7 +99,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** sempre o kit básico: Basic Void na arma e no capacete (6% de mana leech), Basic Vampirism na armadura (5% de life leech). Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) num segundo slot da arma, uns +1% de dano; Basic Slash (+1 sword) dá uns +0,9%.
 
-**Wheel of Destiny:** Combat Mastery I por volta do 170 na Wheel nova (Winter Update; Global e RubinOT): todo ponto no quarto dele, mais 5 pontos extras dos 2.500 task points que um NPC em Thais te dá. A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Servidores ainda na Wheel antiga: Combat Mastery no 300 (250 pontos no quarto). O que faz: +1% de dano a cada 12% de vida que o alvo perdeu, dobrado com duas mãos; menos dano recebido com pouca vida, dobrado com escudo.
+**Wheel of Destiny:** todo ponto no quarto do Combat Mastery. Wheel nova (Winter Update 2026; Global e RubinOT): a fatia Revelation Mastery do quarto dá 125 de progresso, então o Combat Mastery I vem com 125 pontos, no level 175; no 170 com 5 pontos extras do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel). A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Wheel antiga: Combat Mastery no 300 (250 pontos). O que faz: +1% de dano a cada 12% de vida que o alvo perdeu, dobrado com duas mãos; menos dano recebido com pouca vida, dobrado com escudo.
 
 **Avance quando:** level 200 e Supreme Health Potion cabendo no bolso; Forbidden Temple (Carlin) é a próxima hunt principal.
 
@@ -126,7 +126,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** kit básico; a Cobra Sword tem 2 slots: Basic Void + Basic Vampirism nela, Basic Void no capacete, e o slot da armadura pra proteção do elemento principal da hunt. Com grana: Intricate Void (5%) e Intricate Strike (uns +2% de dano).
 
-**Wheel of Destiny:** augment do Fierce Berserk (exori gran −30 de mana), depois vida. Wheel antiga: ainda o quarto do Combat Mastery até o 300.
+**Wheel of Destiny:** augment do Fierce Berserk (exori gran −30 de mana), depois pontos rumo ao Combat Mastery II (375 no quarto, level 425). Wheel antiga: ainda o quarto do Combat Mastery até o 300.
 
 **Avance quando:** level 300.
 
@@ -154,7 +154,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** peças de 2 slots agora: arma Void + Vampirism, capacete Void + Basic Slash, armadura Vampirism + proteção. Com grana: Intricate Void (5%) e Vampirism (10%), Powerful Strike (uns +4,5% de dano) no lugar do Vampirism da arma quando a armadura já der leech.
 
-**Wheel of Destiny:** pontos rumo ao segundo estágio do Combat Mastery, gemas nos encaixes pelo caminho. Wheel antiga: Combat Mastery I no 300, augment do Fierce Berserk por volta do 350.
+**Wheel of Destiny:** pontos rumo ao Combat Mastery II (level 425 na Wheel nova), gemas nos encaixes pelo caminho. Wheel antiga: Combat Mastery I no 300, augment do Fierce Berserk por volta do 350.
 
 **Avance quando:** level 400; Asura Palace e Deeplings Library liberam.
 
@@ -177,7 +177,7 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Imbuements:** Powerful Void (8%) e Powerful Vampirism (25%) quando pagar; Powerful Strike na arma; proteção do elemento da hunt na armadura.
 
-**Wheel of Destiny:** Combat Mastery II (+1% a cada 10% em vez de 12%): 550 na Wheel antiga (500 pontos no quarto), antes na nova. Gemas nos encaixes pelo caminho.
+**Wheel of Destiny:** Combat Mastery II (+1% a cada 10% em vez de 12%): level 425 na Wheel nova (375 pontos no quarto mais os 125 da Revelation Mastery), 550 na antiga (500 pontos). Gemas nos encaixes pelo caminho.
 
 **Avance quando:** level 600.
 
@@ -212,4 +212,4 @@ Versão curta dos guias de knight, um bloco por faixa de level: onde caçar, o q
 
 **Gear, rotação, imbuements:** igual ao 600–800.
 
-**Wheel of Destiny:** Combat Mastery III pede o quarto inteiro: na Wheel antiga 1.000 pontos (level 1.050, ou 1.000 com os 50 Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore)), antes na nova.
+**Wheel of Destiny:** Combat Mastery III: 875 pontos no quarto na Wheel nova (level 925), 1.000 na antiga (level 1.050). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.

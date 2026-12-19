@@ -1,6 +1,6 @@
 # Elite Knight by level band, 0 to 1000
 
-Short version of the knight guides, one block per level band: where to hunt, what to wear, how to set up healing and attacks, imbuements, Wheel of Destiny and when to move on. For Global and Open Tibia servers. [Em português](level_bands_ptbr.md).
+Short version of the knight guides, one block per level band: where to hunt, what to wear, how to set up healing and attacks, imbuements, Wheel of Destiny and when to move on. For Global and Open Tibia servers. [Em português](quick_progress_knight_ptbr.md).
 
 ## Before you start
 
@@ -9,12 +9,12 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 - **Access:** the "Access" line names the quest a Global character needs. Most OTs open these areas already.
 - **Premium and promotion:** promotion at level 20 (20k gold): less loss on death, faster regeneration, promotion spells and, from 51, the Wheel of Destiny.
 - **Train skills offline every time you log out** (Training Statue, Sword Fighting + Shielding), and use the exercise weapons you get as rewards: OTs hand out a lot of them. Skill moves damage more than level early on.
-- **Blessings:** buy them; each death without them costs far more. Where and what to say: [blessings, step by step](guide.md#blessings-step-by-step).
-- **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](guide.md#task-board-bounty-and-weekly-tasks).
+- **Blessings:** buy them; each death without them costs far more. Where and what to say: [blessings, step by step](../knight/guide.md#blessings-step-by-step).
+- **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](../knight/guide.md#task-board-bounty-and-weekly-tasks).
 - **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you). Wheel and RTC walkthrough for knights (Portuguese video): [Pacifista Tibiano](https://www.youtube.com/watch?v=tgddRwgvpJQ).
 - **Every rotation has a cheap version.** The best one kills fastest; the cheap one spends far fewer potions, which matters most before level 150, while the loot is still small.
-- **More detail:** routes, every hunting ground per band and how the model works are in the [full knight guide](guide.md), [box hunting at 90+](box_hunting_90.md) and [the long game](progression.md).
+- **More detail:** routes, every hunting ground per band and how the model works are in the [full knight guide](../knight/guide.md), [box hunting at 90+](../knight/box_hunting_90.md) and [the long game](../knight/progression.md).
 
 ## Level 0–50: Newhaven and Targuna
 
@@ -99,7 +99,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** always the basic kit: Basic Void on weapon and helmet (6% mana leech), Basic Vampirism on the armor (5% life leech). Area damage splits the leech between the monsters hit. With money to spare: Basic Strike (critical) on a second weapon slot, about +1% damage; Basic Slash (+1 sword) is about +0.9%.
 
-**Wheel of Destiny:** Combat Mastery I at about 170 on the new Wheel (Winter Update; Global and RubinOT): every point in its quarter, plus 5 extra points from the 2,500 task points an NPC in Thais gives you. [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) gives 10 more points to any vocation (it ends at level 275, 847.8k XP, slow). Servers still on the old Wheel: Combat Mastery at 300 (250 points in its quarter). What it does: +1% damage per 12% of the target's missing health, doubled two-handed; less damage taken at low health, doubled with a shield.
+**Wheel of Destiny:** every point in Combat Mastery's quarter. New Wheel (Winter Update 2026; Global and RubinOT): the quarter's Revelation Mastery slice adds 125 progress, so Combat Mastery I comes with 125 points, at level 175; at 170 with 5 extra points from [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) in Thais (say hi, tasks, rewards: he gives 2,500 Hunting Task Points once, enough for 5 Wheel points). [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) gives 10 more points to any vocation (it ends at level 275, 847.8k XP, slow). Old Wheel: Combat Mastery at 300 (250 points). What it does: +1% damage per 12% of the target's missing health, doubled two-handed; less damage taken at low health, doubled with a shield.
 
 **Move on when:** level 200 and Supreme Health Potions affordable; Forbidden Temple (Carlin) is the next main hunt.
 
@@ -126,7 +126,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** basic kit; Cobra Sword has 2 slots: Basic Void + Basic Vampirism on it, Basic Void on the helmet, and the armor slot for a protection of the hunt's main element. Rich: Intricate Void (5%) and Intricate Strike (about +2% damage).
 
-**Wheel of Destiny:** Fierce Berserk's augment (exori gran −30 mana), then hit points. Old Wheel: still Combat Mastery's quarter until 300.
+**Wheel of Destiny:** Fierce Berserk's augment (exori gran −30 mana), then points toward Combat Mastery II (375 in its quarter, level 425). Old Wheel: still Combat Mastery's quarter until 300.
 
 **Move on when:** level 300.
 
@@ -154,7 +154,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** 2-slot pieces now: weapon Void + Vampirism, helmet Void + Basic Slash, armor Vampirism + a protection. Rich: Intricate Void (5%) and Vampirism (10%), Powerful Strike (about +4.5% damage) in place of the weapon's Vampirism once the armor leeches.
 
-**Wheel of Destiny:** points toward Combat Mastery's second stage, gems in the sockets you pass. Old Wheel: Combat Mastery I at 300, Fierce Berserk's augment around 350.
+**Wheel of Destiny:** points toward Combat Mastery II (level 425 on the new Wheel), gems in the sockets you pass. Old Wheel: Combat Mastery I at 300, Fierce Berserk's augment around 350.
 
 **Move on when:** level 400; Asura Palace and the Deeplings Library open up.
 
@@ -177,7 +177,7 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Imbuements:** Powerful Void (8%) and Powerful Vampirism (25%) when they pay; Powerful Strike on the weapon; protections of the hunt's element on the armor.
 
-**Wheel of Destiny:** Combat Mastery II (+1% per 10% instead of 12%): 550 on the old Wheel (500 points in its quarter), earlier on the new one. Gems in the sockets you pass.
+**Wheel of Destiny:** Combat Mastery II (+1% per 10% instead of 12%): level 425 on the new Wheel (375 points in its quarter plus Revelation Mastery's 125), 550 on the old one (500 points). Gems in the sockets you pass.
 
 **Move on when:** level 600.
 
@@ -212,4 +212,4 @@ Short version of the knight guides, one block per level band: where to hunt, wha
 
 **Gear, rotation, imbuements:** as 600–800.
 
-**Wheel of Destiny:** Combat Mastery III needs its whole quarter: on the old Wheel 1,000 points (level 1,050, or 1,000 with all 50 Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore)), earlier on the new one.
+**Wheel of Destiny:** Combat Mastery III: 875 points in its quarter on the new Wheel (level 925), 1,000 on the old one (level 1,050). Bonus points bring these levels down; the new cap is 160: Promotion Scrolls from [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.
