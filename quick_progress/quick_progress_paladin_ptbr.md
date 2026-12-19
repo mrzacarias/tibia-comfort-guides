@@ -1,0 +1,215 @@
+# Royal Paladin por faixa de level, 0 a 1000
+
+Versão curta dos guias de paladin, um bloco por faixa de level: onde caçar, o que vestir, como montar cura e ataque, imbuements, Wheel of Destiny e quando avançar. Só arco. Pra Global e servidores Open Tibia. [In English](quick_progress_paladin_en.md).
+
+## Antes de começar
+
+- **Os números são de um modelo, e cada servidor é diferente.** Raw XP/h vem de um modelo baseado no Canary, com um paladin típico de gear modesto: arco, Burst Arrows abaixo do 150 e Diamond Arrows a partir do 150, os Barrages, meio box encostado na parede; sem bônus de stamina, boost, prey ou evento. Rate de XP, loot, profit e preço de market mudam muito de servidor pra servidor. Lutas de paladin testadas foram 1,9 a 2,4x mais rápidas que o modelo nos levels 220–300, então use os números como ranking, não como promessa.
+- **Regra de segurança:** toda hunt listada tem o pior round (o pull do percentil 90) dentro de uns 40% da sua vida. Puxe no máximo o que cabe num meio box encostado na parede (uns 4 monstros do seu lado), ou kite. Saia quando a vida cair pra metade.
+- **Acesso:** a linha "Acesso" diz a quest que um char de Global precisa. A maioria dos OTs já libera essas áreas.
+- **Premium e promotion:** promotion no level 20 (20k de gold): perde menos ao morrer, regenera mais rápido, magias de promotion e, a partir do 51, a Wheel of Destiny.
+- **Treine skill offline sempre que deslogar** (Training Statue, Distance Fighting + Shielding), e use os exercise bows que você ganha de recompensa: OTs dão muitos. No início, skill mexe mais no dano que level.
+- **Flechas:** Diamond Arrows (level 150, 130 de gold no NPC, acertam os 21 sqm em volta do alvo) são as melhores; Burst Arrows (conjuradas: exevo con flam, level 25, 8 por 290 de mana e 3 soul points; 3x3 em volta do alvo) são a versão de graça. Você atira uma a cada 2 segundos, então leve bastante.
+- **Blessings:** compre; cada morte sem elas custa muito mais. Onde e o que falar: [blessings, passo a passo](../knight/guide_ptbr.md#blessings-passo-a-passo).
+- **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](../paladin/guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
+- **Charms:** libere conforme os charm points chegam; o que cada um faz na [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
+- **RTC / KTC (os helpers dos clients):** toda rotação abaixo está como cura por % de vida, pots por % de vida ou mana, e ataques em ordem de prioridade com o mínimo de monstros ("2+" = dois ou mais em volta).
+- **Toda rotação tem uma versão barata.** A melhor mata mais rápido; a barata gasta bem menos, o que pesa mais antes do level 150, enquanto o loot ainda é pequeno, e com Diamond Arrows, que custam mais do que muita hunt dá de loot.
+- **Mais detalhe:** todas as hunts por faixa e como o modelo funciona estão no [guia completo de paladin](../paladin/guide_ptbr.md) e no [0 a 100](../paladin/zero_to_100_ptbr.md).
+
+## Level 0–50: Newhaven e Targuna
+
+**Hunt**
+
+- **Newhaven:** pegue os primeiros levels rápido e faça as duas quests antes de sair (não dá pra voltar): [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (Guardian Ring) e [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest).
+- **Targuna:** faça as três missões da [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest): Adventurer Backpack (A long lost treasure, level 10) e a montaria Reliable Ram (Burning Heat, level 12). Com a hunt no caminho, elas te deixam perto do level 50 em OT (rate maior); no Global, lá pelo 20–25, e as hunts de Targuna te levam daí pra frente.
+- **Principal: [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2)**: ~50k → ~57k → ~58k Raw XP/h (level 20 → 30 → 40). Pior round: 28% da sua vida. 86 spawns. Supplies nenhum, loot ~59k/h. Monstros: Pirate Navigator, Pirate Gunner, Pirate Quartermaster. Acesso: Targuna, depois a tartaruga do Sterling (grátis). Piratas em área aberta: fácil de kitar.
+- [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2): ~41k → ~48k → ~50k Raw XP/h (level 20 → 30 → 40). Pior round: 29% da sua vida. 39 spawns. Supplies nenhum, loot ~30k/h. Monstros: Infernoid Blob, Infernoid Hound, Infernoid Soul. Acesso: [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal na casa da Emiliana. Monstros de fogo fracos; dropam bastante pot básica que você vai usar depois.
+- [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2): ~38k → ~43k Raw XP/h (level 20 → 30). Pior round: 18% da sua vida. 57 spawns. Supplies nenhum, loot ~49k/h. Monstros: Lizard Henchman, Lizard Magician, Lizard Swordmaster. Acesso: Targuna depot, on the island. A mais segura das três.
+- [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2): ~75k → ~80k → ~109k Raw XP/h (level 30 → 40 → 50). Pior round: 34% da sua vida. 39 spawns. Supplies nenhum, loot ~9k/h. Monstros: Iron Servant Replica. Acesso: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope. Bem mais XP, pouco loot.
+
+**Gear**
+
+- **De graça:** Guardian Ring e Legion Helmet (quests de Newhaven), Adventurer Backpack e o Reliable Ram (Targuna).
+- **Realista:** Bow (400 de gold no NPC) ou Elvish Bow (chance de acerto +3, 3 slots de imbue; 2–6,5k), Paladin Armor (distance +2; 15–20k), Zaoan Legs, Royal Helmet, Boots of Haste, Platinum Amulet.
+- **Barato:** Bow, Crown Armor, Zaoan Legs, Warrior Helmet, Fur Boots.
+- **Impacto:** skill é o que mais pesa aqui. O distance +2 da Paladin Armor dá uns +3,0% de dano no auto attack no level 40 (distance 57, Burst Arrows); as outras peças só reduzem quanta pot você gasta.
+
+**Rotação (RTC/KTC)**
+
+- **Cura:** exura (level 8) com 90% de vida; exura gran (20) com 70%. Health Potion com 50%.
+- **Mana:** Mana Potion com 40%, só se sobrar pot do loot.
+- **Munição:** Arrows, depois Burst Arrows a partir do 25 (exevo con flam: 8 flechas por 290 de mana e 3 soul points; acertam o 3x3 em volta do alvo). Conjure com a mana sobrando entre os pulls.
+- **Melhor dano:** Sharpshooter (utori con, 20: +32% de distance fighting) ligado; exori con (23) 1+; as flechas fazem a área.
+- **Supplies baratos:** o mesmo; já quase não custa nada. Divine Defiance (utori hur: 12% de dodge contra monstros que não estão do seu lado) no lugar do Sharpshooter quando a hunt dói.
+
+**Imbuements:** pule por enquanto; custam mais do que economizam nesse level.
+
+**Wheel of Destiny:** abre no 51 (promovido, premium).
+
+**Avance quando:** quests de Targuna feitas, level 50 e gold pros Stealth Rings. Promotion no 20 antes (20k de gold, King Tibianus em Thais).
+
+## Level 50–120: Stonerefiners
+
+**Hunt**
+
+- **Principal: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~147k → ~209k → ~218k → ~238k Raw XP/h (level 50 → 70 → 100 → 120). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, um pull ruim passa da sua vida inteira. 49 spawns. Supplies 6 Stealth Rings por hora, mais mana pot se você castar além da regeneração, loot ~82k/h. Monstros: Stonerefiner. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. Sempre com Stealth Ring aqui (uns 6 por hora): dá pra atirar no grupo todo sem ser atacado. Os Corym Vanguards na descida te veem: leve algumas pots de vida. Instância ajuda MUITO em servidor novo, onde está sempre lotado.
+- [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~127k Raw XP/h (level 70). Pior round: 38% da sua vida. 33 spawns. Supplies ~17k/h, loot ~96k/h. Monstros: Mutated Rat, Mutated Tiger, Undead Gladiator. Acesso: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (missão 5 iniciada, o que abre o portão do Arena and Zoo Quarter). Yalahar 193 / ~48 s.
+- [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2): ~164k → ~180k Raw XP/h (level 100 → 120). Pior round: 32% da sua vida. 65 spawns. Supplies ~14k/h, loot ~88k/h. Monstros: Lizard Sentinel, Lizard Templar, Cobra. Acesso: Ankrahmun 351 / ~1.5 min. A partir do 100.
+- [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2): ~127k → ~141k Raw XP/h (level 100 → 120). Pior round: 40% da sua vida. 161 spawns. Supplies ~26k/h, loot ~261k/h. Monstros: Acolyte of the Cult, Dark Monk, Novice of the Cult. Acesso: Liberty Bay 143 / ~35 s. A partir do 100; loot bom.
+
+**Gear**
+
+- **Realista:** Composite Hornbow (50: ataque +2, acerto +2, 3 slots; 25k+), depois Mycological Bow (105: ataque +4, acerto +4; 35–100k); Paladin Armor, Yalahari Leg Piece (80: distance +2, morte 5%), Zaoan Helmet, Guardian Boots (70) ou Draken Boots (80: speed +15), Gearwheel Chain (75), Butterfly Ring. Stealth Rings pra Corym Mines.
+- **Barato:** Bow ou Elvish Bow, Paladin Armor, Zaoan Legs, Royal Helmet, Boots of Haste, Platinum Amulet.
+- **Impacto:** Bow para Composite Hornbow dá uns +7% de dano no auto attack no level 80 (distance 76, Burst Arrows); Mycological Bow uns +13% no 100. Yalahari Leg Piece soma uns +2,4%.
+
+**Rotação (RTC/KTC)**
+
+- **Cura:** exura com 90% de vida; exura gran com 80%; exura gran san (60) com 50%. Strong Health Potion (50) com 40%, Great Spirit Potion (80: vida e mana) a partir do 80.
+- **Mana:** melhor: Strong Mana Potion (50) com 60%, Great Mana Potion a partir do 80. Barato: Mana Potion com 40%.
+- **Melhor dano:** Sharpshooter ligado. 2+: exevo mas san (50) até o 60, depois Ethereal Barrage (exori dir moe, 60) 2+ > Divine Barrage (exori dir san, 70) 2+. Um alvo: exori con 1+. Burst Arrows o tempo todo.
+- **Supplies baratos:** Ethereal Barrage 3+ (135 de mana) > exori con 1+ (25 de mana); Divine Barrage (175 de mana) só com 4+. Em Corym Mines com o anel, a regeneração de mana paga quase tudo.
+
+**Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) e Basic Vampirism (5% de life leech) no arco, Basic Void no capacete, Basic Vampirism na armadura. Com Stealth Ring você não toma dano, então os Voids vêm primeiro.
+
+**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Preencha fatias rumo ao quarto da sua primeira revelation (próxima faixa). Conviction perks no caminho: os 10% de life leech do Ethereal Barrage são a escolha confortável, o bônus de dano do Divine Barrage a rápida.
+
+**Avance quando:** level 120–150, gold pro Rift Bow e pras Diamond Arrows (a partir do 150), e a missão 2 da [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) feita (Global) pros Yielothax.
+
+## Level 120–200: Diamond Arrows
+
+**Hunt**
+
+- **120–150:** fique em Corym Mines com o anel (acima); Diamond Arrows pedem level 150.
+- **Principal: [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2)**: ~415k → ~473k Raw XP/h (level 150 → 200). Pior round: 35% da sua vida. 55 spawns. Supplies ~275k/h (Diamond Arrows: ~234k disso), loot ~175k/h. Monstros: Yielothax. Acesso: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) até a missão 2 (Farmine, depois o portal no topo da torre do Raging Mage no sul de Zao).
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~738k Raw XP/h (level 200). Pior round: 40% da sua vida. 267 spawns. Supplies ~302k/h (Diamond Arrows: ~234k disso), loot ~206k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s. A partir do 200 passa tudo aqui; sem quest, perto do depot.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~590k Raw XP/h (level 200). Pior round: 28% da sua vida. 293 spawns. Supplies ~315k/h (Diamond Arrows: ~234k disso), loot ~416k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Área grande, loot ótimo.
+- [Darashia Dragon Lair (-4)](https://tibiamaps.io/map#33264,32277,11:2): ~230k → ~271k Raw XP/h (level 150 → 200). Pior round: 38% da sua vida. 17 spawns. Supplies ~251k/h (Diamond Arrows: ~234k disso), loot ~39k/h. Monstros: Dragon Lord. Acesso: Darashia 227 / ~0.9 min. Poucos spawns: um time por vez.
+
+**Gear**
+
+- **Realista:** Rift Bow (120: ataque +5, acerto +3, 3 slots; ~45k) com Diamond Arrows a partir do 150; Depth Lorica (150: distance +3, morte 5%, 2 slots) ou Prismatic Armor (120: físico 5%, speed +15), Prismatic Legs (150: distance +2, físico 3%), Zaoan Helmet, Dark Whispers (180: distance +2, 2 slots) quando achar, Guardian ou Draken Boots, Foxtail Amulet (100: físico 5%), Butterfly Ring.
+- **Barato:** fique com o Mycological Bow, Paladin Armor e Yalahari Leg Piece; Burst Arrows em vez de Diamond.
+- **Impacto:** a flecha é o que mais pesa. Diamond Arrows (ataque 37, acertam os 21 sqm em volta do alvo) dão uns +24% de Raw XP/h sobre Burst Arrows (ataque 27, 3x3) nos Yielothax no 150 e +19% no Forbidden Temple no 200. Mycological Bow para Rift Bow é só uns +2%; o distance +3 da Depth Lorica soma uns +3,2%.
+
+**Rotação (RTC/KTC)**
+
+- **Cura:** exura com 90% de vida; exura gran com 80%; exura gran san com 50%. Great Spirit Potion com 40%, Ultimate Spirit Potion a partir do 130.
+- **Mana:** melhor: Great Mana Potion com 60%. Barato: Great Mana Potion com 40%.
+- **Melhor dano:** Sharpshooter ligado; Diamond Arrows. 2+: Ethereal Barrage > Divine Barrage. Um alvo: exori gran con (90: Strong Ethereal Spear, a cada 8 s) > exori con. Com a primeira revelation (Wheel, abaixo): Divine Grenade com 6+ primeiro.
+- **Supplies baratos:** Burst Arrows em vez de Diamond. Uma Diamond Arrow a cada 2 segundos são uns 234k de gold por hora, mais do que a maioria das hunts aqui dá de loot; Burst Arrows custam só a mana pra conjurar.
+- **Preset de pânico:** exura gran san + Divine Defiance (utori hur) numa tecla, e saia andando do grupo.
+
+**Imbuements:** o kit básico: Basic Void + Basic Vampirism no arco, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos. Com grana sobrando: Basic Strike (crítico) no terceiro slot do arco; Basic Precision (+1 de distance, uns +1,6%) num capacete de 2 slots.
+
+**Wheel of Destiny:** sua primeira revelation. Wheel nova (Winter Update 2026; Global e RubinOT): a fatia Revelation Mastery de cada quarto dá 125 de progresso, então o estágio 1 vem com 125 pontos num quarto, no level 175; no 170 com 5 pontos extras do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel). A [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) dá mais 10 pontos pra qualquer vocação (termina no level 275, 847,8k de XP, chatinha). Wheel antiga: estágio 1 no 300 (250 pontos). Escolha Divine Grenade (uma marca debaixo do alvo que explode depois de 3 s com dano holy em volta; a cada 26 s) pra pulls grandes, ou Divine Empowerment (um campo 3x3 debaixo de você por 5 s: +8% de dano enquanto você fica nele; a cada 32 s) se você faz box parado.
+
+**Avance quando:** level 200 e as Diamond Arrows pagas pelo loot; Forbidden Temple (Carlin) é a próxima hunt principal.
+
+## Level 200–300
+
+**Hunt**
+
+- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~738k → ~858k → ~885k Raw XP/h (level 200 → 250 → 300). Pior round: 40% da sua vida. 267 spawns. Supplies ~302k/h (Diamond Arrows: ~234k disso), loot ~206k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~590k → ~824k Raw XP/h (level 200 → 300). Pior round: 28% da sua vida. 293 spawns. Supplies ~315k/h (Diamond Arrows: ~234k disso), loot ~416k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. O melhor loot da faixa.
+- [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2): ~749k → ~749k Raw XP/h (level 250 → 300). Pior round: 36% da sua vida. 28 spawns. Supplies ~253k/h (Diamond Arrows: ~234k disso), loot ~293k/h. Monstros: Werewolf, War Wolf. Acesso: [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s. A partir do 250; poucos spawns.
+- [Pits of Inferno Dragon Lair](https://tibiamaps.io/map#32788,32335,12:2): ~795k Raw XP/h (level 300). Pior round: 39% da sua vida. 37 spawns. Supplies ~299k/h (Diamond Arrows: ~234k disso), loot ~155k/h. Monstros: Dragon Lord, Dragon. Acesso: [The Pits of Inferno Quest](https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest) (primeiras missões). Venore 580 / ~2.4 min. A partir de uns 300.
+
+**Gear**
+
+- **Realista:** Living Vine Bow (220: ataque +5, acerto +5, distance +1) ou Bow of Cataclysm (250: ataque +6, distance +1), depois Lion Longbow (270: ataque +6, acerto +6, distance +1, gelo 5%); Depth Lorica, Lion Spangenhelm (230: distance +2, físico 3%, 2 slots), Prismatic Legs, Winged Boots (220: distance +1, speed +15, terra 7%), Foxtail Amulet, Butterfly Ring.
+- **Barato:** Rift Bow e as peças Prismatic.
+- **Impacto:** Rift Bow para Lion Longbow dá uns +3% de dano no auto attack no level 250 (distance 98, Diamond Arrows); Lion Spangenhelm e Winged Boots somam distance +3 (uns +2,7%), que também sobe o Ethereal Barrage e o exori con.
+
+**Rotação (RTC/KTC)**
+
+- **Cura:** exura com 90% de vida; exura gran com 80%; exura gran san com 50%. Ultimate Spirit Potion com 40%.
+- **Mana:** Great Mana Potion com 60% (barato: 40%).
+- **Melhor dano:** Sharpshooter ligado; Divine Grenade 6+ > Ethereal Barrage 2+ > Divine Barrage 2+; um alvo: exori gran con > exori con. Testado no level 301: Ethereal Barrage 2+ > Divine Barrage 2+ deu 7% mais XP que exevo mas san em segundo.
+- **Supplies baratos:** Burst Arrows; Ethereal Barrage 3+ > exori con 1+.
+
+**Imbuements:** capacete de 2 slots agora: Void + Basic Precision; arco Void + Vampirism + Strike; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Precision (+2).
+
+**Wheel of Destiny:** pontos rumo ao estágio 2 da sua revelation (375 no quarto, level 425): Divine Grenade +16% de dano e a cada 20 s, Divine Empowerment +10% e a cada 28 s. Wheel antiga: estágio 1 no 300.
+
+**Avance quando:** level 300.
+
+## Level 300–400
+
+**Hunt**
+
+- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~885k → ~952k → ~981k Raw XP/h (level 300 → 350 → 400). Pior round: 28% da sua vida. 267 spawns. Supplies ~288k/h (Diamond Arrows: ~234k disso), loot ~247k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Acesso: Carlin 77 / ~19 s.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~824k → ~903k Raw XP/h (level 300 → 400). Pior round: 38% da sua vida. 293 spawns. Supplies ~306k/h (Diamond Arrows: ~234k disso), loot ~581k/h. Monstros: Broken Shaper, Twisted Shaper. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~703k → ~856k → ~866k Raw XP/h (level 300 → 350 → 400). Pior round: 34% da sua vida. 318 spawns. Supplies ~286k/h (Diamond Arrows: ~234k disso), loot ~341k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. Área enorme.
+- [Pits of Inferno Dragon Lair](https://tibiamaps.io/map#32788,32335,12:2): ~795k → ~844k Raw XP/h (level 300 → 350). Pior round: 39% da sua vida. 37 spawns. Supplies ~299k/h (Diamond Arrows: ~234k disso), loot ~155k/h. Monstros: Dragon Lord, Dragon. Acesso: [The Pits of Inferno Quest](https://tibia.fandom.com/wiki/The_Pits_of_Inferno_Quest) (primeiras missões). Venore 580 / ~2.4 min.
+
+**Gear**
+
+- **Realista:** Falcon Bow (300: ataque +6, acerto +5, distance +2, fogo 5%) quando der, Falcon Coif (300: distance +2, físico 3%, fogo 10%, 2 slots), Depth Lorica, Prismatic Legs, Winged Boots, Foxtail Amulet, Butterfly Ring.
+- **Barato:** o set do 200–300; o Lion Longbow fica perto do Falcon Bow.
+- **Impacto:** Lion Longbow para Falcon Bow é só distance +1, uns +0,6% no level 350; gaste antes em Precision e Strike.
+
+**Rotação (RTC/KTC):** igual ao 200–300; Divine Empowerment antes de um box grande se você pegou.
+
+**Imbuements:** set Intricate; Powerful Void (8%) e Vampirism (25%) quando pagar.
+
+**Wheel of Destiny:** pontos rumo ao estágio 2 (level 425 na Wheel nova), gemas nos encaixes pelo caminho. Wheel antiga: estágio 1 no 300.
+
+**Avance quando:** level 400; Grimvale libera.
+
+## Level 400–600
+
+**Hunt**
+
+- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,10M → ~1,28M → ~1,38M Raw XP/h (level 400 → 500 → 600). Pior round: 37% da sua vida. 249 spawns. Supplies ~306k/h (Diamond Arrows: ~234k disso), loot ~555k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min. Área grande, loot ótimo.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~923k → ~1,20M → ~1,29M Raw XP/h (level 400 → 500 → 600). Pior round: 34% da sua vida. 30 spawns. Supplies ~304k/h (Diamond Arrows: ~234k disso), loot ~524k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads. Poucos spawns.
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~822k → ~1,10M → ~1,18M Raw XP/h (level 400 → 500 → 600). Pior round: 39% da sua vida. 161 spawns. Supplies ~286k/h (Diamond Arrows: ~234k disso), loot ~307k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,25M Raw XP/h (level 600). Pior round: 40% da sua vida. 104 spawns. Supplies ~287k/h (Diamond Arrows: ~234k disso), loot ~643k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron). A partir de uns 600.
+
+**Gear**
+
+- **Realista:** as peças Falcon (Falcon Bow, Falcon Coif, Falcon Greaves: distance +3, físico 7%) conforme o gold deixa; Depth Lorica ou Gnome Armor (200: distance +3, energia 8%, físico 4%), Winged Boots, Foxtail Amulet. Gemas guardian na Wheel (resistências).
+- **Barato:** o set do 300–400.
+- **Impacto:** os números aqui contam com a armadura da faixa 200, então cada ponto de distance e proteção a mais é lucro.
+
+**Rotação (RTC/KTC):** igual ao 200–300.
+
+**Imbuements:** o set Powerful: Powerful Void, Vampirism, Strike e Precision.
+
+**Wheel of Destiny:** estágio 2 no level 425 na Wheel nova (375 pontos no quarto mais os 125 da Revelation Mastery), 550 na antiga (500 pontos). Depois o estágio 1 da outra revelation (125 pontos no quarto dela).
+
+**Avance quando:** level 600.
+
+## Level 600–800
+
+**Hunt**
+
+- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,38M → ~1,47M Raw XP/h (level 600 → 800). Pior round: 34% da sua vida. 249 spawns. Supplies ~284k/h (Diamond Arrows: ~234k disso), loot ~699k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,29M → ~1,38M Raw XP/h (level 600 → 800). Pior round: 36% da sua vida. 30 spawns. Supplies ~292k/h (Diamond Arrows: ~234k disso), loot ~732k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
+- [Edron Lycanthropes Cave](https://tibiamaps.io/map#33179,31922,7:2): ~1,25M → ~1,33M Raw XP/h (level 600 → 800). Pior round: 40% da sua vida. 104 spawns. Supplies ~287k/h (Diamond Arrows: ~234k disso), loot ~643k/h. Monstros: Werebadger, Wereboar, Werebear. Acesso: sem quest (sul de Edron).
+- [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2): ~1,18M → ~1,23M Raw XP/h (level 600 → 800). Pior round: 35% da sua vida. 161 spawns. Supplies ~272k/h (Diamond Arrows: ~234k disso), loot ~441k/h. Monstros: Quara Predator, Quara Hydromancer, Quara Pincher. Acesso: Liberty Bay 172 / ~43 s.
+
+**Gear:** o set do 400–600 com tiers da Forge (cada tier soma onslaught, ruse ou momentum).
+
+**Rotação (RTC/KTC):** igual ao 200–300.
+
+**Imbuements:** o set Powerful.
+
+**Wheel of Destiny:** gemas, depois pontos rumo ao estágio 3.
+
+**Avance quando:** level 800.
+
+## Level 800–1000
+
+**Hunt** (números do modelo no 800; o modelo termina aí)
+
+- **Principal: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1,73M Raw XP/h (level 800). Pior round: 39% da sua vida. 109 spawns. Supplies ~322k/h (Diamond Arrows: ~234k disso), loot ~382k/h. Monstros: Dawnfire Asura, Midnight Asura, Hellspawn. Acesso: sem quest (Port Hope, a leste do Kha'zeel Pass).
+- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1,47M Raw XP/h (level 800). Pior round: 25% da sua vida. 249 spawns. Supplies ~274k/h (Diamond Arrows: ~234k disso), loot ~741k/h. Monstros: Wereboar, Werebear, Werebadger. Acesso: Edron 316 / ~1.3 min.
+- [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1,47M Raw XP/h (level 800). Pior round: 35% da sua vida. 51 spawns. Supplies ~320k/h (Diamond Arrows: ~234k disso), loot ~548k/h. Monstros: Diremaw, Deepworm. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6).
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,38M Raw XP/h (level 800). Pior round: 27% da sua vida. 30 spawns. Supplies ~281k/h (Diamond Arrows: ~234k disso), loot ~787k/h. Monstros: Werebear, Werebadger, Wereboar. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads.
+- **Fora do modelo:** as áreas de end game da [Rotten Blood Quest](https://tibia.fandom.com/wiki/Rotten_Blood_Quest) e da [Soul War Quest](https://tibia.fandom.com/wiki/Soul_War_Quest). Os hits passam muito de 40% da vida do paladin do modelo, então pedem gear melhor, tiers da Forge e escolhas defensivas na Wheel antes.
+
+**Gear, rotação, imbuements:** igual ao 600–800.
+
+**Wheel of Destiny:** estágio 3 (Divine Grenade a cada 14 s, Divine Empowerment +12% a cada 24 s): 875 pontos no quarto na Wheel nova (level 925), 1.000 na antiga (level 1.050). Pontos bônus baixam esses levels; o novo teto é 160: Promotion Scrolls do [Bakragore](https://tibia.fandom.com/wiki/Bakragore) 50, Way of the Monk 10, Hunting Task Points 50, Elite Bounty Points 50.
