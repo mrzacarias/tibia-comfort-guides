@@ -55,11 +55,11 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Hunt**
 
-- **Principal: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~191k → ~220k → ~228k → ~246k Raw XP/h (level 50 → 70 → 100 → 120). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, um pull ruim passa da sua vida inteira. 49 spawns. Supplies 6 Stealth Rings por hora, mais mana pot pras magias, loot ~106k/h. Monstros: Stonerefiner. Kit: os dois forks. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. Sempre com Stealth Ring aqui (uns 6 por hora). Os Corym Vanguards na descida te veem: leve algumas pots de vida. Instância ajuda MUITO em servidor novo, onde está sempre lotado.
+- **Principal: [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2)**: ~191k → ~220k → ~238k → ~251k Raw XP/h (level 50 → 70 → 100 → 120). Pior round: nenhum com Stealth Ring (eles não te veem); sem o anel, um pull ruim passa da sua vida inteira. 49 spawns. Supplies 6 Stealth Rings por hora, mais mana pot pras magias, loot ~106k/h. Monstros: Stonerefiner. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s. Sempre com Stealth Ring aqui (uns 6 por hora). Os Corym Vanguards na descida te veem: leve algumas pots de vida. Instância ajuda MUITO em servidor novo, onde está sempre lotado.
 - [Arena and Zoo Quarter (-1 to -5)](https://tibiamaps.io/map#32677,31231,8:2): ~150k → ~179k Raw XP/h (level 50 → 70). Pior round: 50% da sua vida + Magic Shield. 33 spawns. Supplies ~93k/h, loot ~113k/h. Monstros: Mutated Rat, Mutated Tiger, Undead Gladiator. Acesso: [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (missão 5 iniciada, o que abre o portão do Arena and Zoo Quarter). Yalahar 193 / ~48 s.
-- [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2): ~232k → ~262k Raw XP/h (level 70 → 100). Pior round: 38% da sua vida + Magic Shield. 105 spawns. Supplies ~52k/h, loot ~93k/h. Monstros: Roaring Lion, Ancient Scarab, Scarab. Kit: os dois forks. Acesso: [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (ela abre o portal para a hunt). Darashia 172 / ~45 s. A partir do 70; área grande.
-- [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2): ~545k → ~586k Raw XP/h (level 100 → 120). Pior round: 41% da sua vida + Magic Shield. 120 spawns. Supplies ~124k/h, loot ~193k/h. Monstros: Necromancer, Vile Grandmaster, Renegade Knight. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope. A partir do 100: o maior XP daqui.
-- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~501k → ~557k Raw XP/h (level 100 → 120). Pior round: 50% da sua vida + Magic Shield. 293 spawns. Supplies ~255k/h, loot ~353k/h. Monstros: Broken Shaper, Twisted Shaper. Kit: os dois forks. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. A partir do 100. Magic Shield ligado e mana pot à mão.
+- [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2): ~232k → ~267k Raw XP/h (level 70 → 100). Pior round: 38% da sua vida + Magic Shield. 105 spawns. Supplies ~52k/h, loot ~93k/h. Monstros: Roaring Lion, Ancient Scarab, Scarab. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (ela abre o portal para a hunt). Darashia 172 / ~45 s. A partir do 70; área grande.
+- [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2): ~549k → ~625k Raw XP/h (level 100 → 120). Pior round: 40% da sua vida + Magic Shield. 120 spawns. Supplies ~113k/h, loot ~194k/h. Monstros: Necromancer, Vile Grandmaster, Renegade Knight. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope. A partir do 100: o maior XP daqui.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~531k → ~582k Raw XP/h (level 100 → 120). Pior round: 50% da sua vida + Magic Shield. 293 spawns. Supplies ~247k/h, loot ~374k/h. Monstros: Broken Shaper, Twisted Shaper. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. A partir do 100. Magic Shield ligado e mana pot à mão.
 
 **Gear**
 
@@ -72,11 +72,12 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 - **Cura:** exura gran com 90% de vida; exura vita com 50%. Health Potion só em emergência (druid não bebe Strong Health Potion).
 - **Mana:** melhor: Strong Mana Potion (50) com 70%, Great Mana Potion a partir do 80, Superior Mana Potion a partir do 100. Barato: as mesmas com 50%.
 - **Melhor dano:** Elemental Synthesis ligada. 6+: exevo gran mas frigo (60: Eternal Winter, a cada 40 s) primeiro. A partir do 80: exevo fur tera 1+ (Forked Thorns: seu alvo e até mais 5 a até 4 sqm, a cada 6 s); a partir do 90: exevo fur frigo 1+ (Forked Glacier: seu alvo e até mais 6) antes dele. 2+: exevo gran frigo hur (40: Strong Ice Wave) > runa Avalanche. 1: exori gran frigo (80: Strong Ice Strike) > exori frigo.
+- **A partir do 100 (estágio 1 da Wheel, abaixo):** cada fork a cada 4 s, então os dois forks sozinhos preenchem todos os turnos: Strong Ice Wave e as strikes só entram quando um fork não tem alvo.
 - **Supplies baratos:** pule o Eternal Winter (1.050 de mana) e as runas.
 
 **Imbuements:** a partir de uns 80–100, quando o loot pagar: Basic Void (3% de mana leech) no capacete e no rod, Basic Vampirism (5% de life leech) na armadura.
 
-**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Sua Wheel vai pro upgrade dos forks (Forked Spells: os dois forks), que fica em duas fatias: a primeira fatia cheia dá o estágio 1 (−2 s de cooldown: a cada 4 s), as duas dão o estágio 2 (+1 alvo). Uma fatia só abre quando uma fatia vizinha está cheia. Comece já o caminho da primeira: quarto Sudoeste, a fatia pequena encostada no centro (Strong Ice Wave +6% de dano base com 50 pontos, level 100), depois uma de 75 ao lado, depois a de 100 do meio (estágio 1 com 225 pontos, level 275). Passe o mouse na fatia no jogo pra conferir o ícone do fork.
+**Wheel of Destiny:** 1 ponto por level a partir do 51 (vida, mana e capacidade por ponto). Sua Wheel vai pro upgrade dos forks (Forked Spells: os dois forks), que fica em duas fatias: a primeira fatia cheia dá o estágio 1 (−2 s de cooldown: a cada 4 s), as duas dão o estágio 2 (+1 alvo). O estágio 1 é a fatia pequena do quarto Sudoeste encostada no centro: 50 pontos, level 100. O [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais adianta pro 95: fale hi, tasks, rewards; ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel. Passe o mouse na fatia no jogo pra conferir o ícone do fork.
 
 **Avance quando:** level 120.
 
@@ -84,10 +85,10 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Hunt**
 
-- **Principal: [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2)**: ~586k → ~617k → ~684k Raw XP/h (level 120 → 150 → 200). Pior round: 36% da sua vida + Magic Shield. 120 spawns. Supplies ~125k/h, loot ~207k/h. Monstros: Necromancer, Vile Grandmaster, Renegade Knight. Kit: os dois forks. Acesso: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope.
-- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~823k → ~906k Raw XP/h (level 150 → 200). Pior round: 39% da sua vida + Magic Shield. 267 spawns. Supplies ~240k/h, loot ~230k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: os dois forks. Acesso: Carlin 77 / ~19 s. A partir do 150: o maior XP daqui; sem quest, perto do depot.
-- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~557k → ~603k → ~752k Raw XP/h (level 120 → 150 → 200). Pior round: 44% da sua vida + Magic Shield. 293 spawns. Supplies ~255k/h, loot ~392k/h. Monstros: Broken Shaper, Twisted Shaper. Kit: os dois forks. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Área grande, loot ótimo.
-- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~621k → ~797k Raw XP/h (level 150 → 200). Pior round: 43% da sua vida + Magic Shield. 318 spawns. Supplies ~178k/h, loot ~301k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Kit: os dois forks. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. A partir do 150; área enorme.
+- **Principal: [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2)**: ~625k → ~636k → ~705k Raw XP/h (level 120 → 150 → 200). Pior round: 36% da sua vida + Magic Shield. 120 spawns. Supplies ~124k/h, loot ~221k/h. Monstros: Necromancer, Vile Grandmaster, Renegade Knight. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope.
+- [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~838k → ~932k Raw XP/h (level 150 → 200). Pior round: 39% da sua vida + Magic Shield. 267 spawns. Supplies ~225k/h, loot ~234k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Carlin 77 / ~19 s. A partir do 150: o maior XP daqui; sem quest, perto do depot.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~582k → ~633k → ~767k Raw XP/h (level 120 → 150 → 200). Pior round: 44% da sua vida + Magic Shield. 293 spawns. Supplies ~245k/h, loot ~410k/h. Monstros: Broken Shaper, Twisted Shaper. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Área grande, loot ótimo.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~645k → ~815k Raw XP/h (level 150 → 200). Pior round: 43% da sua vida + Magic Shield. 318 spawns. Supplies ~171k/h, loot ~312k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. A partir do 150; área enorme.
 
 **Gear**
 
@@ -104,7 +105,7 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Imbuements:** o kit básico: Basic Void + Basic Vampirism no staff de 2 slots, Basic Void no capacete, Basic Vampirism na armadura. Dano em área divide o leech entre os monstros atingidos.
 
-**Wheel of Destiny:** continue preenchendo o quarto Sudoeste rumo à fatia de 100 do meio: Forked Spells estágio 1 com 225 pontos (level 275). Pontos bônus adiantam: 5 do [Walter Jaeger](https://tibia.fandom.com/wiki/Walter_Jaeger) em Thais (fale hi, tasks, rewards: ele dá 2.500 Hunting Task Points uma vez, o bastante pra 5 pontos da Wheel), 10 da [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (qualquer vocação; termina no level 275, 847,8k de XP, chatinha).
+**Wheel of Destiny:** estágio 1 feito. Agora o quarto Nordeste, rumo à segunda fatia do Forked Spells no canto de fora (a de 200): a fatia de 50 encostada no centro, depois uma de 75, uma de 100 e uma de 150 em fila até o canto, 625 pontos com os 50 do estágio 1 (level 675). Uma fatia só abre quando uma vizinha está cheia. Pontos bônus adiantam: 10 da [The Way of the Monk Quest](https://tibia.fandom.com/wiki/The_Way_of_the_Monk_Quest) (qualquer vocação; termina no level 275, 847,8k de XP, chatinha).
 
 **Avance quando:** level 200.
 
@@ -112,10 +113,10 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Hunt**
 
-- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~906k → ~925k → ~971k Raw XP/h (level 200 → 250 → 300). Pior round: 31% da sua vida + Magic Shield. 267 spawns. Supplies ~231k/h, loot ~253k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Carlin 77 / ~19 s. Sem quest, perto do depot.
-- [Misguided Camp](https://tibiamaps.io/map#32509,32356,8:2): ~820k → ~911k → ~911k Raw XP/h (level 200 → 250 → 300). Pior round: 50% da sua vida + Magic Shield. 146 spawns. Supplies ~291k/h, loot ~150k/h. Monstros: Misguided Bully, Misguided Thief. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Thais, through the water vortex under the Outlaw Camp.
-- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~983k → ~1,08M Raw XP/h (level 250 → 300). Pior round: 47% da sua vida + Magic Shield. 30 spawns. Supplies ~346k/h, loot ~558k/h. Monstros: Werebear, Werebadger, Wereboar. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads. A partir do 250; poucos spawns: um time por vez.
-- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~797k → ~817k → ~832k Raw XP/h (level 200 → 250 → 300). Pior round: 46% da sua vida + Magic Shield. 318 spawns. Supplies ~186k/h, loot ~386k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. Área enorme.
+- **Principal: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~932k → ~951k → ~971k Raw XP/h (level 200 → 250 → 300). Pior round: 31% da sua vida + Magic Shield. 267 spawns. Supplies ~217k/h, loot ~260k/h. Monstros: Vile Grandmaster, Vicious Squire, Cult Believer. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Carlin 77 / ~19 s. Sem quest, perto do depot.
+- [Misguided Camp](https://tibiamaps.io/map#32509,32356,8:2): ~894k → ~911k → ~911k Raw XP/h (level 200 → 250 → 300). Pior round: 50% da sua vida + Magic Shield. 146 spawns. Supplies ~291k/h, loot ~163k/h. Monstros: Misguided Bully, Misguided Thief. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Thais, through the water vortex under the Outlaw Camp.
+- [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~1,04M → ~1,08M Raw XP/h (level 250 → 300). Pior round: 47% da sua vida + Magic Shield. 30 spawns. Supplies ~327k/h, loot ~594k/h. Monstros: Werebear, Werebadger, Wereboar. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), missão The Curse Spreads. A partir do 250; poucos spawns: um time por vez.
+- [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~815k → ~831k → ~832k Raw XP/h (level 200 → 250 → 300). Pior round: 46% da sua vida + Magic Shield. 318 spawns. Supplies ~178k/h, loot ~395k/h. Monstros: Iks Chuka, Iks Aucar, Iks Pututu. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (só a missão City of Gold: sem level mínimo, 5 Nails e uma chave que você monta). Port Hope 232 / ~1.0 min. Área enorme.
 
 **Gear**
 
@@ -128,11 +129,10 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 - **Cura:** exura gran com 90% de vida; exura vita com 50%.
 - **Mana:** Superior Mana Potion com 70%; Ultimate Mana Potion quando a mana passar dela.
 - **Melhor dano (a rotação dos forks):** Elemental Synthesis ligada. Os dois forks primeiro: exevo fur frigo 1+ (Forked Glacier) > exevo fur tera 1+ (Forked Thorns) > exevo gran frigo hur 2+ > exori gran frigo 1+ > exori frigo; 6+: exevo gran mas frigo (Eternal Winter) primeiro. Os forks pulam do seu alvo pros monstros perto dele, então não tem o que mirar. **Onde um elemento é fraco**, tire aquele fork e dê o turno dele pra uma runa do elemento forte: sem Thorns + Avalanche 2+ onde terra é fraca; sem Glacier + Stone Shower 2+ onde gelo é fraco, e aí as magias de gelo viram as versões de terra (exevo gran mas tera: Wrath of Nature, exevo tera hur: Terra Wave, exori gran tera, exori tera). Cada linha de hunt diz o kit dela.
-- **A partir do 275 (estágio 1 da Wheel):** cada fork a cada 4 s, então os dois forks sozinhos preenchem todos os turnos: Strong Ice Wave e as strikes só entram quando um fork não tem alvo.
 
 **Imbuements:** capacete de 2 slots agora: Void + Basic Epiphany (+1 de magic level); rod Void + Vampirism; armadura Vampirism. Com grana: Intricate Void (5%), Vampirism (10%) e Epiphany (+2).
 
-**Wheel of Destiny:** Forked Spells estágio 1 no level 275 (225 pontos). Depois o passo 2, o quarto Nordeste: a fatia de 50 e uma de 75, depois a de 100 do meio: estágio 2 com 450 pontos (level 500).
+**Wheel of Destiny:** siga o caminho do Nordeste até a fatia do canto (Forked Spells estágio 2 com 625 pontos, level 675). No caminho, 250 pontos naquele quarto liberam o estágio 1 da revelation dele (lá pelo level 350); passe o mouse nela no jogo.
 
 **Avance quando:** level 300.
 
@@ -155,7 +155,7 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Imbuements:** set Intricate; Powerful Void (8%), Vampirism (25%) e Epiphany (+4) quando pagar.
 
-**Wheel of Destiny:** passo 2: as fatias do Nordeste rumo ao Forked Spells estágio 2 (level 500), gemas nos encaixes pelo caminho.
+**Wheel of Destiny:** o caminho do Nordeste rumo ao Forked Spells estágio 2 (level 675), estágio 1 da revelation do quarto lá pelo level 350, gemas nos encaixes pelo caminho.
 
 **Avance quando:** level 400.
 
@@ -163,9 +163,9 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Hunt**
 
-- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,33M → ~1,33M → ~1,39M Raw XP/h (level 400 → 500 → 600). Pior round: 39% da sua vida + Magic Shield. 249 spawns. Supplies ~336k/h, loot ~670k/h. Monstros: Wereboar, Werebear, Werebadger. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Edron 316 / ~1.3 min.
+- **Principal: [Grimvale](https://tibiamaps.io/map#33333,31690,7:2)**: ~1,33M → ~1,33M → ~1,38M Raw XP/h (level 400 → 500 → 600). Pior round: 39% da sua vida + Magic Shield. 249 spawns. Supplies ~336k/h, loot ~670k/h. Monstros: Wereboar, Werebear, Werebadger. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Edron 316 / ~1.3 min.
 - [Formorgar Mines (-2)](https://tibiamaps.io/map#32146,31120,9:2): ~1,17M → ~1,39M → ~1,42M Raw XP/h (level 400 → 500 → 600). Pior round: 46% da sua vida + Magic Shield. 33 spawns. Supplies ~453k/h, loot ~439k/h. Monstros: Hellspawn, Behemoth, Demon. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (exigida antes da Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (até a missão 9 (Formorgar Mines 1)). Svargrond, on foot over the ice, then down into the Formorgar Mines. Poucos spawns: um time por vez.
-- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1,23M → ~1,26M Raw XP/h (level 500 → 600). Pior round: 49% da sua vida + Magic Shield. 92 spawns. Supplies ~355k/h, loot ~428k/h. Monstros: Lich, Fire Elemental, Behemoth. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel). A partir do 500.
+- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1,23M → ~1,26M Raw XP/h (level 500 → 600). Pior round: 49% da sua vida + Magic Shield. 92 spawns. Supplies ~356k/h, loot ~428k/h. Monstros: Lich, Fire Elemental, Behemoth. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel). A partir do 500.
 - [Lycanthrope Grounds](https://tibiamaps.io/map#33186,31915,7:2): ~1,15M → ~1,20M → ~1,24M Raw XP/h (level 400 → 500 → 600). Pior round: 46% da sua vida + Magic Shield. 92 spawns. Supplies ~275k/h, loot ~602k/h. Monstros: Werebadger, Werebear, Wereboar. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Edron 150 / ~38 s.
 
 **Gear**
@@ -178,7 +178,7 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Imbuements:** o set Powerful: Powerful Void, Vampirism e Epiphany.
 
-**Wheel of Destiny:** Forked Spells estágio 2 no level 500 (450 pontos: passo 2 feito). Depois a revelation do quarto Sudoeste, Twin Bursts (Ice Burst e Terra Burst: um anel de dano em volta de você); passe o mouse nas fatias no jogo pra ver quantos pontos pede, depois gemas.
+**Wheel of Destiny:** ainda o caminho do Nordeste: estágio 2 da revelation dele com 500 pontos no quarto (lá pelo level 600), Forked Spells estágio 2 no level 675 (515 com os 160 pontos bônus); gemas.
 
 **Avance quando:** level 600.
 
@@ -188,8 +188,8 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 - **Principal: [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2)**: ~1,79M → ~1,96M Raw XP/h (level 600 → 800). Pior round: 47% da sua vida + Magic Shield. 109 spawns. Supplies ~440k/h, loot ~397k/h. Monstros: Dawnfire Asura, Midnight Asura, Hellspawn. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: sem quest (Port Hope, a leste do Kha'zeel Pass).
 - [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2): ~1,56M → ~1,73M Raw XP/h (level 600 → 800). Pior round: 37% da sua vida + Magic Shield. 51 spawns. Supplies ~348k/h, loot ~584k/h. Monstros: Diremaw, Deepworm. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Warzone_6). Poucos spawns.
-- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1,26M → ~1,67M Raw XP/h (level 600 → 800). Pior round: 41% da sua vida + Magic Shield. 92 spawns. Supplies ~345k/h, loot ~439k/h. Monstros: Lich, Fire Elemental, Behemoth. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel).
-- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1,39M → ~1,44M Raw XP/h (level 600 → 800). Pior round: 27% da sua vida + Magic Shield. 249 spawns. Supplies ~312k/h, loot ~702k/h. Monstros: Wereboar, Werebear, Werebadger. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Edron 316 / ~1.3 min.
+- [Ferumbras Citadel](https://tibiamaps.io/map#32121,32688,7:2): ~1,26M → ~1,67M Raw XP/h (level 600 → 800). Pior round: 41% da sua vida + Magic Shield. 92 spawns. Supplies ~347k/h, loot ~439k/h. Monstros: Lich, Fire Elemental, Behemoth. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: [veja o TibiaWiki](https://tibia.fandom.com/wiki/Ferumbras_Citadel).
+- [Grimvale](https://tibiamaps.io/map#33333,31690,7:2): ~1,38M → ~1,44M Raw XP/h (level 600 → 800). Pior round: 27% da sua vida + Magic Shield. 249 spawns. Supplies ~313k/h, loot ~697k/h. Monstros: Wereboar, Werebear, Werebadger. Kit: terra é fraca aqui: Forked Glacier + Avalanche, sem Thorns. Acesso: Edron 316 / ~1.3 min.
 
 **Gear:** Sanguine Rod (600: terra, magic level +4, magic level de gelo e terra +1) e o set do 400–600, com tiers da Forge (cada tier soma onslaught, ruse ou momentum).
 
@@ -197,7 +197,7 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 
 **Imbuements:** o set Powerful.
 
-**Wheel of Destiny:** Twin Bursts e gemas.
+**Wheel of Destiny:** Forked Spells estágio 2 no level 675 (a fatia do canto Nordeste: 625 pontos). Depois gemas, e as fatias vizinhas do seu caminho que mais ajudam (passe o mouse nelas).
 
 **Avance quando:** level 800.
 
