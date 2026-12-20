@@ -11,6 +11,7 @@ Solo hunting guides for Tibia, one per vocation, sorted by how comfortable each 
 | Druid by level band, 0 to 1000 (start here) | [quick_progress/quick_progress_druid_en.md](quick_progress/quick_progress_druid_en.md) | [quick_progress/quick_progress_druid_ptbr.md](quick_progress/quick_progress_druid_ptbr.md) | The same short version for druids: rods and magic level gear per band, both Forked spells (a rune of the strong element where one is weak), Wheel on the forks; estimates |
 | Knight | [knight/guide.md](knight/guide.md) | [knight/guide_ptbr.md](knight/guide_ptbr.md) | Estimates, a few hunting grounds tested |
 | Sorcerer | [sorcerer/guide.md](sorcerer/guide.md) | [sorcerer/guide_ptbr.md](sorcerer/guide_ptbr.md) | Untested estimates |
+| Druid | [druid/guide.md](druid/guide.md) | [druid/guide_ptbr.md](druid/guide_ptbr.md) | Untested estimates |
 | Paladin | [paladin/guide.md](paladin/guide.md) | [paladin/guide_ptbr.md](paladin/guide_ptbr.md) | Untested estimates |
 | Monk | [monk/guide.md](monk/guide.md) | [monk/guide_ptbr.md](monk/guide_ptbr.md) | Untested estimates |
 | Knight, 0 to 100 | [knight/zero_to_100.md](knight/zero_to_100.md) | [knight/zero_to_100_ptbr.md](knight/zero_to_100_ptbr.md) | The fastest comfortable route to level 100 and what the character sells for; estimates |

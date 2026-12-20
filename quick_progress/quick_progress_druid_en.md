@@ -16,7 +16,7 @@ Short druid guide, one block per level band: where to hunt, what to wear, how to
 - **Bounty Talisman** as soon as you have 5k (2.5% more damage, life leech and loot against your bounty creature), and pick bounty tasks on the creature you already hunt. Weekly tasks, linked tasks and the Task Board: [Task Board section](../sorcerer/guide.md#task-board-bounty-and-weekly-tasks).
 - **Charms:** unlock them as charm points come in; what each does on [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (the clients' helpers):** every rotation below is written as heal by HP %, potions by HP or mana %, then attacks in priority order with the minimum monsters ("2+" = two or more around you).
-- **More detail:** there is no full druid guide yet. Mage gear and the Task Board are in the [full sorcerer guide](../sorcerer/guide.md); King Aslan instances in the [druid instances guide](../king_aslan/druid_instances.md).
+- **More detail:** every hunting ground per band and how the model works are in the [full druid guide](../druid/guide.md); King Aslan instances in the [druid instances guide](../king_aslan/druid_instances.md).
 
 ## Level 0–50: Newhaven and Targuna
 

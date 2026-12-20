@@ -16,7 +16,7 @@ Guia curto de druid, um bloco por faixa de level: onde caçar, o que vestir, com
 - **Bounty Talisman** assim que tiver 5k (2,5% a mais de dano, life leech e loot contra a criatura do bounty), e pegue bounty da criatura que você já caça. Weekly, linked task e Task Board: [seção do Task Board](../sorcerer/guide_ptbr.md#task-board-bounty-tasks-e-weekly-tasks).
 - **Charms:** libere conforme os charm points chegam; o que cada um faz na [TibiaWiki](https://tibia.fandom.com/wiki/Charms).
 - **RTC / KTC (os helpers dos clients):** toda rotação abaixo está como cura por % de vida, pots por % de vida ou mana, e ataques em ordem de prioridade com o mínimo de monstros ("2+" = dois ou mais em volta).
-- **Mais detalhe:** ainda não tem guia completo de druid. Gear de mago e o Task Board estão no [guia completo de sorcerer](../sorcerer/guide_ptbr.md); instâncias do King Aslan no [guia de instâncias de druid](../king_aslan/druid_instances_ptbr.md).
+- **Mais detalhe:** todas as hunts por faixa e como o modelo funciona estão no [guia completo de druid](../druid/guide_ptbr.md); instâncias do King Aslan no [guia de instâncias de druid](../king_aslan/druid_instances_ptbr.md).
 
 ## Level 0–50: Newhaven e Targuna
 

@@ -1,0 +1,1339 @@
+# Druid hunting guide by comfort (Tibia, Dec 2026)
+
+This guide is for anyone playing a druid alone, including players who are brand new to Tibia. It answers one question at every level: **where can I hunt without stress, and still make good experience and gold?**
+
+Everything here describes Tibia as it is in December 2026, after the big vocation changes of June 2026. Older guides and videos may give different advice, because spells, damage and potions changed a lot.
+
+**The numbers in this guide are untested estimates.** They come from the same model as the knight guide, changed for a druid's HP, spells and way of fighting. Real hunts will correct them over time.
+
+## How to use this guide
+The game has many systems that make a druid stronger: imbuements, charms, the Wheel of Destiny and more. Each one helps, but each one is also something new to learn, buy or keep track of. This guide adds them **one at a time**, in sections:
+
+- **Section 1, Basic mechanics:** just your rod, your attack spells, one healing spell and potions. Full hunting ground lists.
+- **Section 1a, Invisibility:** a spell that hides you from many monsters. Hunting ground lists.
+- **Section 1b, Hunting grounds behind quests:** good hunting grounds that open only after part of a quest, and the quests to do. Hunting ground lists.
+- **Section 1c, Hunting grounds with a long trip:** good hunting grounds more than about 2 minutes from the depot. Hunting ground lists.
+- **Section 2, Imbuements:** life and mana leech on your gear. Full hunting ground lists.
+- **Section 3, Charms and prey:** bonuses against the monsters you hunt. Hunting ground lists.
+- **Section 4, Wheel of Destiny and gems:** permanent perks from your level. Hunting ground lists.
+- **Sections 5 and 6, Weapon proficiency and the Forge:** the last steps to a full setup.
+
+Start in Section 1. Find your level in the hunting ground tables and pick a hunting ground from its **Good for XP** list to level up, or from its **Good for gold** list when you need money for gear, supplies or your promotion. When hunting there feels easy, move on to the next section and see which new hunting grounds open up.
+
+If you test a hunting ground, write down how it went in `spot_tests.md`. Tested hunting grounds will be marked with ✓ and use real numbers instead of estimates.
+
+## Words you'll see
+- **HP and mana:** your health and the energy you spend on spells. A druid has little HP, about 185 + 5 × (level − 8): 395 at level 50, 815 at level 134. A knight has about three times as much. Mana is the opposite: a druid gets 30 mana per level.
+- **Magic level:** how strong your spells are. It grows as you spend mana.
+- **Spawn:** the monsters that live in a hunting ground and come back after you kill them.
+- **Kiting:** attacking from a distance while walking away, so monsters that hit up close can't reach you.
+- **Rod:** a druid's weapon. It attacks your target from a few squares away.
+- **Strike:** a spell that hits one monster (`exori frigo`, `exori tera`).
+- **Wave:** a spell that hits every monster in a cone in front of you (`exevo frigo hur`, later `exevo gran frigo hur` and `exevo tera hur`).
+- **Forked spell:** hits your target and jumps to the monsters near it (`exevo fur frigo`, `exevo fur tera`). Nothing to aim.
+- **`exura`, `exura gran`:** the basic healing spells.
+- **XP/h, loot/h:** experience and gold (the value of what monsters drop) per hour of hunting.
+- **Depot:** your storage in each city. It's also where the Market is.
+- **Market:** where players buy and sell items. Many monster drops sell there for far more than shops pay.
+- **Band:** a level range in the hunting ground tables, such as 40–60: 20 levels apart up to 100, then 50.
+
+## Comfort: the idea behind this guide
+Some hunting grounds ask almost nothing of you: you walk in, attack, and never need to heal. Others ask a lot: you have to watch your health all the time, carry many potions, avoid certain rooms, or bring special gear. This guide calls that difference **comfort**.
+
+Comfort depends on your level. A hunting ground that is dangerous at level 50 can be relaxing at level 130, because you have more HP and hit harder.
+
+Every hunting ground gets two grades from **0 (most comfortable) to 3 (least comfortable)**:
+- **Hunt:** how much attention the hunt itself needs.
+- **Prep:** how much you need to bring or buy before you go.
+
+| Grade | Hunt (during the hunt) | Prep (before the hunt) |
+|---|---|---|
+| **0** | You attack and keep your distance. No healing needed. | Only the mana potions every druid brings. |
+| **1** | You heal now and then. | A few extra potions. |
+| **2** | You heal often and must keep moving so monsters can't catch you. | Many potions, or a specific piece of gear. |
+| **3** | You need special tactics: invisible monsters, monsters that call helpers, rooms to avoid. | Something from a later section of this guide. |
+
+The best hunting grounds are **Prep 0, Hunt 0** ("P0 H0" in short). That's the dream: no worries, just hunting.
+
+Every druid drinks mana potions to cast spells, so those don't count against Prep. Their cost is counted, though: a hunting ground is only listed if its loot pays for them.
+
+There's a third kind of comfort, **knowledge**: how much of the game you need to understand. That's what the sections are for. Each section has a **kit**, the things everyone in that section uses. In Section 2, for example, everyone has the two leech imbuements, so they don't count against a hunting ground's Prep grade.
+
+### How a hunting ground is graded
+Until hunting grounds are tested with a druid, every grade comes from the fight-by-fight model in the appendix. It checks two things for the band's typical druid:
+- **How much you need to heal:** the HP the monsters take from you in an hour, after your armor, your spellbook and your protections, counted in full HP bars.
+- **The worst moment:** the hardest round of a typical pull, every monster in it hitting its hardest at once, as a share of your HP.
+
+| Healing per hour | Worst round | Hunt and Prep |
+|---|---|---|
+| less than 3 HP bars | less than 30% of your HP | 0 |
+| less than 15 | less than 50% | 1 |
+| less than 40 | less than 80% | 2 |
+| more | more | 3 |
+
+The grade is the first row where both numbers fit. For example, a hunting ground where you heal 10 full HP bars an hour and the worst round takes 40% of your HP is Hunt 1.
+
+**Kiting.** A druid fights from a distance, so a monster's melee hits count only half: you'll still get caught now and then, in corners or when a group surrounds you. Spells and thrown weapons reach you anyway, so they count in full. This is why monsters that cast spells or throw spears matter much more to a druid than to a knight. With so little HP, the same hunting ground often grades higher than in the knight guide.
+
+A few things still raise it:
+- **Invisible monsters.** You can't see them to attack them, so the hunting ground is Hunt 3.
+- **A rare monster that can take half your HP in one turn** makes the hunting ground at least Hunt 2.
+- **Special gear.** If the hunting ground needs a specific item, like an elemental armor or a Dwarven Ring, Prep is 2.
+
+Monsters that call helpers are part of the model: the helpers' damage counts in your healing.
+
+Some hunting grounds are left out entirely: those full of summoners, or with many monsters that hurt you but give no experience.
+
+### Which hunting grounds are listed
+A hunting ground shows up only from the level TibiaWiki suggests for it (the Brazilian TibiaWiki when it has the page), then in every band where our model rates it comfortable, so the same hunting ground often appears in several bands, and its grades and numbers get better as your level goes up.
+
+Each band shows two short lists: **Good for XP**, the 3 hunting grounds with the most experience per hour, and **Good for gold**, the 3 with the most loot per hour. Hunting grounds whose loot doesn't cover the potions they cost are left out. Both lists take only comfortable hunting grounds (Prep and Hunt of 0 or 1), and allow a 2 only when fewer than 3 qualify. A hunting ground can be in both lists. The later sections show a band only when their system changes these lists. Hunting grounds that need a quest first are left out of every section except Section 1b (the Targuna Quest and starting The New Frontier Quest don't count), and hunting grounds more than about 2 minutes from the depot are only in Section 1c. The tables start at level 20, and Sections 2 to 4 at level 50.
+
+### The character the numbers assume
+The XP and loot numbers are estimates for a typical druid: someone whose magic level is a little below the usual for their level (10 at level 8, 25 at 30, 58 at 80, 80 at 134, 95 at 200), using the best rod an NPC sells for that level. They wear the best armor they could buy with about 3 hours of hunting income. Each band shows that magic level and rod. If yours are better, you'll do better than the tables.
+
+The estimates also assume this order: from level 80 the Forked spells first, on one monster or many (`exevo fur tera` from 80, `exevo fur frigo` from 90, each once every 6 seconds); then waves on any group of 2 or more (`exevo frigo hur` hits up to 4 monsters from level 18; from 40, `exevo gran frigo hur` up to 4 and `exevo tera hur` up to 6, each once every 4 seconds), with strikes between them below level 40; and strikes on single monsters, always with the element each monster is weakest to (ice or earth).
+
+## Section 1: Basic mechanics
+In this section you use only the basics: your rod, strikes for one monster, waves for groups and, from level 80, the two Forked spells, the `exura` healing spells, potions and normal gear. Everything else comes later.
+
+### How to fight
+**Keep your distance.** With so little HP, a druid survives by not letting monsters reach them. This is **kiting**: attack from a few squares away and keep walking, so the monsters that hit up close never catch you. Never let a group surround you, and avoid corners and narrow corridors.
+
+**Your attacks:** your rod shoots your target by itself every 2 seconds, and gives back a little mana. **Strikes** hit one monster up to 3 squares away for 20 mana: `exori frigo` (ice, level 8) and `exori tera` (earth, 13); use the element the monster is weakest to. **Waves** hit a cone in front of you: `exevo frigo hur` (Ice Wave, level 18), then the much stronger `exevo tera hur` (Terra Wave, earth, level 38) and `exevo gran frigo hur` (Strong Ice Wave, level 40, short range), each once every 4 seconds, so on a group the two fill every turn. Let the monsters follow you so they bunch up, then wave into the group. In the Magical Archive, switch on each wave's aiming mode so it fires at your target. **Forked spells:** `exevo fur tera` (Forked Thorns, earth, level 80) hits your target and jumps to up to 5 monsters near it, and `exevo fur frigo` (Forked Glacier, ice, level 90) to up to 6, each once every 6 seconds: cast them first, on one monster or many, then the waves. Attack spells share a 2-second cooldown.
+
+There's no spell that hits all around you here: with much less HP than a knight, standing in a group is the quickest way to die. **Elements matter**, too: quaras, for example, take no ice damage, and the werecreatures of Grimvale take less than half from earth. The tables count each monster's weaknesses.
+
+**Healing:** `exura` (level 8), `exura gran` (level 20) and the stronger `exura vita` (level 30, 160 mana). Heal early: one big hit can take half your health. Since June 2026 the **Mana Buffer** saves you once from a killing hit by draining your mana instead; leave right away when it happens.
+
+**Potions** share one short cooldown (about 1 second). Mana Potions are the cheapest mana (56 gold for about 100), and the tables count them as supplies.
+
+**Stay safe:** always know your way out, leave when your HP falls to about half, and take extra care where the notes say "slows".
+
+### Gear
+In Section 1 you wear only items that never run out, so there are no charges or timers to watch. Each band's gear line lists good-value weapons and armor.
+- **Rod:** buy the best one your level allows. They're cheap, and having one of each element helps against monsters that resist one:
+
+| Rod | Level | Element | Average damage | NPC price |
+|---|---|---|---|---|
+| Snakebite Rod | 6 | earth | 13 | 500 |
+| Moonlight Rod | 13 | ice | 19 | 1,000 |
+| Necrotic Rod | 19 | death | 30 | 5,000 |
+| Volcanic Rod | 19 | fire | 30 | 5,000 |
+| Northwind Rod | 22 | ice | 30 | 7,500 |
+| Terra Rod | 26 | earth | 45 | 10,000 |
+| Hailstorm Rod | 33 | ice | 65 | 15,000 |
+| Tempest Rod | 33 | energy | 65 | 15,000 |
+| Springsprout Rod | 37 | earth | 65 | 18,000 |
+| Underworld Rod | 42 | death | 65 | 22,000 |
+| Glacial Rod, Muck Rod | 65 | ice, earth | 85 | Market only |
+
+- **Shield hand:** a spellbook. Since June 2026 spellbooks protect much more than before.
+- **Amulet and ring:** a Platinum Amulet, then a Foxtail Amulet from level 100 (5% less physical damage), and a Butterfly Ring from level 50.
+- **Armor:** armor, legs and helmets that add magic level are worth it; otherwise wear whatever protects most.
+
+### Before you hunt
+- **Stamina:** with a premium account, the first 3 hours from full stamina (42 hours) give 50% more experience, so start your best hunts after a long rest. Below 14 hours you get half the experience and no loot. Stamina comes back while you're logged out, but only after 10 minutes offline, so each quick login between hunts (to check the Market, for example) costs up to 10 minutes of refill, almost 2 minutes of green stamina.
+- **Blessings:** the 5 regular blessings, bought from NPCs in the cities, make you lose about 70% less experience and skill when you die, and you keep your items. They cost about (level − 20) × 1,000 gold up to level 120. They're worth it: where and how in the knight guide's [Blessings, step by step](../knight/guide.md#blessings-step-by-step).
+- **Food:** eat until the game says you're full before the hunt, and again now and then; food makes you regenerate.
+- **Daily reward:** take it every day at the Reward Wall (potions or runes, Prey Wildcards, training weapons, an XP boost). The streak also makes you regenerate faster in temples, depots and houses.
+- **Buy potions on the Market first:** potions handed out as daily rewards often sell there far below NPC prices.
+
+### Loot
+- **Quick Loot:** Shift + right click on a corpse loots it. In the Options, under Hotkeys, put **Quick Loot Nearby Corpses** on a key next to your attack keys: it loots your square and the 8 around it at once.
+- **Skip the junk:** right-click an item and choose "Add to Loot List". In Skipped Loot mode, Quick Loot takes everything except those items.
+- **Sort it:** right-click a backpack and choose "Manage Containers" to send each category (gold, creature products, potions and more) to its own backpack. Put a few empty backpacks inside your loot backpack and you can loot much longer.
+- **Sell on the Market:** many drops sell there for far more than shops pay (a Stone Wing sells for about 2.4k on the Market and 120 at a shop); the notes name each hunting ground's best drop. Selling to a buy offer is instant, but check that it beats the shop price. At the depot, "Stow container's content" puts stackable loot in your Supply Stash, and the Market sells straight from there.
+- **Skinning:** use an **Obsidian Knife** (about 10–20k on the Market, or the [Obsidian Knife Quest](https://tibia.fandom.com/wiki/Obsidian_Knife_Quest)) on Dragon corpses: about 1 in 24 gives a **Green Dragon Leather** (about 15k on the Market, November 2026), around 670 gold per dragon on average, which nearly triples a dragon's loot. Dragon Lords give a Red Dragon Leather (about 2k; around 170 gold per kill) and Behemoths a Perfect Behemoth Fang (about 3k; around 300). Minotaurs, lizards and bonebeasts give almost nothing. The Scavenge minor charm (Section 3) raises the chance.
+- **Count the gold you actually get.** The Hunt Analyser can be far off in either direction, and prices differ between worlds, sometimes by five times, so check your own Market before you pick a hunting ground for its loot. You can set your own price for any item in the analyser: give items that players want, like the ones for weekly delivery tasks, their Market price.
+
+### Bonuses on top
+The tables don't count any of these or the Task Board below, so they all come on top.
+- **The boosted creature:** every day at server save, one creature starts giving twice the experience and loot, and respawns twice as fast. It's shown on the login screen. If it lives in a hunting ground for your level, hunt there that day.
+- **Echo Raids:** now and then a creature leaves an echo behind. Setting it off brings 8 more of that creature, or 4 influenced ones (stronger, and they give Dust), for 10 minutes. About 1 time in 10 (1 in 5 once that creature's Bestiary entry is finished) an **Echo Warden** comes instead: a stronger version that also makes the creatures near it stronger. A Warden always drops a Basic imbuement scroll and a weapon proficiency catalyst, and the first Warden of each creature gives 1 to 30 charm points, more for tougher creatures. Stepping on the echo sets it off (so does using it), so on a hunting ground that already keeps you busy, walk around it.
+- **Discovery:** the Cyclopedia map splits Tibia into areas, each with points of interest to find. Find all of them in an area and you get 100 to 195 extra speed there for good, which makes walking between pulls and getting away easier. It's worth doing around the hunting grounds you use most.
+- **Animus Mastery:** fiendish monsters (rare, at most 4 on a world at a time; `exiva moe res` points the way to one) drop a Soul Core about 1 time in 6, and Soul Cores also sell on the Market. Use one at the Soulpit, north-east of Hrodmir, and survive the waves of that creature it starts: from then on, that creature gives 2% more experience (up to 4% as you unlock more creatures). The waves don't get easier when you go alone, and dying there costs the usual, so it's optional.
+- **Loyalty:** each 360 days of premium time the account has used add 5% to your skills, a small boost (about one level at skill 100), up to 50%. It only comes with time.
+
+### Task Board: bounty and weekly tasks
+The Task Board pays at every level, from your first hunts.
+
+**Buy a Bounty Talisman as soon as you have 5,000 gold.** Jewellers in the cities sell it, and it goes in the extra slot. Even with no upgrades it gives **2.5% more damage, 2.5% life leech and 2.5% more loot** against your current bounty creature, and a 5% chance that a kill counts twice in the Bestiary. It works only while you wear it, and only against that creature. Its upgrades belong to your character, not to the item.
+
+**Bounty tasks:** choose a difficulty (the same setting picks your weekly kill tasks) and the board offers 3 creatures. Take one, kill that many (summons' kills don't count) and report the task for a little experience, Bounty Points and a Reroll Token, which swaps the 3 offers for new ones. Now and then a task comes as Silver (twice the experience and points) or Gold (four times).
+
+| Difficulty | Creatures (Bestiary difficulty) | Kills | Bounty Points |
+|---|---|---|---|
+| Beginner | Easy | 50–100 | 3 |
+| Adept | Easy and Medium | 100–200 | 7 |
+| Expert | Medium and Hard | 200–400 | 16 |
+| Master | Hard and Challenging | 300–600 | 27 |
+
+- **Take a creature from the hunting ground you're going to anyway.** The task then finishes by itself and the talisman works the whole hunt. If none of the 3 offers fits, use a Reroll Token. The Bestiary shows each creature's difficulty: Cyclopes and Minotaurs are Easy, while Stonerefiners, Dragons and Wyverns are Medium, so they come only from Adept up.
+- **Preferred creatures:** mark your hunting ground's main creature as preferred and it shows up more often. The first slot is free; the next ones cost 300, 600, 900 and 1,200 points.
+- **Spend the points on the talisman.** A bonus's first upgrade costs 5 points and each next one 12 more (5, 17, 29, 41 and so on), for 0.5% each (1% for the Bestiary chance). Reaching 5% costs 145 points in total, and 10% costs 1,335. Past 10% each upgrade adds less: 0.25%, then 0.1% from 20%. Start with damage, which speeds up every kill, then life leech.
+
+**Weekly tasks:** 6 kill and 6 delivery tasks every Monday, drawn for you. Each gives half a level of experience up to level 82, and 1,994 × your level after that (about 183k at level 92). One kill task is "Any Creature", 1,000 kills of anything: it completes itself wherever you hunt. Deliveries ask for items you can buy on the Market, so they turn gold into experience: each one saves about 20 minutes of hunting at level 50 and 60 minutes at level 90. On your main, buy them when you have gold to spare. On a character you plan to sell, buy only the cheap ones (the [sorcerer 0 to 100 guide](../sorcerer/zero_to_100.md) shows the limit by level for a mage). Prices differ a lot between worlds: 20 Silver Poniards cost 74k on one and 256k on another.
+
+### Train your magic level while you're offline
+Your magic level decides how hard your spells hit. Use a **Training Statue** (in every big city's training school, and on Targuna; later, a bed in your house), pick **Magic Level + Shielding** and log out. Training starts after 10 minutes and runs up to 12 hours; the time comes back as you play. A new druid gains about 7 or 8 magic levels in the first 12 hours (roughly from 2 to 9 or 10). Hunting trains it much faster, because you spend a lot of mana. It's free, so do it every time you log out, from level 8.
+
+**Faster, for gold:** an **exercise rod** used on an exercise dummy (every training school has them) trains 300,000 mana of magic level in 17 minutes, about two weeks of offline training. Each costs about 347k gold from magic shop NPCs, or 25 TC in the Store, so leave them for when gold comes easily. The daily reward's training weapons are small free ones.
+
+### Levels 8 to 20: Targuna
+The tables start at level 20, because the first levels are best spent on **Targuna**, the island for levels 8 to 20: its quests are safe, its depot is a few seconds from its hunting grounds, and its monsters drop potions you'll use later. Train offline for 12 hours first, then do the three missions of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest). With the hunting you do along the way, they take you to about level 20.
+
+| Mission | Who starts it | Level | What you do | Reward |
+|---|---|---|---|---|
+| [An ancient enemy](https://tibia.fandom.com/wiki/Targuna_Quest/Spoiler#An_ancient_enemy) | Lizzie | any | Kill the Lizard Commander two floors down in the Hidden Lizard Temple | 1,500 experience, 2 platinum coins |
+| [A long lost treasure](https://tibia.fandom.com/wiki/Targuna_Quest/Spoiler#A_long_lost_treasure) | Sterling | 10 | On Aragonia, kill 20 pirates and use 10 tortoise eggs; bring Morla's map to Sterling, then dig at the marked place (bring a rope and a shovel) | 3,000 experience and an Adventurer Backpack |
+| [Burning Heat](https://tibia.fandom.com/wiki/Targuna_Quest/Spoiler#Burning_Heat) | Emiliana | 12 | Go down through the Crimson Court and beat the Herald of Fire | 5,000 experience and the Reliable Ram mount (give the turnips to the ram) |
+
+Targuna's Hidden Lizard Temple and Aragonia come back in the 30–70 lists, so you can return later. Before you leave Newhaven, the starting island, do the [Newhaven Quest](https://tibia.fandom.com/wiki/Newhaven_Quest) (1,600 experience and a Guardian Ring) and the [Newhaven Legion Helmet Quest](https://tibia.fandom.com/wiki/Newhaven_Legion_Helmet_Quest); you can't go back. On the mainland, [The Scatterbrained Sorcerer Quest](https://tibia.fandom.com/wiki/The_Scatterbrained_Sorcerer_Quest) (starts in Thais, 10,650 experience) is the best early one.
+
+### Promotion at level 20
+At **level 20**, with a premium account, buy your **promotion** for 20,000 gold to become an **Elder Druid**. The easiest place is King Tibianus III in Thais's castle; the rulers of Carlin, Kazordoon, Ankrahmun and Beregar and Rotem Valos at the Adventurers' Guild sell it too. Buy it as soon as you have the gold: you lose 30% less experience and skill when you die, regenerate faster, can learn promotion-only spells, and from level 51 get Wheel of Destiny points (Section 4). It pauses while your premium time is over.
+
+### Spells worth learning later
+The tables use only the basics, but a few spells make hunting calmer once you're used to them:
+- **Magic Shield** (`utamo vita`, level 14, 50 mana) is the most important one. For 3 minutes, damage hits your mana instead of your HP, up to 7 × magic level + 7.6 × level + 300: about 960 at level 50 with magic level 40, more than twice your HP. It costs mana potions, so recast it as soon as it breaks.
+- **Runes:** Avalanche (ice, level 30) and Stone Shower (earth, level 28) hit a big circle wherever you aim, good for groups you can't line up for a wave; Icicle (ice, 28) and Stalagmite (earth, 24) hit one monster. Every rune you use costs gold.
+- **Big area spells:** `exevo gran mas tera` (Wrath of Nature, level 55) and `exevo gran mas frigo` (Eternal Winter, level 60) hit a huge area around you once every 40 seconds. **Strong strikes:** `exori gran tera` (level 70) and `exori gran frigo` (level 80) hit one monster hard once every 8 seconds.
+- **`utani hur`** (level 14) makes you 30% faster, your best kiting tool, and a **Paralyse** rune (level 54) slows a dangerous monster down.
+- **Stances** (level 20, one at a time): **Elemental Synthesis** (`utito dru`) adds 10% of your magic level to your ice and earth spells, about 7% more damage at level 100; **Rejuvenation** adds 10% to your own healing, for hunting grounds that hit hard.
+- **Druid Familiar** (`utevo gran res dru`, level 200, 3,000 mana, once every 30 minutes): a summon for 15 minutes that draws monsters off you.
+- **Emergency items:** keep a **Stone Skin Amulet** (80% less physical and death damage for 5 hits) or a **Might Ring** (20% less damage for 20 hits) in your backpack, and put it on when a pull goes wrong. Each costs about 10–19k on the Market.
+
+### Reading the hunting ground tables
+- **Hunting ground:** the name links to the entrance on the tibiamaps.io map. ✓ means the hunting ground was tested inside that band (the notes give the level and the XP/h measured).
+- **Prep and Hunt:** the comfort grades, 0 to 3.
+- **XP/h and Loot/h:** estimated experience and gold per hour for the typical druid at the band's first and last level, without bonuses and before paying for potions. Each band lists the hunting grounds that suit its first level, then the ones that open later in the band (their notes start with "From level X"); the second number shows how much more they give as you level up. The notes of tested hunting grounds give the real results.
+- **Depot:** the nearest depot, how many squares you walk from it to the entrance, and about how long that takes. For islands and hidden areas it lists each step: the walk to the boat (or teleport), the trip, and the walk from where you arrive. A short trip makes a hunting ground more comfortable: more of your time goes to hunting, refilling and selling are quick, and leaving when things go wrong is easy. A mount makes every trip a bit faster: it adds 10 speed, about 5–8% faster walking. The easiest one is the Reliable Ram from Targuna's Burning Heat quest; riding a mount needs a premium account.
+- **Notes:** test results, how to get access, **Watch** (what makes the hunting ground less comfortable) and **Sells** (its most valuable drop).
+
+Under the gear line, **Unlock first** lists the quests the band's hunting grounds need (do them once, and those hunting grounds open up), and **Worth doing** points out the rare quest whose experience is worth the trip.
+
+Each band's title also shows roughly how long it takes to reach the next band: the experience between the two levels, divided level by level by the average XP/h of its **Good for XP** list at that level. It counts green stamina's +50% (the first 3 hours a day, premium account); XP boosts and prey make it faster, hunting past 3 hours a day slower.
+
+#### Level 20–40 (~19 hours to the next band)
+**Typical druid in this band:** magic level 18, Necrotic Rod. Good-value gear, each piece under ~17k: Focus Cape, Zaoan Legs, Warrior Helmet, Spellbook, Fur Boots, Platinum Amulet, Guardian Ring.
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Fibula Dungeon (-2)](https://tibiamaps.io/map#32171,32440,9:2) | 0 | 0 | ~18k–20k | ~3k–4k | Thais 232 / ~58 s, through the Fibula Tunnel to Fibula |  |
+| [Reptile and Crustacean Caves (Tiquanda)](https://tibiamaps.io/map#32590,32694,8:2) | 1 | 1 | ~17k–20k | ~3k–19k | Port Hope 95 / ~24 s | Plus a rare Bloody Pincers (~13k) about once every 5 hours, not counted in Loot/h. Plus a rare Turtle Shell (~14k) about once every 9 hours, not counted in Loot/h |
+| [Edron Rotworm Cave](https://tibiamaps.io/map#33213,31890,7:2) | 0 | 0 | ~16k–18k | ~3k | Edron 126 / ~32 s |  |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | 1 | 1 | ~45k | ~50k–55k | Targuna depot, on the island | From level 30. Lizards; the Lizard Statues inside cure their poison. Watch: Lizard Executioner hits 17% of HP. Sells: Lizard Tail |
+| [Fenrock (surface)](https://tibiamaps.io/map#32543,31290,7:2) | 0 | 0 | ~25k | ~35k | Yalahar 192 / ~48 s, Maris's boat to Fenrock | From level 30. Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Barbarian Headsplitter hits 29% of HP. Sells: Knife |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 | 1 | ~25k–30k | ~65k–85k | Venore, north-west of the city | From level 30. Watch: Valkyrie hits 29% of HP. Sells: Protective Charm |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Thais Wasp Dungeon](https://tibiamaps.io/map#32428,32315,7:2) | 0 | 0 | ~10k | ~75k | Thais 188 / ~47 s | Sells: Honeycomb |
+| [Swamp Troll Cave](https://tibiamaps.io/map#32938,32219,7:2) | 0 | 0 | ~10k–12k | ~55k–65k | Venore 262 / ~1.1 min | Sells: Medicine Pouch |
+| [Carlin Amazon Camp](https://tibiamaps.io/map#32422,31605,7:2) | 0 | 0 | ~14k–16k | ~40k–50k | Carlin 260 / ~1.1 min | Watch: Amazon hits 26% of HP. Sells: Protective Charm |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 | 1 | ~25k–30k | ~65k–85k | Venore, north-west of the city | From level 30. Watch: Valkyrie hits 29% of HP. Sells: Protective Charm |
+
+#### Level 40–60 (~29 hours to the next band)
+**Typical druid in this band:** magic level 32, Hailstorm Rod. Good-value gear, each piece under ~74k: Focus Cape, Zaoan Legs, Royal Helmet, Spellbook of Warding, Boots of Haste, Platinum Amulet, Guardian Ring.
+
+**Unlock first:** [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (for Buddel's boat, or walk over the Formorgar Glacier, for Bittermor barbarians).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | 1 | 1 | ~65k | ~80k | Targuna, then Sterling's sea turtle (free) | Pirates; part of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest). Sells: Gold Tooth |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | 1 | 1 | ~45k | ~55k | Targuna depot, on the island | Lizards; the Lizard Statues inside cure their poison. Sells: Lizard Tail |
+| [Thais Wolf Den](https://tibiamaps.io/map#32505,32283,7:2) | 0 | 0 | ~40k | ~11k | Thais 236 / ~59 s | Rough estimate: no spawn data for this place. Sells: Arrow |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 | 1 | ~50k | ~140k | Venore, north-west of the city | From level 50. Watch: Valkyrie hits 22% of HP. Sells: Protective Charm |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 | 1 | ~50k | ~180k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | From level 50. Barbarians, winter wolves and mammoths, like Ragnir; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Watch: Barbarian Headsplitter hits 22% of HP. Sells: Winter Wolf Fur |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~20k–35k | ~135k–225k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 | 1 | ~25k–45k | ~105k–170k | Svargrond, on foot over the ice | Watch: Mammoth hits 16% of HP. Sells: Winter Wolf Fur |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 | 1 | ~30k–50k | ~85k–140k | Venore, north-west of the city | Watch: Valkyrie hits 25% of HP. Sells: Protective Charm |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 | 1 | ~50k | ~180k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | From level 50. Barbarians, winter wolves and mammoths, like Ragnir; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Watch: Barbarian Headsplitter hits 22% of HP. Sells: Winter Wolf Fur |
+
+#### Level 60–80 (~45 hours to the next band)
+**Typical druid in this band:** magic level 46, Hailstorm Rod. Good-value gear, each piece under ~88k: Focus Cape, Zaoan Legs, Jade Hat, Spellbook of Lost Souls, Badger Boots, Platinum Amulet, Butterfly Ring.
+
+**Unlock first:** [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (for Buddel's boat, or walk over the Formorgar Glacier, for Bittermor barbarians).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forest Furies (Forsaken Mine)](https://tibiamaps.io/map#32648,31732,7:2) | 1 | 1 | ~65k–80k | ~130k–165k | Ab'Dendriel 84 / ~21 s | Rough estimate: no spawn data for this place. Only some days: the mine changes daily (Rorcs, Forest Furies, Cyclopes or Lost Dwarves). Watch: Wilting Leaf Golem hits 28% of HP, slows or summons. Sells: Elven Hoof |
+| [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | 1 | 1 | ~65k–70k | ~80k–85k | Targuna, then Sterling's sea turtle (free) | Pirates; part of the [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest). Sells: Gold Tooth |
+| [Tarantula Caves (Port Hope)](https://tibiamaps.io/map#32726,32794,7:2) | 1 | 1 | ~50k–65k | ~55k–70k | Port Hope 219 / ~55 s | Poison: carry Cure Poison. Watch: needs Cure Poison. Sells: Centipede Leg |
+| [Edron Orc Cave](https://tibiamaps.io/map#33173,31901,7:2) | 1 | 1 | ~75k | ~140k | Edron 138 / ~35 s | From level 70. Orcs; orc shamans summon snakes. Watch: summoners. Sells: Broken Shamanic Staff |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~35k | ~225k–245k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 | 1 | ~50k–55k | ~180k–195k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | Barbarians, winter wolves and mammoths, like Ragnir; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Watch: Barbarian Headsplitter hits 19% of HP. Sells: Winter Wolf Fur |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 | 1 | ~45k–50k | ~170k–195k | Svargrond, on foot over the ice | Sells: Winter Wolf Fur |
+
+#### Level 80–100 (~65 hours to the next band)
+**Typical druid in this band:** magic level 58, Glacial Rod. Good-value gear, each piece under ~123k: Calopteryx Cape, Zaoan Legs, Jade Hat, Spellbook of Dark Mysteries, Oriental Shoes, Gearwheel Chain, Butterfly Ring.
+
+**Unlock first:** [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (for Buddel's boat, or walk over the Formorgar Glacier, for Bittermor barbarians).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [The Cave](https://tibiamaps.io/map#32534,31629,7:2) | 1 | 1 | ~85k | ~135k–140k | Carlin 349 / ~1.5 min | Watch: Pirate Marauder hits 20% of HP. Sells: Stone Skin Amulet |
+| [Forest Furies (Forsaken Mine)](https://tibiamaps.io/map#32648,31732,7:2) | 1 | 1 | ~80k–85k | ~165k–175k | Ab'Dendriel 84 / ~21 s | Rough estimate: no spawn data for this place. Only some days: the mine changes daily (Rorcs, Forest Furies, Cyclopes or Lost Dwarves). Watch: Wilting Leaf Golem hits 23% of HP, slows or summons. Sells: Elven Hoof |
+| [Mount Sternum](https://tibiamaps.io/map#32494,32072,7:2) | 1 | 1 | ~75k | ~30k | Thais 297 / ~1.2 min | Sells: Elvish Talisman |
+| [Edron Orc Cave](https://tibiamaps.io/map#33173,31901,7:2) | 1 | 1 | ~75k | ~140k | Edron 138 / ~35 s | From level 90. Orcs; orc shamans summon snakes. Watch: summoners. Sells: Broken Shamanic Staff |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~35k | ~245k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 | 1 | ~50k | ~195k | Svargrond, on foot over the ice | Sells: Winter Wolf Fur |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 | 1 | ~55k | ~195k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | Barbarians, winter wolves and mammoths, like Ragnir; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Watch: Barbarian Headsplitter hits 16% of HP. Sells: Winter Wolf Fur |
+
+#### Level 100–150 (~192 hours to the next band)
+**Typical druid in this band:** magic level 68, Glacial Rod. Good-value gear, each piece under ~135k: Calopteryx Cape, Zaoan Legs, Jade Hat, Spellbook of Dark Mysteries, Oriental Shoes, Gearwheel Chain, Butterfly Ring.
+
+**Unlock first:** [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (for Buddel's boat, or walk over the Formorgar Glacier, for Ragnir barbarians, Krimhorn barbarians (surface), Bittermor barbarians).
+
+**Worth doing:** [Vampire Hunter Quest](https://tibia.fandom.com/wiki/Vampire_Hunter_Quest) (186,000 experience).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 1 | 1 | ~155k–165k | ~80k–90k | Ankrahmun 351 / ~1.5 min | Watch: Acolyte of the Cult hits 26% of HP, summoners. Sells: Rope Belt |
+| [Forest Furies (Forsaken Mine)](https://tibiamaps.io/map#32648,31732,7:2) | 1 | 1 | ~85k–110k | ~175k–220k | Ab'Dendriel 84 / ~21 s | Rough estimate: no spawn data for this place. Only some days: the mine changes daily (Rorcs, Forest Furies, Cyclopes or Lost Dwarves). Watch: Wilting Leaf Golem hits 19% of HP, slows or summons. Sells: Elven Hoof |
+| [The Cave](https://tibiamaps.io/map#32534,31629,7:2) | 1 | 1 | ~85k–90k | ~140k–150k | Carlin 349 / ~1.5 min | Watch: Pirate Marauder hits 17% of HP. Sells: Stone Skin Amulet |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 1 | 1 | ~100k–105k | ~120k–130k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | From level 110. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Sells: Winter Wolf Fur |
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 1 | 1 | ~100k | ~45k–50k | Darashia 261 / ~1.1 min | From level 110. Watch: Minotaur Mage hits 31% of HP. Sells: Flask of Embalming Fluid |
+| [Krimhorn barbarians (surface)](https://tibiamaps.io/map#32028,31397,7:2) | 1 | 1 | ~105k | ~60k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 109 / ~27 s | From level 120. Ice witches; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Sells: Knife |
+| [Beregar Mines](https://tibiamaps.io/map#32611,31501,14:2) | 1 | 1 | ~135k–140k | ~45k | Yalahar 192 / ~48 s, Maris's boat to Fenrock, then down through the Fenrock caves to Beregar (ore wagons once you've been there) | From level 130. Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Dwarf Geomancer hits 20% of HP. Sells: Battle Shield |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 | 1 | ~125k | ~245k | Carlin 173 / ~45 s | From level 130. Elven Hoofs; easy monsters: nothing flees, heals, summons or keeps its distance. Watch: Wilting Leaf Golem hits 16% of HP. Sells: Elven Hoof |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 1 | 1 | ~150k | ~155k | Liberty Bay 82 / ~20 s | From level 140. Coryms below Liberty Bay. Watch: Corym Vanguard hits 26% of HP. Sells: Cheese Cutter |
+| [Carlin Corym Cave](https://tibiamaps.io/map#32361,31826,11:2) | 1 | 1 | ~145k | ~145k | Carlin 64 / ~15 s | From level 140. Coryms, like the Venore and Tiquanda Corym Caves. Watch: Corym Vanguard hits 26% of HP. Sells: Cheese Cutter |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~35k–40k | ~245k–270k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 | 1 | ~50k–60k | ~195k–230k | Svargrond, on foot over the ice | Sells: Winter Wolf Fur |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 | 1 | ~55k–60k | ~195k–210k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | Barbarians, winter wolves and mammoths, like Ragnir; Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), or walk over the Formorgar Glacier. Sells: Winter Wolf Fur |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 1 | 1 | ~90k | ~260k | Yalahar 95 / ~24 s | From level 110. Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Elf Arcanist hits 29% of HP. Sells: Elvish Talisman |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 | 1 | ~125k | ~245k | Carlin 173 / ~45 s | From level 130. Elven Hoofs; easy monsters: nothing flees, heals, summons or keeps its distance. Watch: Wilting Leaf Golem hits 16% of HP. Sells: Elven Hoof |
+
+#### Level 150–200 (~296 hours to the next band)
+**Typical druid in this band:** magic level 84, Glacial Rod. Good-value gear, each piece under ~164k: Calopteryx Cape, Gill Legs, Jade Hat, Spellbook of Vigilance, Oriental Shoes, Gearwheel Chain, Butterfly Ring.
+
+**Worth doing:** [Cults of Tibia Quest](https://tibia.fandom.com/wiki/Cults_of_Tibia_Quest) (325,000 experience; a long quest with bosses).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 1 | 1 | ~165k–195k | ~90k–105k | Ankrahmun 351 / ~1.5 min | Watch: Acolyte of the Cult hits 19% of HP, summoners. Sells: Rope Belt |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 1 | 1 | ~150k–170k | ~155k–175k | Liberty Bay 82 / ~20 s | Coryms below Liberty Bay. Watch: Corym Vanguard hits 25% of HP. Sells: Cheese Cutter |
+| [Carlin Corym Cave](https://tibiamaps.io/map#32361,31826,11:2) | 1 | 1 | ~145k–170k | ~145k–170k | Carlin 64 / ~15 s | Coryms, like the Venore and Tiquanda Corym Caves. Watch: Corym Vanguard hits 25% of HP. Sells: Cheese Cutter |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 1 | 1 | ~155k–190k | ~170k–205k | Venore 108 / ~25 s | From level 170. Watch: Corym Vanguard hits 22% of HP. Sells: Cheese Cutter |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 1 | 1 | ~185k–195k | ~190k–205k | Port Hope 76 / ~20 s | From level 180. Watch: Corym Vanguard hits 21% of HP. Sells: Cheese Cutter |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~40k | ~270k–290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 1 | 1 | ~90k | ~260k–265k | Yalahar 95 / ~24 s | Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Elf Arcanist hits 23% of HP. Sells: Elvish Talisman |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 | 1 | ~125k–150k | ~245k–255k | Carlin 173 / ~45 s | Elven Hoofs; easy monsters: nothing flees, heals, summons or keeps its distance. Sells: Elven Hoof |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 1 | 1 | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | From level 170. Swamplings and Forest Fury Camp's leaf golems. Watch: Haunted Treeling hits 28% of HP, slows or summons. Sells: Piece of Swampling Wood |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | 1 | 1 | ~135k–140k | ~265k | Edron 269 / ~1.1 min | From level 190. Ghouls, skeletons, mummies and crypt shamblers, near Stonehome. Sells: Flask of Embalming Fluid |
+
+#### Level 200+
+**Typical druid in this band:** magic level 95, Glacial Rod. Good-value gear, each piece under ~177k: Living Armor, Gill Legs, Jade Hat, Spellbook of Vigilance, Oriental Shoes, Gearwheel Chain, Butterfly Ring.
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Iksupan Last Stand](https://tibiamaps.io/map#34062,31706,9:2) | 0 | 0 | ~220k | ~60k | not computed | Rough estimate: no spawn data for this place |
+| [Iksupan Occupied Sanctuary](https://tibiamaps.io/map#34071,31484,11:2) | 0 | 0 | ~220k | ~60k | not computed | Rough estimate: no spawn data for this place |
+| [Bulltaur Lair](https://tibiamaps.io/map#32883,32363,8:2) | 0 | 0 | ~200k | ~65k | not computed | Rough estimate: no spawn data for this place |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Deep Desert](https://tibiamaps.io/map#33106,32383,7:2) | 0 | 0 | ~14k | ~305k | Darashia 179 / ~45 s | Sells: Sandcrawler Shell |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 1 | 1 | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: Haunted Treeling hits 24% of HP, slows or summons. Sells: Piece of Swampling Wood |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 | 1 | ~40k | ~290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Swamplings and Forest Fury Camp's leaf golems. Watch: slows or summons. Sells: Piece of Swampling Wood |
+
+## Section 1a: Invisibility
+From level 35 you can cast **`utana vid`** (440 mana), which makes you invisible for 3 minutes and 20 seconds. Many monsters can't see invisible players, so they simply ignore you. Players report that these monsters don't attack you or call helpers even while you're hitting them. Cyclops, forest furies, gloom wolves, amazons and barbarians are some of them. Stronger monsters, like dragons and dwarf guards, can see invisible players and attack you as usual.
+
+Before level 35, a **Stealth Ring** does the same for 10 minutes. It costs about 800–1,500 gold on the Market, depending on the world.
+
+It has its own section because it's one more thing to watch: you have to recast it before it runs out. It changes less for a druid than the ring does for a knight, because kiting already keeps most melee hits away, but it can turn a hunting ground full of spear throwers or spell casters into an easy one. You can use it on top of any later section.
+
+### Using it
+1. **Cast `utana vid` before you walk into the spawn.** Keep an eye on the timer and recast before it runs out. If it ends in the middle of a group, they all attack you at once.
+2. **Walk to the monsters.** Monsters that can't see you won't follow you, so you can't gather a group. Walk up to them and attack. Waves still hit every monster in front of you.
+3. **Try one monster first** the first time, to be sure it really ignores you.
+4. You can't log out right away while these monsters are on your screen, even while invisible.
+
+### What it changes
+- It helps most where the common monsters hit from range or cast spells but can't see invisible players.
+- Monsters that can't see you never move, so you lose time walking from one to the next. The tables count that only roughly.
+- **Above level 100** little changes: most monsters worth hunting there can see invisible players.
+
+### Easy quests with invisibility
+Several old item quests are guarded mostly by monsters that can't see you, so invisibility turns them into a walk. They give gear and gold, not experience. Before level 35, use a Stealth Ring:
+
+| Quest | Level | Reward | Still sees you |
+|---|---|---|---|
+| [Mintwallin Cyclops Quest](https://tibia.fandom.com/wiki/Mintwallin_Cyclops_Quest) | 25+ | Chain Armor, Chain Helmet, a Small Diamond | Minotaur Mages |
+| [Noble Armor Quest](https://tibia.fandom.com/wiki/Noble_Armor_Quest) | 35+ | Noble Armor and Crown Helmet | Ghouls |
+| [Geomancer Quest](https://tibia.fandom.com/wiki/Geomancer_Quest) | 45+ | Dwarven Ring and two gems | the Dwarf Geomancer at the end |
+
+Keep away from the monsters in the last column.
+
+### Reading the Section 1a tables
+Like Section 2, these tables grade the hunting grounds with invisibility and list the 3 best for XP and the 3 best for gold per band. They only take hunting grounds where this lowers Prep and Hunt by 2 or more in total, or that Section 1 leaves out. The grades show the change, for example "2 → **0**". A dash ("– → 0") means the hunting ground isn't in Section 1 at all, because without invisibility it's too annoying. "Can't see you" names the main monsters that will ignore you; "Still" names the strongest one that can still hit you.
+
+The XP and loot numbers use the same killing speed as Section 1. Real results may be different: you can't gather groups, but you also never stop to heal.
+
+#### Level 20–40 with invisibility (~11 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | 2 → **0** | 2 → **0** | ~55k–65k | ~50k–80k | Targuna, then Sterling's sea turtle (free) | Can't see you: Pirate Navigator, Pirate Gunner, Pirate Cook, Pirate Quartermaster. Sells: Gold Tooth |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | 2 → **0** | 2 → **0** | ~45k | ~50k–55k | Targuna depot, on the island | Can't see you: Lizard Henchman, Lizard Executioner, Lizard Magician, Lizard Swordmaster. Sells: Lizard Tail |
+| [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | 2 → **0** | 2 → **0** | ~40k–60k | ~20k–25k | Targuna, portal in Emiliana's house | Plus a rare Might Ring (~14k) about once every 7 hours, not counted in Loot/h. Can't see you: Infernoid Blob, Infernoid Hound, Infernoid Soul. Sells: Infernoid Ember |
+| [Forsaken Mine, Cyclopes (Ab'Dendriel)](https://tibiamaps.io/map#32648,31732,7:2) | 3 → **0** | 3 → **0** | ~45k | ~11k–12k | Ab'Dendriel 84 / ~20 s | From level 30. Can't see you: Cyclops, Cyclops Drone. Sells: Cyclops Toe |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Amazon Tower](https://tibiamaps.io/map#32355,31645,7:2) | 2 → **1** | 2 → **1** | ~25k | ~60k–70k | Carlin 195 / ~49 s | Can't see you: Amazon, Valkyrie. Sells: Protective Charm |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 2 → **1** | 2 → **1** | ~20k–30k | ~60k–85k | Venore, north-west of the city | Can't see you: Amazon, Valkyrie. Sells: Protective Charm |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | 2 → **0** | 2 → **0** | ~45k | ~50k–55k | Targuna depot, on the island | Can't see you: Lizard Henchman, Lizard Executioner, Lizard Magician, Lizard Swordmaster. Sells: Lizard Tail |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 2 → **1** | 2 → **1** | ~17k–20k | ~115k–135k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | From level 30. Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 2 → **0** | 2 → **0** | ~20k–25k | ~95k–105k | Svargrond, on foot over the ice | From level 30. Can't see you: Badger, Mammoth, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+
+#### Level 40–60 with invisibility (~21 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | 1 → **0** | 1 → **0** | ~65k | ~80k | Targuna, then Sterling's sea turtle (free) | Can't see you: Pirate Navigator, Pirate Gunner, Pirate Cook, Pirate Quartermaster. Sells: Gold Tooth |
+| [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | 2 → **0** | 2 → **0** | ~60k | ~25k | Targuna, portal in Emiliana's house | Can't see you: Infernoid Blob, Infernoid Hound, Infernoid Soul. Sells: Infernoid Ember |
+| [Upper Spike](https://tibiamaps.io/map#32246,32601,8:2) | 3 → **1** | 3 → **1** | ~60k | ~100k | Darashia 99 / ~25 s, then Gnomegate teleport, then The Spike | Can't see you: Crypt Shambler, Demon Skeleton, Gargoyle. Still: Mummy hits 34% of HP. Sells: Flask of Embalming Fluid |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **0** | 2 → **0** | ~80k | ~100k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | From level 50. Can't see you: Barbarian Bloodwalker, Barbarian Headsplitter, Barbarian Skullhunter, Mammoth, Winter Wolf. Sells: Winter Wolf Fur |
+| [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | 2 → **1** | 2 → **1** | ~80k | ~30k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 139 / ~35 s | From level 50. Can't see you: Dwarf, Dwarf Soldier. Still: Dwarf Guard hits 18% of HP. Sells: Battle Shield |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **0** | 2 → **0** | ~80k–85k | ~150k–160k | Carlin 173 / ~45 s | From level 50. Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~20k–35k | ~135k–225k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **0** | 2 → **0** | ~55k–85k | ~110k–160k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~25k–45k | ~105k–170k | Svargrond, on foot over the ice | Can't see you: Badger, Mammoth, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 → **0** | 1 → **0** | ~50k | ~180k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | From level 50. Can't see you: Badger, Barbarian Headsplitter, Barbarian Skullhunter, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+
+#### Level 60–80 with invisibility (~35 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **0** | 2 → **0** | ~85k–100k | ~160k–195k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **0** | 2 → **0** | ~80k–90k | ~100k–115k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | Can't see you: Barbarian Bloodwalker, Barbarian Headsplitter, Barbarian Skullhunter, Mammoth, Winter Wolf. Sells: Winter Wolf Fur |
+| [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | 2 → **1** | 2 → **1** | ~80k–90k | ~30k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 139 / ~35 s | Can't see you: Dwarf, Dwarf Soldier. Still: Dwarf Guard hits 16% of HP. Sells: Battle Shield |
+| [Krimhorn barbarians (surface)](https://tibiamaps.io/map#32028,31397,7:2) | 2 → **0** | 2 → **0** | ~90k | ~50k–55k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 109 / ~27 s | From level 70. Can't see you: Barbarian Bloodwalker, Barbarian Headsplitter, Barbarian Skullhunter. Still: Barbarian Brutetamer hits 21% of HP. Sells: Knife |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~35k | ~225k–245k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 → **0** | 1 → **0** | ~50k–55k | ~180k–195k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | Can't see you: Badger, Barbarian Headsplitter, Barbarian Skullhunter, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~45k–50k | ~170k–195k | Svargrond, on foot over the ice | Can't see you: Badger, Mammoth, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+
+#### Level 80–100 with invisibility (~30 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **0** | 3 → **0** | ~235k–240k | ~130k–200k | Venore 98 / ~25 s | Can't see you: Stonerefiner. Sells: Stonerefiner's Skull |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~140k | ~150k | Venore 108 / ~25 s | Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 40% of HP. Sells: Cheese Cutter |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 2 → **1** | 2 → **1** | ~135k–155k | ~75k–80k | Ankrahmun 351 / ~1.5 min | Can't see you: Cobra, Lizard Templar. Still: Acolyte of the Cult hits 31% of HP. Sells: Rope Belt |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~35k | ~245k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **0** | 2 → **0** | ~100k | ~195k–220k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~50k | ~195k | Svargrond, on foot over the ice | Can't see you: Badger, Mammoth, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~95k | ~250k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | From level 90. Can't see you: Bug, Wilting Leaf Golem. Still: Haunted Treeling hits 46% of HP. Sells: Piece of Swampling Wood |
+
+#### Level 100–150 with invisibility (~136 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **0** | 3 → **0** | ~240k–260k | ~200k–215k | Venore 98 / ~25 s | Can't see you: Stonerefiner. Sells: Stonerefiner's Skull |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~140k–155k | ~150k–170k | Venore 108 / ~25 s | Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 34% of HP. Sells: Cheese Cutter |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 2 → **1** | 2 → **1** | ~135k–150k | ~130k–155k | Liberty Bay 82 / ~20 s | Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 34% of HP. Sells: Cheese Cutter |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~160k–165k | ~165k–170k | Port Hope 76 / ~20 s | From level 110. Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 32% of HP. Sells: Cheese Cutter |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~95k–110k | ~250k–300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Wilting Leaf Golem. Still: Haunted Treeling hits 43% of HP. Sells: Piece of Swampling Wood |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~35k–40k | ~245k–270k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **0** | 2 → **0** | ~100k–125k | ~220k–245k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+
+#### Level 150–200 with invisibility (~274 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **0** | 2 → **0** | ~260k | ~215k | Venore 98 / ~25 s | Can't see you: Stonerefiner. Sells: Stonerefiner's Skull |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~165k–195k | ~170k–205k | Port Hope 76 / ~20 s | Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 25% of HP. Sells: Cheese Cutter |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~155k–190k | ~170k–205k | Venore 108 / ~25 s | Can't see you: Corym Charlatan, Corym Skirmisher. Still: Corym Vanguard hits 25% of HP. Sells: Cheese Cutter |
+| [Dryad Gardens (Cormaya)](https://tibiamaps.io/map#33264,32014,7:2) | 2 → **1** | 2 → **1** | ~140k–150k | ~150k–165k | Edron + boat to Cormaya | From level 170. Can't see you: Leaf Golem, Wilting Leaf Golem. Still: Haunted Treeling hits 28% of HP. Sells: Dowser |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 → **0** | 1 → **0** | ~135k–150k | ~245k–255k | Carlin 173 / ~45 s | From level 180. Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Wilting Leaf Golem. Still: Haunted Treeling hits 31% of HP. Sells: Piece of Swampling Wood |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~40k | ~270k–290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 → **0** | 1 → **0** | ~125k–150k | ~245k–255k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | From level 170. Can't see you: Badger, Mammoth, Frost Troll, Winter Wolf. Sells: Winter Wolf Fur |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **0** | 2 → **0** | ~260k | ~215k | Venore 98 / ~25 s | From level 180. Can't see you: Stonerefiner. Sells: Stonerefiner's Skull |
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~105k | ~215k–220k | Venore 207 / ~50 s | From level 190. Still: Elf Arcanist hits 18% of HP. Sells: Elvish Talisman |
+
+#### Level 200+ with invisibility
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **0** | 2 → **0** | ~260k | ~215k | Venore 98 / ~25 s | Can't see you: Stonerefiner. Sells: Stonerefiner's Skull |
+| [Dryad Gardens (Cormaya)](https://tibiamaps.io/map#33264,32014,7:2) | 2 → **1** | 2 → **1** | ~150k | ~165k | Edron + boat to Cormaya | Can't see you: Leaf Golem, Wilting Leaf Golem. Still: Haunted Treeling hits 24% of HP. Sells: Dowser |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 → **0** | 1 → **0** | ~150k | ~255k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~40k | ~290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Can't see you: Bug, Leaf Golem. Sells: Piece of Swampling Wood |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 → **0** | 1 → **0** | ~150k | ~255k | Carlin 173 / ~45 s | Can't see you: Leaf Golem, Forest Fury, Wilting Leaf Golem. Sells: Elven Hoof |
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~105k | ~220k | Venore 207 / ~50 s | Still: Elf Arcanist hits 18% of HP. Sells: Elvish Talisman |
+
+## Section 1b: Hunting grounds behind quests
+The other sections leave out every hunting ground that needs a quest first, because quests take time and many players find them a chore. Two don't count: the Targuna Quest, which everyone on the island does anyway, and starting The New Frontier Quest, which is only talking to Ongulf. This section lists those hunting grounds, graded like Section 1, with the same two lists per band. When Section 1a makes one of them easier, its note says so.
+
+### Access quests
+The quests these hunting grounds need, in the order you'll first need them, so you can do each one while you're nearby. **Part needed** is how much of the quest opens the hunting ground: you rarely need the whole quest. The quest names link to TibiaWiki for the walkthrough. Each band's **Unlock first** line names the quests that band adds.
+
+| Quest | Part needed: hunting grounds it opens | First needed | Premium | Where |
+|---|---|---|---|---|
+| [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) | for Buddel's boat, TibiaWiki suggests level 25 for the quest: Tyrsung, Jotunar, Hrodmir Stone Golem Caves, Tyrsung Furrier Camp<br>needed before the Ice Islands Quest, TibiaWiki suggests level 25 for the quest: Nibelor<br>for Buddel's boat, or walk over the Formorgar Glacier, TibiaWiki suggests level 25 for the quest: Bittermor barbarians, Ragnir barbarians, Krimhorn barbarians (surface) | 20–40 | yes | Svargrond |
+| [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | "Nibelor 2" mission started, TibiaWiki suggests level 130+ for the quest: Tyrsung, Jotunar, Tyrsung Furrier Camp<br>first mission: Nibelor | 20–40 | yes | Svargrond |
+| [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) | Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold: Meriana Gargoyle Cave<br>Access to Nargor part, after Access to Meriana: five errands in Sabrehaven (100 Bread, a Whisper Beer, a letter, an Atlas, 5 Pirate Voodoo Dolls), then ask Duncan for a mission; no level needed: Nargor | 20–40 | yes | Liberty Bay |
+| [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) | mission 6 started, which opens the Cemetery Quarter gate: Cemetery Quarter (-2) | 100–150 | partly | Edron |
+| [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) | for the caverns, TibiaWiki suggests level 40 for the quest: Treasure Island (-1 to -3) | 150–200 | yes | Treasure Island |
+
+#### Level 20–40 behind quests (~18 hours to the next band)
+
+**Unlock first:** [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (for Buddel's boat, for Tyrsung, Jotunar, Hrodmir Stone Golem Caves; TibiaWiki suggests level 25 for the quest), [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) ("Nibelor 2" mission started, for Tyrsung, Jotunar; TibiaWiki suggests level 130+ for the quest), [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (needed before the Ice Islands Quest, for Nibelor; TibiaWiki suggests level 25 for the quest), [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (first mission, for Nibelor), [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold, for Meriana Gargoyle Cave).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Tyrsung](https://tibiamaps.io/map#32374,31311,7:2) | 2 | 2 | ~25k–30k | ~7k–12k | Svargrond 63 / ~16 s, Buddel's boat to Tyrsung, then 135 / ~34 s | Plus a rare Battle Shield (~1k) about once every 4 hours, not counted in Loot/h. Plus a rare Mammoth Tusk (~2k) about once every 12 hours, not counted in Loot/h. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the "Nibelor 2" mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) started. Watch: Frost Giant hits 59% of HP. Sells: Ice Cube. With invisibility: Prep 0, Hunt 2 |
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~6k–7k | ~90k–100k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Jotunar](https://tibiamaps.io/map#32385,31269,7:2) | 2 | 2 | ~35k | ~12k–13k | Svargrond 63 / ~16 s, Buddel's boat to Tyrsung, then 90 / ~22 s | From level 30. Plus a rare Mammoth Tusk (~2k) about once every 10 hours, not counted in Loot/h. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the "Nibelor 2" mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) started. Watch: Frost Giant hits 49% of HP. Sells: Ice Cube. With invisibility: Prep 0, Hunt 0 |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 2 | 2 | ~30k–55k | ~50k–95k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | From level 30. Plus a rare Bloody Pincers (~13k) about once every 7 hours, not counted in Loot/h. Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Thornback Tortoise hits 19% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 2 | 2 | ~30k–50k | ~30k–45k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | From level 30. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Watch: Stone Golem hits 19% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~6k–7k | ~90k–100k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Tyrsung](https://tibiamaps.io/map#32374,31311,7:2) | 2 | 2 | ~25k–30k | ~7k–12k | Svargrond 63 / ~16 s, Buddel's boat to Tyrsung, then 135 / ~34 s | Plus a rare Battle Shield (~1k) about once every 4 hours, not counted in Loot/h. Plus a rare Mammoth Tusk (~2k) about once every 12 hours, not counted in Loot/h. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the "Nibelor 2" mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) started. Watch: Frost Giant hits 59% of HP. Sells: Ice Cube. With invisibility: Prep 0, Hunt 2 |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 2 | 2 | ~30k–55k | ~50k–95k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | From level 30. Plus a rare Bloody Pincers (~13k) about once every 7 hours, not counted in Loot/h. Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Thornback Tortoise hits 19% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 2 | 2 | ~30k–50k | ~30k–45k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | From level 30. Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Watch: Stone Golem hits 19% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 40–60 behind quests (~33 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~55k–85k | ~95k–150k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Thornback Tortoise hits 16% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~50k–70k | ~45k–65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Watch: Stone Golem hits 16% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~7k–13k | ~100k–190k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~7k–13k | ~100k–190k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~55k–85k | ~95k–150k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Thornback Tortoise hits 16% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~50k–70k | ~45k–65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Watch: Stone Golem hits 16% of HP. Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 60–80 behind quests (~45 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~85k–100k | ~150k–170k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Tyrsung](https://tibiamaps.io/map#32374,31311,7:2) | 1 | 1 | ~45k–60k | ~19k–25k | Svargrond 63 / ~16 s, Buddel's boat to Tyrsung, then 135 / ~34 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the "Nibelor 2" mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) started. Watch: Frost Giant hits 33% of HP. Sells: Ice Cube. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~13k–14k | ~190k–200k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~85k–100k | ~150k–170k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 80–100 behind quests (~72 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~100k | ~170k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Tyrsung Furrier Camp](https://tibiamaps.io/map#32363,31338,7:2) | 1 | 1 | ~50k | ~35k | Svargrond 63 / ~16 s, Buddel's boat to Tyrsung, then 133 / ~33 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the "Nibelor 2" mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) started. Watch: Pirate Marauder hits 20% of HP. Sells: Knife |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~14k | ~200k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~100k | ~170k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 100–150 behind quests (~285 hours to the next band)
+
+**Unlock first:** [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) (mission 6 started, which opens the Cemetery Quarter gate, for Cemetery Quarter (-2)).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~100k–135k | ~170k–245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Cemetery Quarter (-2)](https://tibiamaps.io/map#32761,31077,9:2) | 1 | 1 | ~70k | ~90k | Yalahar, in the Cemetery Quarter | Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Crypt Shambler hits 19% of HP. Sells: Rotten Piece of Cloth. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~14k–15k | ~200k–210k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~100k–135k | ~170k–245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Cemetery Quarter (-2)](https://tibiamaps.io/map#32761,31077,9:2) | 1 | 1 | ~70k | ~90k | Yalahar, in the Cemetery Quarter | Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Watch: Crypt Shambler hits 19% of HP. Sells: Rotten Piece of Cloth. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 150–200 behind quests (~463 hours to the next band)
+
+**Unlock first:** [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) (for the caverns, for Treasure Island (-1 to -3)), [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Nargor part, after Access to Meriana: five errands in Sabrehaven (100 Bread, a Whisper Beer, a letter, an Atlas, 5 Pirate Voodoo Dolls), then ask Duncan for a mission; no level needed, for Nargor).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~135k–145k | ~245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Cemetery Quarter (-2)](https://tibiamaps.io/map#32761,31077,9:2) | 1 | 1 | ~70k | ~90k | Yalahar, in the Cemetery Quarter | Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Sells: Rotten Piece of Cloth. With invisibility: Prep 0, Hunt 0 |
+| [Hrodmir Stone Golem Caves](https://tibiamaps.io/map#32065,31194,7:2) | 1 | 1 | ~70k | ~65k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 163 / ~41 s | Buddel's boat needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Treasure Island (-1 to -3)](https://tibiamaps.io/map#32156,32948,8:2) | 1 | 1 | ~90k–100k | ~140k–160k | Liberty Bay 85 / ~21 s, boat from the docks, then 54 / ~14 s | From level 160. The caverns need the [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) each visit. Sells: Half-Eaten Brain |
+| [Nargor](https://tibiamaps.io/map#31994,32860,7:2) | 1 | 1 | ~130k–135k | ~105k–115k | Liberty Bay 9 / ~2 s, Captain Waverider (say "peg leg"), then Sebastian's boat to Nargor | From level 180. Needs the Access to Nargor part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Pirate Cutthroat hits 17% of HP, summoners. Sells: Hook |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~135k–145k | ~245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~15k–16k | ~210k–225k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Cemetery Quarter (-2)](https://tibiamaps.io/map#32761,31077,9:2) | 1 | 1 | ~70k | ~90k | Yalahar, in the Cemetery Quarter | Your first trip to Yalahar needs Wyrdin's mission in Edron (Explorer Society Novice, then Captain Max's boat from Liberty Bay), and Captain Karith sails back out only after his Searoutes around Yalahar mission (5 souvenirs from other cities). Sells: Rotten Piece of Cloth. With invisibility: Prep 0, Hunt 0 |
+| [Treasure Island (-1 to -3)](https://tibiamaps.io/map#32156,32948,8:2) | 1 | 1 | ~90k–100k | ~140k–160k | Liberty Bay 85 / ~21 s, boat from the docks, then 54 / ~14 s | From level 160. The caverns need the [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) each visit. Sells: Half-Eaten Brain |
+
+#### Level 200+ behind quests
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~145k | ~245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Nargor](https://tibiamaps.io/map#31994,32860,7:2) | 1 | 1 | ~135k | ~115k | Liberty Bay 9 / ~2 s, Captain Waverider (say "peg leg"), then Sebastian's boat to Nargor | Needs the Access to Nargor part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Watch: Pirate Cutthroat hits 16% of HP, summoners. Sells: Hook |
+| [Treasure Island (-1 to -3)](https://tibiamaps.io/map#32156,32948,8:2) | 1 | 1 | ~100k | ~160k | Liberty Bay 85 / ~21 s, boat from the docks, then 54 / ~14 s | The caverns need the [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) each visit. Sells: Half-Eaten Brain |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | 1 | 1 | ~145k | ~245k | Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | Boat from Liberty Bay; Stone Wings; Needs the Access to Meriana part of [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest). Sells: Stone Wing. With invisibility: Prep 0, Hunt 0 |
+| [Nibelor](https://tibiamaps.io/map#32353,31053,7:2) | 0 | 0 | ~16k | ~225k | Svargrond 182 / ~46 s | Needs the [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) and the first mission of [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest), then ask Iskan in Svargrond for a "passage". Sells: Winter Wolf Fur |
+| [Treasure Island (-1 to -3)](https://tibiamaps.io/map#32156,32948,8:2) | 1 | 1 | ~100k | ~160k | Liberty Bay 85 / ~21 s, boat from the docks, then 54 / ~14 s | The caverns need the [Treasure Island Quest](https://tibia.fandom.com/wiki/Treasure_Island_Quest) each visit. Sells: Half-Eaten Brain |
+
+## Section 1c: Hunting grounds with a long trip
+The other sections also leave out hunting grounds more than about 2 minutes from the depot, counting each boat or turtle ride as about 30 seconds: every trip to sell loot or restock costs that time twice. Many of them are good, so this section lists them, graded like Section 1, with the same two lists per band. The Depot column shows the trip. Hunting grounds that also need a quest are in Section 1b.
+
+#### Level 20–40 with a long trip (~23 hours to the next band)
+
+**Unlock first:** [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators, for Gnarlhound Caves, Zao Terramite Caves).
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Plains of Havoc (surface)](https://tibiamaps.io/map#32735,32297,7:2) | 2 | 2 | ~25k–35k | ~7k–30k | Venore 527 / ~2.2 min | Plus a rare Broken Shamanic Staff (~11k) about once every 9 hours, not counted in Loot/h. Watch: Cyclops hits 21% of HP, summoners, skip Giant Spider (hits half your HP). Sells: Tarantula Egg. With invisibility: Prep 0, Hunt 2 |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 2 | 2 | ~18k–25k | ~20k–30k | Venore 645 / ~2.7 min | Watch: summoners, skip Slime (hits half your HP). Sells: Centipede Leg. With invisibility: Prep 1, Hunt 2 |
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 1 | 1 | ~14k–17k | ~110k–140k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail. With invisibility: Prep 0, Hunt 0 |
+| [Zao Terramite Caves](https://tibiamaps.io/map#33196,31545,8:2) | 2 | 2 | ~30k–40k | ~6k–9k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | From level 30. Plus a rare Terramite Legs (~2k) about once every 11 hours, not counted in Loot/h. The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Terramite hits 22% of HP |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 1 | 1 | ~14k–17k | ~110k–140k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail. With invisibility: Prep 0, Hunt 0 |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 2 | 2 | ~18k–25k | ~20k–30k | Venore 645 / ~2.7 min | Watch: summoners, skip Slime (hits half your HP). Sells: Centipede Leg. With invisibility: Prep 1, Hunt 2 |
+| [Plains of Havoc (surface)](https://tibiamaps.io/map#32735,32297,7:2) | 2 | 2 | ~25k–35k | ~7k–30k | Venore 527 / ~2.2 min | Plus a rare Broken Shamanic Staff (~11k) about once every 9 hours, not counted in Loot/h. Watch: Cyclops hits 21% of HP, summoners, skip Giant Spider (hits half your HP). Sells: Tarantula Egg. With invisibility: Prep 0, Hunt 2 |
+
+#### Level 40–60 with a long trip (~27 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Farmine Mines](https://tibiamaps.io/map#33037,31478,11:2) | 2 | 2 | ~50k–70k | ~20k–30k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Gozzler hits 55% of HP. Sells: Stone Wing |
+| [Dwarf Cave (Port Hope)](https://tibiamaps.io/map#32978,32661,7:2) | 2 | 2 | ~45k–80k | ~16k–25k | Port Hope 562 / ~2.3 min | Watch: Dwarf Guard hits 28% of HP. Sells: Battle Shield. With invisibility: Prep 1, Hunt 1 |
+| [Zao Terramite Caves](https://tibiamaps.io/map#33196,31545,8:2) | 2 | 2 | ~40k–55k | ~9k–12k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Terramite hits 19% of HP. Sells: Terramite Legs |
+| [Plains of Havoc (surface)](https://tibiamaps.io/map#32735,32297,7:2) | 2 | 2 | ~55k–75k | ~50k | Venore 527 / ~2.2 min | From level 50. Watch: summoners, skip Giant Spider (hits half your HP). Sells: Wyvern Talisman. With invisibility: Prep 1, Hunt 2 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 1 | 1 | ~17k–25k | ~140k–190k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail. With invisibility: Prep 0, Hunt 0 |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 1 | 1 | ~20k–30k | ~70k–100k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 1 | 2 | ~25k–45k | ~30k–60k | Venore 645 / ~2.7 min | Watch: summoners, skip Slime (hits half your HP). Sells: Centipede Leg. With invisibility: Prep 0, Hunt 2 |
+| [Zao Orc Land](https://tibiamaps.io/map#33154,31416,7:2) | 2 | 2 | ~45k | ~130k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | From level 50. The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners, skip Lizard Zaogun (hits half your HP). Sells: Sandcrawler Shell. With invisibility: Prep 1, Hunt 2 |
+
+#### Level 60–80 with a long trip (~102 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 1 | 1 | ~30k–35k | ~100k–120k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+| [Outlaw Camp](https://tibiamaps.io/map#32643,32222,7:2) | 1 | 1 | ~30k–35k | ~13k–15k | Thais 499 / ~2.1 min | Sells: Honeycomb. With invisibility: Prep 0, Hunt 0 |
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 1 | 1 | ~25k | ~190k–210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 1 | 1 | ~25k | ~190k–210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail. With invisibility: Prep 0, Hunt 0 |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 1 | 1 | ~30k–35k | ~100k–120k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+| [Outlaw Camp](https://tibiamaps.io/map#32643,32222,7:2) | 1 | 1 | ~30k–35k | ~13k–15k | Thais 499 / ~2.1 min | Sells: Honeycomb. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 80–100 with a long trip (~122 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Dwarf Cave (Port Hope)](https://tibiamaps.io/map#32978,32661,7:2) | 1 | 1 | ~90k | ~30k | Port Hope 562 / ~2.3 min | Watch: Dwarf Guard hits 17% of HP. Sells: Battle Shield |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~35k | ~120k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 0 | 0 | ~25k | ~210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 1 | 1 | ~50k | ~65k | Venore 645 / ~2.7 min | From level 90. Watch: summoners. Sells: Centipede Leg. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 0 | 0 | ~25k | ~210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~35k | ~120k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+| [Dwarf Cave (Port Hope)](https://tibiamaps.io/map#32978,32661,7:2) | 1 | 1 | ~90k | ~30k | Port Hope 562 / ~2.3 min | Watch: Dwarf Guard hits 17% of HP. Sells: Battle Shield |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 1 | 1 | ~50k | ~65k | Venore 645 / ~2.7 min | From level 90. Watch: summoners. Sells: Centipede Leg. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 100–150 with a long trip (~337 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Farmine Mines](https://tibiamaps.io/map#33037,31478,11:2) | 1 | 1 | ~100k–110k | ~40k–45k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Gozzler hits 29% of HP. Sells: Stone Wing |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 1 | 1 | ~50k–55k | ~65k–70k | Venore 645 / ~2.7 min | Watch: summoners. Sells: Centipede Leg. With invisibility: Prep 0, Hunt 0 |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~35k–40k | ~120k–130k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+| [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | 1 | 1 | ~135k | ~30k | Port Hope 524 / ~2.2 min | From level 140. Watch: summoners |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 0 | 0 | ~25k | ~210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~35k–40k | ~120k–130k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 1 | 1 | ~50k–55k | ~65k–70k | Venore 645 / ~2.7 min | Watch: summoners. Sells: Centipede Leg. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 150–200 with a long trip (~495 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | 1 | 1 | ~135k–160k | ~30k–35k | Port Hope 524 / ~2.2 min | Watch: summoners |
+| [Farmine Mines](https://tibiamaps.io/map#33037,31478,11:2) | 1 | 1 | ~110k–120k | ~45k–50k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Gozzler hits 21% of HP. Sells: Stone Wing |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 0 | 0 | ~55k | ~70k–75k | Venore 645 / ~2.7 min | Watch: summoners. Sells: Centipede Leg |
+| [Zao Orc Land](https://tibiamaps.io/map#33154,31416,7:2) | 1 | 1 | ~65k | ~180k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | From level 190. The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Lizard High Guard hits 24% of HP, summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 0 | 0 | ~25k | ~210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~40k–45k | ~130k–140k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+| [Dark Cathedral (surface to -1)](https://tibiamaps.io/map#32664,32344,7:2) | 0 | 0 | ~55k | ~70k–75k | Venore 645 / ~2.7 min | Watch: summoners. Sells: Centipede Leg |
+| [Zao Orc Land](https://tibiamaps.io/map#33154,31416,7:2) | 1 | 1 | ~65k | ~180k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | From level 190. The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Lizard High Guard hits 24% of HP, summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+
+#### Level 200+ with a long trip
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | 1 | 1 | ~160k | ~35k | Port Hope 524 / ~2.2 min | Watch: summoners |
+| [Farmine Mines](https://tibiamaps.io/map#33037,31478,11:2) | 1 | 1 | ~120k | ~50k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Gozzler hits 17% of HP. Sells: Stone Wing |
+| [Zao Orc Land](https://tibiamaps.io/map#33154,31416,7:2) | 1 | 1 | ~65k | ~180k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Lizard High Guard hits 23% of HP, summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Gnarlhound Caves](https://tibiamaps.io/map#33193,31473,7:2) | 0 | 0 | ~25k | ~210k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Sells: Shaggy Tail |
+| [Zao Orc Land](https://tibiamaps.io/map#33154,31416,7:2) | 1 | 1 | ~65k | ~180k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: Lizard High Guard hits 23% of HP, summoners. Sells: Sandcrawler Shell. With invisibility: Prep 0, Hunt 0 |
+| [Zao Steppe](https://tibiamaps.io/map#33203,31421,7:2) | 0 | 0 | ~45k | ~140k | Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | The Farmine depot opens only after mission 5 of The New Frontier Quest. Watch: summoners. Sells: Sandcrawler Shell |
+
+## Section 2: Imbuements
+An **imbuement** is an enchantment you add to a piece of gear for 20 hours of fighting. For a comfortable druid, two matter far more than any other: **Vampirism** (life leech) and **Void** (mana leech), which turn part of the damage you deal into health and mana. You drink fewer potions and can fight bigger groups safely. This section's kit is **Basic Vampirism on your armor and Basic Void on your helmet**.
+
+Leech gives back a share of your damage, so it pays off only once you deal a lot of it, around level 40 to 60 for a druid, where mana leech matters most because every attack costs mana. That's why the Section 2 tables start at level 50.
+
+### Setting it up
+1. **Unlock imbuing** with the first part of the [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest/Spoiler): in the Halls of Hope, just north of Thais, give 5 Heavy Old Tomes to Albinius (say "temple", then "yes"). Tomes cost about 250 gold on the Market, and orcs, trolls, skeletons, ghouls and cyclops drop them.
+2. **Armor:** at an Imbuing Shrine in any big city, add Basic Vampirism with 25 Vampire Teeth and a 7,500 gold fee.
+3. **Helmet:** use a Basic Void scroll from the Market. Scrolls work anywhere, without the quest or a shrine, and for Void the scroll is the cheaper way.
+
+The kit costs about 74k gold per 20 hours of fighting, around 3.7k per hour. Costs, using Market prices from November 2026:
+
+| Imbuement | Cheapest way, per 20 h | Per hour |
+|---|---|---|
+| Basic Vampirism | shrine ~19k | ~0.9k |
+| Basic Void | scroll ~55k | ~2.8k |
+| Basic Strike | scroll ~35k | ~1.7k |
+| Intricate Vampirism | shrine ~284k | ~14.2k |
+| Intricate Void | shrine ~265k | ~13.2k |
+
+### Good to know
+- The 20 hours count down only while you fight. Removing an imbuement costs 15,000 gold, so let it run out.
+- An item has 0 to 3 slots and holds one imbuement of each kind. Legs can't be imbued. Rods can be imbued too.
+- Worth less for the gold, so later: **Strike** (critical hits, +1% to +4.5% damage), **Epiphany** (magic level, about +1% damage per point), and **elemental protection** (3% to 15% less damage from one element).
+- You can farm the materials: Vampire Teeth from vampires (Edron Vampire Crypt), Rope Belts for Void from cultists (Cult Cave, Liberty Bay), and Bloody Pincers for Intricate Vampirism from blood crabs (Laguna Islands).
+
+### Reading the Section 2 tables
+These tables grade the hunting grounds with the kit and list the 3 best for XP and the 3 best for gold per band. They only take hunting grounds where this lowers Prep and Hunt by 2 or more in total. The grades show the change, for example "2 → **0**". The XP and loot numbers are the Section 1 estimates, so treat them as a minimum: with leech you should do better, but by how much isn't tested yet.
+
+Leech helps most against steady damage. It doesn't help against a monster that can take half your health in one hit, against monsters that call helpers or turn invisible, or against elemental damage, so those hunting grounds keep their grades.
+
+#### Level 60–80 with leech (~38 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | 2 → **1** | 2 → **1** | ~80k–90k | ~30k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 139 / ~35 s |  |
+| [Mistrock (cyclops)](https://tibiamaps.io/map#32567,31442,7:2) | 2 → **1** | 2 → **1** | ~75k–95k | ~20k–25k | Yalahar 192 / ~48 s, Maris's boat to Mistrock |  |
+| [The Cave](https://tibiamaps.io/map#32534,31629,7:2) | 2 → **1** | 2 → **1** | ~70k–85k | ~115k–135k | Carlin 349 / ~1.5 min |  |
+| [Darama Terramite Cave](https://tibiamaps.io/map#33104,32697,7:2) | 2 → **1** | 2 → **1** | ~85k | ~20k | Ankrahmun 162 / ~40 s | From level 70 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 → **0** | 1 → **0** | ~50k–55k | ~180k–195k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s |  |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~45k–50k | ~170k–195k | Svargrond, on foot over the ice |  |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 → **0** | 1 → **0** | ~50k–60k | ~140k–160k | Venore, north-west of the city |  |
+
+#### Level 80–100 with leech (~39 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 2 → **1** | 2 → **1** | ~135k–155k | ~75k–80k | Ankrahmun 351 / ~1.5 min | Still: summoners |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 2 → **1** | 2 → **1** | ~130k–135k | ~130k | Liberty Bay 82 / ~20 s |  |
+| [Beregar Mines](https://tibiamaps.io/map#32611,31501,14:2) | 2 → **1** | 2 → **1** | ~125k | ~40k | Yalahar 192 / ~48 s, Maris's boat to Fenrock, then down through the Fenrock caves to Beregar (ore wagons once you've been there) |  |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~35k | ~245k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **1** | 2 → **1** | ~100k | ~195k–220k | Carlin 173 / ~45 s |  |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~50k | ~195k | Svargrond, on foot over the ice |  |
+
+#### Level 100–150 with leech (~163 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~140k–165k | ~145k–170k | Port Hope 76 / ~20 s |  |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 2 → **1** | 2 → **1** | ~135k–150k | ~130k–155k | Liberty Bay 82 / ~20 s |  |
+| [Beregar Mines](https://tibiamaps.io/map#32611,31501,14:2) | 2 → **1** | 2 → **1** | ~125k–140k | ~40k–45k | Yalahar 192 / ~48 s, Maris's boat to Fenrock, then down through the Fenrock caves to Beregar (ore wagons once you've been there) |  |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 1 → **0** | 1 → **0** | ~160k–165k | ~85k–90k | Ankrahmun 351 / ~1.5 min | From level 110. Still: summoners |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~155k | ~165k–170k | Venore 108 / ~25 s | From level 110 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~95k–110k | ~250k–300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~35k–40k | ~245k–270k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 2 → **1** | 2 → **1** | ~100k–125k | ~220k–245k | Carlin 173 / ~45 s |  |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | 2 → **1** | 2 → **1** | ~120k–125k | ~230k–240k | Edron 269 / ~1.1 min | From level 130 |
+
+#### Level 150–200 with leech (~292 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 1 → **0** | 1 → **0** | ~165k–195k | ~90k–105k | Ankrahmun 351 / ~1.5 min | Still: summoners |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~165k–195k | ~170k–205k | Port Hope 76 / ~20 s |  |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~155k–190k | ~170k–205k | Venore 108 / ~25 s |  |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 1 → **0** | 1 → **0** | ~150k–170k | ~155k–175k | Liberty Bay 82 / ~20 s | From level 170 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~40k | ~270k–290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | 1 → **0** | 1 → **0** | ~125k–150k | ~245k–255k | Carlin 173 / ~45 s |  |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | From level 170 |
+| [Poachers (Poacher Caves)](https://tibiamaps.io/map#32754,31928,7:2) | 2 → **1** | 2 → **1** | ~90k | ~210k | Kazordoon 137 / ~34 s | From level 180. Gloom wolf days are great for money and bad for XP |
+
+#### Level 200+ with leech
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 1 → **0** | 1 → **0** | ~195k | ~205k | Port Hope 76 / ~20 s |  |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | 1 → **0** | 1 → **0** | ~195k | ~105k | Ankrahmun 351 / ~1.5 min | Still: summoners |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 1 → **0** | 1 → **0** | ~190k | ~205k | Venore 108 / ~25 s |  |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h (at least) | Loot/h (at least) | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 1 → **0** | 1 → **0** | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Lair of the Treeling Witch (Cormaya, surface to -1)](https://tibiamaps.io/map#33338,31972,7:2) | 1 → **0** | 1 → **0** | ~40k | ~290k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s |  |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 1 → **0** | 1 → **0** | ~90k | ~265k | Yalahar 95 / ~24 s |  |
+
+## Section 3: Charms and prey
+Charms and prey give you bonuses against specific monsters. They cost little or nothing once unlocked, but you have to choose and switch them as you change hunting grounds.
+
+### Prey
+Open it with Ctrl+Y (or right-click your character and choose "Prey System"). Each prey slot offers a list of 9 creatures. You pick one, and you get a bonus against that creature for 2 hours of hunting.
+- **Slots:** 2, and a third one can be bought in the Store.
+- **Bonuses:** each one has 10 steps. **Damage reduction** cuts the damage that creature does to you by 12% to 30%. **Bonus experience** gives 13% to 40% more experience from it. **Damage boost** (7% to 25%) and **improved loot** (13% to 40%) also exist.
+- **New list:** free every 20 hours, or for 150 gold per level of your character.
+- **Prey Wildcards** let you improve the bonus or pick the creature you want. You get 3 each week from the daily reward, and they're also sold in the Store.
+
+The comfort setup uses both premium slots:
+1. **Damage reduction** on the monster that hits you hardest.
+2. **Bonus experience** (or improved loot, at a money spot) on the monster that gives you the most experience.
+
+The tables below assume about 20% damage reduction and 25% more experience, which is what you'll usually have after a wildcard or two.
+
+### Charms
+Every creature has a **Bestiary** entry. Killing enough of that creature completes the entry in 3 stages and gives **Charm Points**, more for tougher creatures. You spend the points to unlock charms, and then place each charm on one creature with a completed entry; minor charms (below) need only the second stage. You can use 6 charms at once, and moving a charm to another creature costs 100 gold per level of your character.
+
+The best charms for comfort:
+- **Dodge** (240 points): a 5% chance to take no damage from that creature's attack (10% after an upgrade for 360 more). Put it on the monster that hurts you most.
+- **Wound** (240 points): each of your attacks has a 5% chance to hit for 5% of the creature's maximum health, roughly 1–2% more damage. If the creature is weak to an element, the matching charm is better (Freeze, Zap, Enflame, Poison, Curse or Divine Wrath).
+- **Minor charms**, paid with Minor Charm Echoes instead of points: Vampiric Embrace (more life leech, if your gear already leeches), Gut (6% more creature products), Bless (lose 6% less when that creature kills you) and Scavenge (a 60–120% better chance to skin or dust that creature, see Loot in Section 1). You get 50 echoes for unlocking a major charm and 100 and 200 more for its two upgrades, plus 100 at promotion; a minor charm costs 100 echoes.
+- **Low Blow** and **Savage Blow** (800 points each) add critical hits. They only pay off once you have a Strike imbuement.
+
+Charms change your average damage, not the worst hit, so they don't change the grades in the tables.
+
+### Reading the Section 3 tables
+These tables grade the Section 1 hunting grounds with the damage-reduction prey and list the 3 best for XP and the 3 best for gold per band. They only take hunting grounds where this lowers Prep and Hunt by 2 or more in total. The notes say which creature to pick for each prey slot. The XP numbers include the bonus-experience prey.
+
+#### Level 60–80 with prey (~50 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | 2 → **1** | 2 → **1** | ~90k–100k | ~30k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 139 / ~35 s | Damage-reduction prey on Dwarf Guard, XP prey on Dwarf Soldier |
+| [Edron Orc Cave](https://tibiamaps.io/map#33173,31901,7:2) | 2 → **1** | 2 → **1** | ~75k–80k | ~130k–140k | Edron 138 / ~35 s | Damage-reduction prey on Orc Warrior, XP prey on Orc Berserker. Still: summoners |
+| [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | 2 → **1** | 2 → **1** | ~65k–70k | ~25k | Targuna, portal in Emiliana's house | Damage-reduction prey on Infernoid Blob, XP prey on Infernoid Soul |
+| [Rorc Plains](https://tibiamaps.io/map#32802,31796,7:2) | 2 → **1** | 2 → **1** | ~45k–65k | ~35k–50k | Kazordoon 257 / ~1.1 min | From level 70. Damage-reduction prey on Rorc, XP prey on Wasp |
+| [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 1 → **0** | 1 → **0** | ~45k | ~65k | Thais 286 / ~1.2 min | From level 70. Damage-reduction prey on Ghoul, XP prey on Skeleton |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Edron Orc Cave](https://tibiamaps.io/map#33173,31901,7:2) | 2 → **1** | 2 → **1** | ~75k–80k | ~130k–140k | Edron 138 / ~35 s | Damage-reduction prey on Orc Warrior, XP prey on Orc Berserker. Still: summoners |
+| [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 1 → **0** | 1 → **0** | ~45k | ~60k–65k | Thais 286 / ~1.2 min | Damage-reduction prey on Ghoul, XP prey on Skeleton |
+| [Rorc Plains](https://tibiamaps.io/map#32802,31796,7:2) | 2 → **1** | 2 → **1** | ~45k–65k | ~35k–50k | Kazordoon 257 / ~1.1 min | Damage-reduction prey on Rorc, XP prey on Wasp |
+| [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | 2 → **1** | 2 → **1** | ~90k–100k | ~30k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 139 / ~35 s | From level 70. Damage-reduction prey on Dwarf Guard, XP prey on Dwarf Soldier |
+
+#### Level 80–100 with prey (~56 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 2 → **1** | 2 → **1** | ~105k | ~45k | Darashia 261 / ~1.1 min | Damage-reduction prey on Minotaur Mage, XP prey on Minotaur Guard |
+| [Mammoth Shearing Factory](https://tibiamaps.io/map#32230,31016,7:2) | 2 → **1** | 2 → **1** | ~65k | ~100k | Svargrond, on foot over the ice, then down a ramp in the Formorgar Glacier | Damage-reduction prey on Mammoth, XP prey on Frost Giant |
+| [Kazordoon Minotaurs (+1 to +4)](https://tibiamaps.io/map#32491,31966,6:2) | 2 → **1** | 2 → **1** | ~60k | ~19k | Ab'Dendriel 486 / ~2.0 min | Damage-reduction prey on Minotaur Mage, XP prey on Minotaur Guard |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~100k | ~115k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | From level 90. Damage-reduction prey on Barbarian Bloodwalker, XP prey on Mammoth |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 2 → **1** | 2 → **1** | ~90k | ~245k | Yalahar 95 / ~24 s | From level 90. Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Mammoth Shearing Factory](https://tibiamaps.io/map#32230,31016,7:2) | 2 → **1** | 2 → **1** | ~65k | ~100k | Svargrond, on foot over the ice, then down a ramp in the Formorgar Glacier | Damage-reduction prey on Mammoth, XP prey on Frost Giant |
+| [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 1 → **0** | 1 → **0** | ~45k | ~65k | Thais 286 / ~1.2 min | Damage-reduction prey on Ghoul, XP prey on Skeleton |
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 2 → **1** | 2 → **1** | ~105k | ~45k | Darashia 261 / ~1.1 min | Damage-reduction prey on Minotaur Mage, XP prey on Minotaur Guard |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 2 → **1** | 2 → **1** | ~90k | ~245k | Yalahar 95 / ~24 s | From level 90. Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~100k | ~115k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | From level 90. Damage-reduction prey on Barbarian Bloodwalker, XP prey on Mammoth |
+| [Drefia (surface)](https://tibiamaps.io/map#33018,32443,7:2) | 2 → **1** | 2 → **1** | ~60k | ~105k | Darashia 274 / ~1.1 min | From level 90. Damage-reduction prey on Demon Skeleton, XP prey on Ghoul |
+
+#### Level 100–150 with prey (~284 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 2 → **1** | 2 → **1** | ~105k–110k | ~45k–50k | Darashia 261 / ~1.1 min | Damage-reduction prey on Minotaur Mage, XP prey on Minotaur Guard |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~100k–115k | ~115k–130k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | Damage-reduction prey on Barbarian Bloodwalker, XP prey on Mammoth |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 2 → **1** | 2 → **1** | ~90k–95k | ~245k–260k | Yalahar 95 / ~24 s | Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+| [Gardens of Night](https://tibiamaps.io/map#33056,32346,10:2) | 2 → **1** | 2 → **1** | ~115k | ~80k | Darashia 266 / ~1.1 min | From level 110. Damage-reduction prey on Shadow Pupil, XP prey on Demon Skeleton. Still: summoners |
+| [Foreigner Quarter (-1)](https://tibiamaps.io/map#32709,31308,8:2) | 2 → **1** | 2 → **1** | ~75k | ~30k | Yalahar 137 / ~34 s | From level 110. Damage-reduction prey on Minotaur Mage, XP prey on Minotaur Guard |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~205k–210k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | From level 110. Damage-reduction prey on Barbarian Headsplitter, XP prey on Barbarian Skullhunter |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **2** | 3 → **2** | ~260k | ~215k | Venore 98 / ~25 s | From level 120. Damage-reduction prey on Stonerefiner |
+| [Poachers (Poacher Caves)](https://tibiamaps.io/map#32754,31928,7:2) | 3 → **2** | 3 → **2** | ~90k | ~210k | Kazordoon 137 / ~34 s | From level 120. Gloom wolf days are great for money and bad for XP. Damage-reduction prey on Wyvern, XP prey on Poacher |
+| [Kazordoon Dragon Lair](https://tibiamaps.io/map#32658,31895,7:2) | 3 → **2** | 3 → **2** | ~85k | ~45k | Kazordoon 14 / ~4 s | From level 120. Damage-reduction prey on Dragon |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 2 → **1** | 2 → **1** | ~155k–160k | ~150k–155k | Liberty Bay 82 / ~20 s | From level 130. Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Edron Undead Cave](https://tibiamaps.io/map#33229,31764,7:2) | 2 → **1** | 2 → **1** | ~75k | ~70k | Edron 238 / ~1.0 min | From level 130. Damage-reduction prey on Vampire, XP prey on Ghoul |
+| [Magician Tower](https://tibiamaps.io/map#32502,32041,7:2) | 1 → **0** | 1 → **0** | ~40k | ~20k | Thais 380 / ~1.6 min | From level 130. Damage-reduction prey on Fire Devil, XP prey on Dark Apprentice |
+| [Ankrahmun Library Tomb (-1 to -3)](https://tibiamaps.io/map#33142,32838,8:2) | 2 → **1** | 2 → **1** | ~100k | ~85k | Ankrahmun 21 / ~5 s | From level 140. Damage-reduction prey on Scarab, XP prey on Larva |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k | ~230k | Svargrond, on foot over the ice | From level 140. Damage-reduction prey on Mammoth, XP prey on Winter Wolf |
+| [Forsaken Mine, Cyclopes (Ab'Dendriel)](https://tibiamaps.io/map#32648,31732,7:2) | 1 → **0** | 1 → **0** | ~50k | ~12k | Ab'Dendriel 84 / ~20 s | From level 140. Damage-reduction prey on Cyclops Drone, XP prey on Cyclops |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 2 → **1** | 2 → **1** | ~90k–95k | ~245k–260k | Yalahar 95 / ~24 s | Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+| [Folda (surface)](https://tibiamaps.io/map#32020,31572,7:2) | 2 → **1** | 2 → **1** | ~40k | ~120k | Carlin 196 / ~49 s, Nielson's boat to Folda, then 28 / ~7 s | Damage-reduction prey on Wyvern, XP prey on Frost Troll |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~100k–115k | ~115k–130k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s | Damage-reduction prey on Barbarian Bloodwalker, XP prey on Mammoth |
+| [Bittermor barbarians](https://tibiamaps.io/map#32003,31228,7:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~205k–210k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 157 / ~39 s | From level 110. Damage-reduction prey on Barbarian Headsplitter, XP prey on Barbarian Skullhunter |
+| [Gardens of Night](https://tibiamaps.io/map#33056,32346,10:2) | 2 → **1** | 2 → **1** | ~115k | ~80k | Darashia 266 / ~1.1 min | From level 110. Damage-reduction prey on Shadow Pupil, XP prey on Demon Skeleton. Still: summoners |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **2** | 3 → **2** | ~260k | ~215k | Venore 98 / ~25 s | From level 120. Damage-reduction prey on Stonerefiner |
+| [Poachers (Poacher Caves)](https://tibiamaps.io/map#32754,31928,7:2) | 3 → **2** | 3 → **2** | ~90k | ~210k | Kazordoon 137 / ~34 s | From level 120. Gloom wolf days are great for money and bad for XP. Damage-reduction prey on Wyvern, XP prey on Poacher |
+| [Tiquanda Laboratory](https://tibiamaps.io/map#32886,32590,7:2) | 3 → **2** | 3 → **2** | ~80k–110k | ~75k–90k | Port Hope 423 / ~1.8 min | From level 120. Damage-reduction prey on Carniphila, XP prey on Mutated Human. Still: summoners, skip Hideous Fungus (hits half your HP) |
+| [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) | 2 → **1** | 2 → **1** | ~155k–160k | ~150k–155k | Liberty Bay 82 / ~20 s | From level 130. Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Edron Undead Cave](https://tibiamaps.io/map#33229,31764,7:2) | 2 → **1** | 2 → **1** | ~75k | ~70k | Edron 238 / ~1.0 min | From level 130. Damage-reduction prey on Vampire, XP prey on Ghoul |
+| [Magician Tower](https://tibiamaps.io/map#32502,32041,7:2) | 1 → **0** | 1 → **0** | ~40k | ~20k | Thais 380 / ~1.6 min | From level 130. Damage-reduction prey on Fire Devil, XP prey on Dark Apprentice |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k | ~230k | Svargrond, on foot over the ice | From level 140. Damage-reduction prey on Mammoth, XP prey on Winter Wolf |
+| [Ankrahmun Library Tomb (-1 to -3)](https://tibiamaps.io/map#33142,32838,8:2) | 2 → **1** | 2 → **1** | ~100k | ~85k | Ankrahmun 21 / ~5 s | From level 140. Damage-reduction prey on Scarab, XP prey on Larva |
+
+#### Level 150–200 with prey (~315 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~175k–210k | ~170k–205k | Venore 108 / ~25 s | Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~125k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Damage-reduction prey on Haunted Treeling, XP prey on Wilting Leaf Golem |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | Damage-reduction prey on Mammoth, XP prey on Winter Wolf |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~175k–215k | ~170k–205k | Port Hope 76 / ~20 s | From level 160. Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Spider Caves (-1 to -2)](https://tibiamaps.io/map#32844,32871,8:2) | 2 → **1** | 2 → **1** | ~140k–150k | ~50k | Port Hope 421 / ~1.8 min | From level 160. Damage-reduction prey on Tarantula, XP prey on Giant Spider |
+| [Mother of Scarabs Lair](https://tibiamaps.io/map#33236,32577,7:2) | 2 → **1** | 2 → **1** | ~120k–125k | ~65k–70k | Ankrahmun 370 / ~1.5 min | From level 170. Damage-reduction prey on Scarab, XP prey on Ancient Scarab. Still: summoners |
+| [Larva Caves](https://tibiamaps.io/map#33072,32760,7:2) | 2 → **1** | 2 → **1** | ~115k–120k | ~30k | Ankrahmun 131 / ~33 s | From level 170. Damage-reduction prey on Scarab, XP prey on Larva. Still: summoners |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **1** | 2 → **1** | ~260k | ~215k | Venore 98 / ~25 s | From level 180. Damage-reduction prey on Stonerefiner |
+| [Tarpit Tomb (-6 to -8)](https://tibiamaps.io/map#33233,32705,13:2) | 2 → **1** | 2 → **1** | ~140k–155k | ~170k–190k | Ankrahmun 241 / ~1.0 min | From level 180. Damage-reduction prey on Crypt Shambler, XP prey on Mummy. Still: summoners |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~125k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | Damage-reduction prey on Haunted Treeling, XP prey on Wilting Leaf Golem |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | Damage-reduction prey on Mammoth, XP prey on Winter Wolf |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~175k–210k | ~170k–205k | Venore 108 / ~25 s | Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Ulderek's Rock (orcs)](https://tibiamaps.io/map#32930,31774,7:2) | 2 → **1** | 2 → **1** | ~140k–145k | ~185k–195k | Kazordoon 453 / ~1.9 min | From level 160. Damage-reduction prey on Orc Berserker, XP prey on Orc Leader. Still: summoners |
+| [Ferngrims Gate](https://tibiamaps.io/map#32780,31831,7:2) | 2 → **1** | 2 → **1** | ~80k | ~175k | Kazordoon 201 / ~50 s | From level 170. Damage-reduction prey on Wyvern, XP prey on Hunter |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~175k–215k | ~170k–205k | Port Hope 76 / ~20 s | From level 170. Damage-reduction prey on Corym Vanguard, XP prey on Corym Skirmisher |
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 1 → **0** | 1 → **0** | ~95k–100k | ~260k–265k | Yalahar 95 / ~24 s | From level 180. Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **1** | 2 → **1** | ~260k | ~215k | Venore 98 / ~25 s | From level 180. Damage-reduction prey on Stonerefiner |
+| [Tarpit Tomb (-6 to -8)](https://tibiamaps.io/map#33233,32705,13:2) | 2 → **1** | 2 → **1** | ~155k | ~190k | Ankrahmun 241 / ~1.0 min | From level 190. Damage-reduction prey on Crypt Shambler, XP prey on Mummy. Still: summoners |
+
+#### Level 200+ with prey
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **1** | 2 → **1** | ~260k | ~215k | Venore 98 / ~25 s | Damage-reduction prey on Stonerefiner |
+| [Mother of Scarabs Lair](https://tibiamaps.io/map#33236,32577,7:2) | 2 → **1** | 2 → **1** | ~125k | ~70k | Ankrahmun 370 / ~1.5 min | Damage-reduction prey on Scarab, XP prey on Ancient Scarab. Still: summoners |
+| [Larva Caves](https://tibiamaps.io/map#33072,32760,7:2) | 2 → **1** | 2 → **1** | ~120k | ~30k | Ankrahmun 131 / ~33 s | Damage-reduction prey on Scarab, XP prey on Larva. Still: summoners |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Elves (Foreigner Quarter, surface)](https://tibiamaps.io/map#32753,31289,7:2) | 1 → **0** | 1 → **0** | ~100k | ~265k | Yalahar 95 / ~24 s | Damage-reduction prey on Elf Arcanist, XP prey on Elf Scout |
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~110k | ~220k | Venore 207 / ~50 s | Damage-reduction prey on Elf Arcanist, XP prey on Firestarter |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 2 → **1** | 2 → **1** | ~260k | ~215k | Venore 98 / ~25 s | Damage-reduction prey on Stonerefiner |
+
+## Section 4: Wheel of Destiny and gems
+From level 51, after promotion and with a premium account, you get **1 point per level** to spend on the Wheel of Destiny, a big circle of permanent perks: 40 points at level 90, 84 at 134 and 150 at 200. You can move your points around for free in any temple.
+
+### How the Wheel works
+- You start in the middle and fill **slices** with points. Each point gives a small **dedication** bonus: hit points, mana, capacity or mitigation (each point reduces damage taken a little).
+- A full slice unlocks a **conviction perk**. For a druid the one that matters most is **Augmented Forked Spells**, which sits in two slices. The first is the South-West quarter's small slice touching the center: when it's full (50 points, level 100, or 95 with the 5 points Walter Jaeger's Hunting Task Points buy), both forks come every 4 seconds instead of 6, so the two of them alone fill every turn. Stage 2 (+1 target for each fork) needs the second slice too, the North-East quarter's outer corner: 50, 75, 100, 150 and 200 slices in a row from the center, 625 points with the first one (level 675). Other slices improve Strong Ice Wave, Terra Wave and your healing spells, or add elemental protection and leech.
+- With 250 points in one quarter of the Wheel you reach its **revelation perk**, stronger at 500 and 1,000. A druid's are Blessing of the Grove (your healing can crit and heals more when you're low), Twin Bursts (Ice Burst and Terra Burst: a ring of damage around you), Avatar of Nature, and Gift of Life (once in a while it saves you from a killing hit).
+
+A good comfort plan: the Forked Spells slice first (level 100), then the North-East path toward its corner. The planner on tibia.com shows every slice; hover one to see its perk. TibiaPal has one too, with ready-made builds, at tibiapal.com/wheels.
+
+### Gems
+Later, the Wheel also takes **gems**, which add extra bonuses such as more HP or elemental resistance. Lesser gems drop from influenced monsters (stronger versions of normal monsters that appear now and then), bigger ones from fiendish monsters and bosses. Revealing a gem's bonuses costs gold: 125k for a lesser gem, 1 million for a regular one and 6 million for a greater one. That's late-game spending, so gems aren't in the tables.
+
+### Reading the Section 4 tables
+These tables assume half your points go into hit-point slices, a rough estimate of about 0.5 extra HP per level above 50. That's little, so few hunting grounds change here: the Wheel helps a druid mostly through faster forks and stronger spells, which the tables don't count. They only take hunting grounds where this lowers Prep and Hunt by 2 or more in total.
+
+#### Level 80–100 with the Wheel (~88 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Mammoth Shearing Factory](https://tibiamaps.io/map#32230,31016,7:2) | 2 → **1** | 2 → **1** | ~65k | ~100k | Svargrond, on foot over the ice, then down a ramp in the Formorgar Glacier |  |
+| [Kazordoon Minotaurs (+1 to +4)](https://tibiamaps.io/map#32491,31966,6:2) | 2 → **1** | 2 → **1** | ~55k | ~19k | Ab'Dendriel 486 / ~2.0 min |  |
+| [Foreigner Quarter (surface)](https://tibiamaps.io/map#32709,31308,7:2) | 2 → **1** | 2 → **1** | ~60k | ~55k | Yalahar 137 / ~34 s | From level 90 |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 → **0** | 1 → **0** | ~60k | ~160k | Venore, north-west of the city | From level 90 |
+| [Drefia (surface)](https://tibiamaps.io/map#33018,32443,7:2) | 2 → **1** | 2 → **1** | ~60k | ~105k | Darashia 274 / ~1.1 min | From level 90 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Mammoth Shearing Factory](https://tibiamaps.io/map#32230,31016,7:2) | 2 → **1** | 2 → **1** | ~65k | ~100k | Svargrond, on foot over the ice, then down a ramp in the Formorgar Glacier |  |
+| [Kazordoon Minotaurs (+1 to +4)](https://tibiamaps.io/map#32491,31966,6:2) | 2 → **1** | 2 → **1** | ~55k | ~19k | Ab'Dendriel 486 / ~2.0 min |  |
+| [Venore Amazon Camp](https://tibiamaps.io/map#32853,31924,7:2) | 1 → **0** | 1 → **0** | ~60k | ~160k | Venore, north-west of the city | From level 90 |
+| [Drefia (surface)](https://tibiamaps.io/map#33018,32443,7:2) | 2 → **1** | 2 → **1** | ~60k | ~105k | Darashia 274 / ~1.1 min | From level 90 |
+| [Foreigner Quarter (surface)](https://tibiamaps.io/map#32709,31308,7:2) | 2 → **1** | 2 → **1** | ~60k | ~55k | Yalahar 137 / ~34 s | From level 90 |
+
+#### Level 100–150 with the Wheel (~251 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 2 → **1** | 2 → **1** | ~95k–100k | ~45k–50k | Darashia 261 / ~1.1 min |  |
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~90k–105k | ~115k–130k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s |  |
+| [Gardens of Night](https://tibiamaps.io/map#33056,32346,10:2) | 2 → **1** | 2 → **1** | ~105k | ~80k | Darashia 266 / ~1.1 min | From level 110. Still: summoners |
+| [Foreigner Quarter (-1)](https://tibiamaps.io/map#32709,31308,8:2) | 2 → **1** | 2 → **1** | ~65k | ~30k | Yalahar 137 / ~34 s | From level 110 |
+| [Folda (surface)](https://tibiamaps.io/map#32020,31572,7:2) | 2 → **1** | 2 → **1** | ~40k | ~120k | Carlin 196 / ~49 s, Nielson's boat to Folda, then 28 / ~7 s | From level 110 |
+| [Poachers (Poacher Caves)](https://tibiamaps.io/map#32754,31928,7:2) | 3 → **2** | 3 → **2** | ~90k | ~210k | Kazordoon 137 / ~34 s | From level 120. Gloom wolf days are great for money and bad for XP |
+| [Tiquanda Laboratory](https://tibiamaps.io/map#32886,32590,7:2) | 3 → **2** | 3 → **2** | ~75k–100k | ~75k–90k | Port Hope 423 / ~1.8 min | From level 120. Still: summoners, skip Hideous Fungus (hits half your HP) |
+| [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 1 → **0** | 1 → **0** | ~45k | ~70k | Thais 286 / ~1.2 min | From level 120 |
+| [Ancient Ruins Tomb (-6 to -8)](https://tibiamaps.io/map#33207,32592,13:2) | 3 → **2** | 3 → **2** | ~185k–190k | ~170k–175k | Ankrahmun 326 / ~1.4 min | From level 130. Still: summoners, skip Lich (hits half your HP) |
+| [Forest Furies (Forsaken Mine)](https://tibiamaps.io/map#32648,31732,7:2) | 1 → **0** | 1 → **0** | ~105k–110k | ~205k–220k | Ab'Dendriel 84 / ~21 s | Rough estimate: no spawn data for this place. From level 130 |
+| [Vandura Mountain (+6 to +7)](https://tibiamaps.io/map#32415,32776,1:2) | 3 → **2** | 3 → **2** | ~85k–90k | ~30k | Liberty Bay, then north-east to Vandura | From level 130 |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **2** | 3 → **2** | ~260k | ~215k | Venore 98 / ~25 s | From level 140 |
+| [Darashia Dragon Lair (-3)](https://tibiamaps.io/map#33264,32277,10:2) | 3 → **2** | 3 → **2** | ~210k | ~105k | Darashia 227 / ~0.9 min | From level 140 |
+| [Ankrahmun Library Tomb (-1 to -3)](https://tibiamaps.io/map#33142,32838,8:2) | 2 → **1** | 2 → **1** | ~90k | ~85k | Ankrahmun 21 / ~5 s | From level 140 |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) | 2 → **1** | 2 → **1** | ~90k–105k | ~115k–130k | Svargrond 63 / ~16 s, Buddel's boat to the Barbarian Settlements, then 223 / ~56 s |  |
+| [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | 2 → **1** | 2 → **1** | ~95k–100k | ~45k–50k | Darashia 261 / ~1.1 min |  |
+| [Folda (surface)](https://tibiamaps.io/map#32020,31572,7:2) | 2 → **1** | 2 → **1** | ~40k | ~120k | Carlin 196 / ~49 s, Nielson's boat to Folda, then 28 / ~7 s | From level 110 |
+| [Gardens of Night](https://tibiamaps.io/map#33056,32346,10:2) | 2 → **1** | 2 → **1** | ~105k | ~80k | Darashia 266 / ~1.1 min | From level 110. Still: summoners |
+| [Mountain Tomb (-4 to -5)](https://tibiamaps.io/map#33132,32568,11:2) | 1 → **0** | 1 → **0** | ~35k | ~40k | Ankrahmun 287 / ~1.2 min | From level 110. Still: summoners |
+| [Poachers (Poacher Caves)](https://tibiamaps.io/map#32754,31928,7:2) | 3 → **2** | 3 → **2** | ~90k | ~210k | Kazordoon 137 / ~34 s | From level 120. Gloom wolf days are great for money and bad for XP |
+| [Tiquanda Laboratory](https://tibiamaps.io/map#32886,32590,7:2) | 3 → **2** | 3 → **2** | ~75k–100k | ~75k–90k | Port Hope 423 / ~1.8 min | From level 120. Still: summoners, skip Hideous Fungus (hits half your HP) |
+| [Undead Cave (Mount Sternum, -1 to -3)](https://tibiamaps.io/map#32418,32017,8:2) | 1 → **0** | 1 → **0** | ~45k | ~70k | Thais 286 / ~1.2 min | From level 120 |
+| [Forest Furies (Forsaken Mine)](https://tibiamaps.io/map#32648,31732,7:2) | 1 → **0** | 1 → **0** | ~105k–110k | ~205k–220k | Ab'Dendriel 84 / ~21 s | Rough estimate: no spawn data for this place. From level 130 |
+| [Ancient Ruins Tomb (-6 to -8)](https://tibiamaps.io/map#33207,32592,13:2) | 3 → **2** | 3 → **2** | ~185k–190k | ~170k–175k | Ankrahmun 326 / ~1.4 min | From level 130. Still: summoners, skip Lich (hits half your HP) |
+| [Edron Undead Cave](https://tibiamaps.io/map#33229,31764,7:2) | 2 → **1** | 2 → **1** | ~70k | ~70k | Edron 238 / ~1.0 min | From level 130 |
+| [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | 3 → **2** | 3 → **2** | ~260k | ~215k | Venore 98 / ~25 s | From level 140 |
+| [Darashia Dragon Lair (-3)](https://tibiamaps.io/map#33264,32277,10:2) | 3 → **2** | 3 → **2** | ~210k | ~105k | Darashia 227 / ~0.9 min | From level 140 |
+| [Ankrahmun Library Tomb (-1 to -3)](https://tibiamaps.io/map#33142,32838,8:2) | 2 → **1** | 2 → **1** | ~90k | ~85k | Ankrahmun 21 / ~5 s | From level 140 |
+
+#### Level 150–200 with the Wheel (~429 hours to the next band)
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Foreigner Quarter (+1 to +2)](https://tibiamaps.io/map#32709,31308,6:2) | 2 → **1** | 2 → **1** | ~135k–145k | ~100k–105k | Yalahar 137 / ~34 s |  |
+| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | 2 → **1** | 2 → **1** | ~155k–190k | ~170k–205k | Venore 108 / ~25 s | From level 160 |
+| [Undead Cave (Mount Sternum, -4 to -7)](https://tibiamaps.io/map#32418,32017,11:2) | 2 → **1** | 2 → **1** | ~135k–150k | ~90k–100k | Thais 286 / ~1.2 min | From level 160. Still: summoners |
+| [Ulderek's Rock (orcs)](https://tibiamaps.io/map#32930,31774,7:2) | 2 → **1** | 2 → **1** | ~135k–140k | ~185k–195k | Kazordoon 453 / ~1.9 min | From level 160. Still: summoners |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~165k–195k | ~170k–205k | Port Hope 76 / ~20 s | From level 170 |
+| [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) | 2 → **1** | 2 → **1** | ~60k | ~155k | Edron 129 / ~30 s | From level 170 |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | From level 170 |
+| [Tarpit Tomb (-6 to -8)](https://tibiamaps.io/map#33233,32705,13:2) | 2 → **1** | 2 → **1** | ~135k–150k | ~170k–190k | Ankrahmun 241 / ~1.0 min | From level 180. Still: summoners |
+| [Mother of Scarabs Lair](https://tibiamaps.io/map#33236,32577,7:2) | 2 → **1** | 2 → **1** | ~110k–115k | ~65k–70k | Ankrahmun 370 / ~1.5 min | From level 180. Still: summoners |
+| [Mad Mage Room](https://tibiamaps.io/map#32559,32177,14:2) | 2 → **1** | 2 → **1** | ~105k | ~45k | Thais 83 / ~21 s, then down through the Ancient Temple | From level 180. Still: summoners |
+| [Larva Caves](https://tibiamaps.io/map#33072,32760,7:2) | 2 → **1** | 2 → **1** | ~110k | ~30k | Ankrahmun 131 / ~33 s | From level 190. Still: summoners |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Foreigner Quarter (+1 to +2)](https://tibiamaps.io/map#32709,31308,6:2) | 2 → **1** | 2 → **1** | ~135k–145k | ~100k–105k | Yalahar 137 / ~34 s |  |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | 2 → **1** | 2 → **1** | ~110k | ~300k | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | From level 160 |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | 2 → **1** | 2 → **1** | ~125k–140k | ~240k–265k | Edron 269 / ~1.1 min | From level 160 |
+| [Ulderek's Rock (orcs)](https://tibiamaps.io/map#32930,31774,7:2) | 2 → **1** | 2 → **1** | ~135k–140k | ~185k–195k | Kazordoon 453 / ~1.9 min | From level 160. Still: summoners |
+| [Mammoths (Formorgar Glacier)](https://tibiamaps.io/map#32152,31277,6:2) | 1 → **0** | 1 → **0** | ~60k–65k | ~230k–245k | Svargrond, on foot over the ice | From level 170 |
+| [Tiquanda Corym Cave (Port Hope)](https://tibiamaps.io/map#32606,32802,7:2) | 2 → **1** | 2 → **1** | ~165k–195k | ~170k–205k | Port Hope 76 / ~20 s | From level 170 |
+| [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) | 2 → **1** | 2 → **1** | ~60k | ~155k | Edron 129 / ~30 s | From level 170 |
+| [Tarpit Tomb (-6 to -8)](https://tibiamaps.io/map#33233,32705,13:2) | 2 → **1** | 2 → **1** | ~135k–150k | ~170k–190k | Ankrahmun 241 / ~1.0 min | From level 180. Still: summoners |
+| [Ankrahmun Library Tomb (-1 to -3)](https://tibiamaps.io/map#33142,32838,8:2) | 2 → **1** | 2 → **1** | ~105k–110k | ~90k–95k | Ankrahmun 21 / ~5 s | From level 180 |
+| [Mother of Scarabs Lair](https://tibiamaps.io/map#33236,32577,7:2) | 2 → **1** | 2 → **1** | ~110k–115k | ~65k–70k | Ankrahmun 370 / ~1.5 min | From level 180. Still: summoners |
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~105k | ~215k–220k | Venore 207 / ~50 s | From level 190 |
+
+#### Level 200+ with the Wheel
+
+**Good for XP**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Mother of Scarabs Lair](https://tibiamaps.io/map#33236,32577,7:2) | 2 → **1** | 2 → **1** | ~115k | ~70k | Ankrahmun 370 / ~1.5 min | Still: summoners |
+| [Larva Caves](https://tibiamaps.io/map#33072,32760,7:2) | 2 → **1** | 2 → **1** | ~110k | ~30k | Ankrahmun 131 / ~33 s | Still: summoners |
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~105k | ~220k | Venore 207 / ~50 s |  |
+
+**Good for gold**
+
+| Hunting ground | Prep | Hunt | XP/h | Loot/h | Depot | Notes |
+|---|---|---|---|---|---|---|
+| [Shadowthorn (elves)](https://tibiamaps.io/map#33075,32170,7:2) | 2 → **1** | 2 → **1** | ~105k | ~220k | Venore 207 / ~50 s |  |
+| [Ferngrims Gate](https://tibiamaps.io/map#32780,31831,7:2) | 2 → **1** | 2 → **1** | ~80k | ~175k | Kazordoon 201 / ~50 s |  |
+| [Mammoth Shearing Factory](https://tibiamaps.io/map#32230,31016,7:2) | 1 → **0** | 1 → **0** | ~65k | ~100k | Svargrond, on foot over the ice, then down a ramp in the Formorgar Glacier |  |
+
+## Section 5: Weapon proficiency
+Every monster you kill with a rod equipped builds up that rod's **proficiency**. Each proficiency level unlocks a choice of perks for that rod, such as more damage, more critical hits or more leech. You pick one perk per level. You can pick anywhere, but changing a perk needs a protection zone.
+
+Progress belongs to each rod, so switching rods often wastes it. Pick one main rod per level band and stay with it. Tougher creatures give more progress per kill. The first levels come within a few hours of hunting; the last ones take hundreds of hours, so they're for a rod you'll keep for a long time.
+
+Each rod has its own perks, and from proficiency level 3 you can swap one of them for another perk (250 Dust). The rod's TibiaWiki page and the planner at tibiapal.com/weapon-proficiency list them.
+
+## Section 6: The Forge and the full Elder Druid
+The last step is the **Exaltation Forge** in the Adventurers' Guild. It raises an item's **tier**, which adds a small chance-based effect:
+
+| Item | Effect | Tier 1 | Tier 3 | Tier 10 |
+|---|---|---|---|---|
+| Weapon | Onslaught: chance of a hit with 60% extra damage | +0.3% damage | +1% damage | +5.4% damage |
+| Armor | Ruse: chance to dodge an attack | 0.5% | 1.6% | 7.5% |
+| Helmet | Momentum: chance to cut 2 seconds off your spell cooldowns | 2% every 2 s | 6% | 24% |
+| Legs | Transcendence: chance to become an avatar for 7 seconds | very rare | rare | about 2% |
+| Boots | Amplification: makes the other effects trigger more often | +2.5% | +9% | +57% |
+
+**How it works.** You **fuse** two identical items of the same tier, paying gold and Dust, and get one item of the next tier. It works half the time (65% with an Exalted Core). When it fails, one of the two items loses a tier, or is destroyed if it was tier 0, and the other stays as it was; an Exalted Core makes that loss happen only half the time. So fusing your weapon with a second copy never costs more than the copy. Dust comes from influenced monsters and can't be traded; Exalted Cores are made from it.
+
+**How far an item can go** depends on its classification, from 1 to 4. Class 1 items stop at tier 1, class 2 at tier 2, class 3 at tier 3, and class 4 items reach tier 10.
+
+**What it costs.** Going from tier 0 to 1 costs 25k gold for a class 1 item, 750k for class 2, 4 million for class 3 and 8 million for class 4. The next tiers of a class 4 item cost 20 million, then 40 million, 65 million and more.
+
+**Without risk.** Three Forge actions always work:
+- **Transfer** moves a tier from one item to a tier 0 item of the same slot and classification, which gets the tier minus one; the item it comes from is destroyed. A tier 2 transfer (landing as tier 1) costs 100 Dust, 1 Exalted Core and 5 million gold for class 2, 10 million for class 3 or 20 million for class 4. Use it to carry your old weapon's tier to a new one, or to put the tier of a tiered item from the Market on the item you want.
+- **Convergence Fusion** (class 4 only) fuses two different items of the same slot and tier, and always works: 130 Dust and 55 million gold for tier 1, against 8 million for a normal fusion.
+- **Convergence Transfer** (class 4 only) moves a tier without losing one, even to another slot: 160 Dust and 65 million gold for tier 1.
+
+The Forge also turns Dust into Slivers (60 Dust for 3) and Slivers into Exalted Cores (50 each), and raises how much Dust you can carry. Slivers and Exalted Cores sell on the Market, so Dust you don't need is gold. Items must have no imbuement to go into the Forge, so use it when one runs out.
+
+**For comfort,** the effect that matters most is Ruse on your armor. At the tiers you can afford early (1 to 3), it's only a 0.5–1.6% dodge chance for millions of gold. It's often cheaper to buy an already-tiered item on the Market than to forge one, and to move a tier you already own, use Transfer, not Fusion. Leave the Forge for when everything else is done.
+
+With imbuements, charms, prey, the Wheel and gems, weapon proficiency and tiered gear, you have what players call a **full setup**.
+
+## Appendix: how the numbers are made
+Nobody publishes hunting numbers for druids without a full setup, so the XP, loot and grades in the druid tables are calculated the same way as in the knight guide, with a druid's spells, HP and gear. Here is how, in plain terms.
+
+1. **You.** The typical druid of each band: its level, magic level and the band's gear. Spells and heals use their base power on TibiaWiki (strike 45, Ice Wave 35, Terra Wave 120, Strong Ice Wave 150, Forked Glacier 90, Forked Thorns 97) times your Magic Power, (level + 4 × magic level) ÷ 100; the same formula matches the knights' real `exori` and `exura ico`. The rod adds its own shots and gives a little mana back. Your spellbook blocks a little; your armor and protections stop the rest.
+2. **The monsters.** HP, experience and loot come from TibiaWiki; armor, weaknesses, healing, attacks and the helpers they call come from the Canary open-source server.
+3. **The hunting ground.** Where each monster appears comes from Canary's game map: which ones come together in one pull, how far you walk between them, and how fast they come back.
+4. **One fight at a time.** For each pull: how long it takes to kill (each spell after the monster's weakness to its element, so ice spells do nothing to quaras; strikes use ice or earth, whichever the monster takes more from; from level 80 the Forked spells on any pull, chaining to up to 6 monsters (5 for Forked Thorns); on 2 or more monsters, waves hit up to 4 with `exevo frigo hur` and `exevo gran frigo hur` and 6 with `exevo tera hur`; the rod's shots), how much they hurt you (after your armor, spellbook and protections; melee hits count half, because you kite) and how you heal (`exura`, `exura gran` from level 20, potions in the scary moments). Walking and looting fill the time between pulls.
+5. **Putting it together.** Kills per hour, up to what the respawn allows, give XP/h and loot/h. Each drop is valued at whichever is higher: the shop price or the Market price (the middle price on three big worlds, November 2026); drops rarer than once every 3 hours are left out. The healing gives the grades; Mana Potions for spells and healing (after what regeneration and the rod give back) and health potions give the supplies.
+
+Because it works fight by fight, a hunting ground's numbers grow with your level the way they really do: harder hits, faster walking and more HP, until the hunting ground runs out of monsters.
+
+**How far to trust them:**
+- Nothing here is tested with a druid yet. The extra time each fight takes (moving around, looting, a few more seconds below level 50) is borrowed from 17 knight hunts.
+- Where a knight test measured a hunting ground's loot, the druid numbers use it too: what a monster drops doesn't depend on who kills it.
+- Kiting is counted simply (half the melee damage). Fast monsters, monsters that slow you and tight caves make it harder than that.
+- Magic Shield, runes, the bigger spells, the stances and the Wheel's faster forks aren't counted; they make hunting safer and faster than the tables say.
+- Supplies are a rough estimate.
+- It doesn't know about other players in the same hunting ground, or about areas that change every day (Poacher Caves, Forsaken Mine).
+- If a hunting ground's money comes from one single item (like Gloom Wolf Fur), hunting it a lot can push that item's Market price down.
+- Targuna is newer than Canary's map, so its monsters and spawns come from another open-source server. Their attacks hit more often than the knight tests there showed, so Targuna's grades are on the harsh side.
+- The few hunting grounds missing from both maps (like the Lost Dwarves in the Forsaken Mine) use the older, simpler estimate.
+
+Use the numbers to compare hunting grounds with each other, not as promises.
+
+## Sources
+- **TibiaWiki** (tibia.fandom.com): hunting places, creatures, items, spells, potions, imbuements, charms, prey, Wheel of Destiny, weapon proficiency, stamina, blessings, Vocation Adjustments 2026.
+- **Market prices:** tibiamarket.top (Antica, Quidera, Yovera), Nov 2026.
+- **Monsters, spawns and vocations:** the Canary open-source server (opentibiabr/canary, November 2026): monster files, map and vocation settings. Targuna's from project-ravoc (a Crystal Server 15.30 build, cys9211/project-ravoc on GitHub, October 2026).
+- **Real hits:** the Cyclopedia and server logs of the knight guide's knights (to check the spell formula).
+- **Depot distances:** tibiamaps.io walkability map and TibiaWiki coordinates.
+- **Full-setup numbers:** TibiaPal (https://tibiapal.com/hunting), TibiaRoute, tibiastats.pl.
+- **Wheel slices:** the official Wheel of Destiny planner on tibia.com (December 2026).
+- **Planners:** https://tibiapal.com/wheels, https://tibiapal.com/weapon-proficiency, https://tibiapal.com/imbue
+- **Tests:** `spot_tests.md`.
