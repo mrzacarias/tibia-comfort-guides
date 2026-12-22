@@ -77,14 +77,15 @@ Short version of the monk guides, one block per level band: where to hunt, what 
 
 **Wheel of Destiny:** 1 point a level from 51 (hit points, mana and capacity per point). Fill slices toward your first revelation's quarter (next band).
 
-**Move on when:** level 150 and gold for supplies: Astral Shaper Dungeon opens up.
+**Move on when:** level 150 and gold for supplies: Old Fortress floor 2 and Astral Shaper Dungeon open up.
 
-## Level 120–200: Astral Shapers
+## Level 120–200: Old Fortress, floor 2
 
 **Hunt**
 
 - **120–150:** stay in Corym Mines with the ring (above).
-- **Main: [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2)**: ~561k → ~754k Raw XP/h (level 150 → 200). Biggest round: 42% of your HP. 293 spawns. Supplies ~116k/h, loot ~396k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Big area, great loot; about 89% more Raw XP/h than the Yielothax at 150.
+- **Main: [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2)**: ~718k → ~830k Raw XP/h (level 150 → 200). Biggest round: 50% of your HP. 136 spawns. Supplies ~84k/h, loot ~332k/h. Monsters: Renegade Knight, Vicious Squire, Vile Grandmaster. Access: Edron 589 / ~2.5 min. Floor 2, the "Hero Fortress": Vile Grandmasters, Renegade Knights and Heroes. Corner box (3 monsters next to you) until 250, then a half box.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~561k → ~754k Raw XP/h (level 150 → 200). Biggest round: 42% of your HP. 293 spawns. Supplies ~116k/h, loot ~396k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope. Big area, great loot; about 89% more Raw XP/h than the Yielothax at 150.
 - [Yielothax Dimension](https://tibiamaps.io/map#33142,31525,7:2): ~297k → ~413k Raw XP/h (level 150 → 200). Biggest round: 36% of your HP. 55 spawns. Supplies ~39k/h, loot ~125k/h. Monsters: Yielothax. Access: [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) up to mission 2 (Farmine, then the portal on top of the Raging Mage tower in southern Zao).
 - [Horestis Tomb (Ankrahmun, -4 to -5)](https://tibiamaps.io/map#33062,32731,11:2): ~461k Raw XP/h (level 200). Biggest round: 48% of your HP. 108 spawns. Supplies ~48k/h, loot ~483k/h. Monsters: Sandstone Scorpion, Elder Mummy, Grave Guard. Access: Ankrahmun 170 / ~40 s. From about 200; great loot.
 - [Demona](https://tibiamaps.io/map#32479,31663,14:2): ~520k Raw XP/h (level 200). Biggest round: 47% of your HP. 57 spawns. Supplies ~41k/h, loot ~164k/h. Monsters: Warlock, Elf Arcanist, Dragon. Access: [see TibiaWiki](https://tibia.fandom.com/wiki/Demona). From about 200.
@@ -112,7 +113,8 @@ Short version of the monk guides, one block per level band: where to hunt, what 
 
 **Hunt**
 
-- **Main: [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2)**: ~754k → ~784k → ~824k Raw XP/h (level 200 → 250 → 300). Biggest round: 48% of your HP. 293 spawns. Supplies ~111k/h, loot ~531k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
+- **Main: [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2)**: ~830k → ~848k → ~848k Raw XP/h (level 200 → 250 → 300). Biggest round: 45% of your HP. 136 spawns. Supplies ~72k/h, loot ~383k/h. Monsters: Renegade Knight, Vicious Squire, Vile Grandmaster. Access: Edron 589 / ~2.5 min. Floor 2, the "Hero Fortress": Vile Grandmasters, Renegade Knights and Heroes. Corner box (3 monsters next to you) until 250, then a half box.
+- [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~754k → ~784k → ~824k Raw XP/h (level 200 → 250 → 300). Biggest round: 48% of your HP. 293 spawns. Supplies ~111k/h, loot ~531k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
 - [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2): ~781k → ~781k Raw XP/h (level 250 → 300). Biggest round: 44% of your HP. 20 spawns. Supplies ~55k/h, loot ~306k/h. Monsters: Werewolf, War Wolf. Access: [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (mission 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s. From 250; few spawns.
 - [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2): ~871k → ~871k Raw XP/h (level 250 → 300). Biggest round: 50% of your HP. 267 spawns. Supplies ~90k/h, loot ~243k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Access: Carlin 77 / ~19 s. From 250; no quest, close to the depot.
 
@@ -140,6 +142,7 @@ Short version of the monk guides, one block per level band: where to hunt, what 
 **Hunt**
 
 - **Main: [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2)**: ~871k → ~901k → ~956k Raw XP/h (level 300 → 350 → 400). Biggest round: 41% of your HP. 267 spawns. Supplies ~91k/h, loot ~243k/h. Monsters: Vile Grandmaster, Vicious Squire, Cult Believer. Access: Carlin 77 / ~19 s. No quest, close to the depot.
+- [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2): ~846k → ~868k → ~951k Raw XP/h (level 300 → 350 → 400). Biggest round: 40% of your HP. 136 spawns. Supplies ~81k/h, loot ~391k/h. Monsters: Renegade Knight, Vicious Squire, Vile Grandmaster. Access: Edron 589 / ~2.5 min. Floor 2, the "Hero Fortress"; half box.
 - [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2): ~824k → ~914k Raw XP/h (level 300 → 400). Biggest round: 44% of your HP. 293 spawns. Supplies ~106k/h, loot ~581k/h. Monsters: Broken Shaper, Twisted Shaper. Access: Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope.
 - [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2): ~902k → ~958k Raw XP/h (level 350 → 400). Biggest round: 42% of your HP. 30 spawns. Supplies ~108k/h, loot ~512k/h. Monsters: Werebear, Werebadger, Wereboar. Access: [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest), mission The Curse Spreads. From 350; few spawns.
 - [Iksupan (Port Hope)](https://tibiamaps.io/map#32727,32876,7:2): ~692k → ~761k → ~860k Raw XP/h (level 300 → 350 → 400). Biggest round: 47% of your HP. 318 spawns. Supplies ~84k/h, loot ~335k/h. Monsters: Iks Chuka, Iks Aucar, Iks Pututu. Access: [Adventures of Galthen Quest](https://tibia.fandom.com/wiki/Adventures_of_Galthen_Quest) (only the City of Gold mission: no level needed, 5 Nails and a key you assemble). Port Hope 232 / ~1.0 min. Huge area.

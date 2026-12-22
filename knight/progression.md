@@ -4,7 +4,7 @@ What a solo knight builds besides levels, 50 levels at a time: the quests that o
 
 **In short:**
 - There are 833 creatures: 1,247,165 kills and 28,734 charm points to finish them all. 69% of those kills are Hard and Challenging creatures, which need a high level. Finishing everything is a goal of years, so go for the most charm points per hour in your level band.
-- Below level 100 there are 376 creatures to finish for 7,152 charm points. Doing the fastest ones first, your first 300 hours of Bestiary hunting there give about 1,589 charm points; a few slow ones take hundreds of hours each, so leave those for later.
+- Below level 100 there are 377 creatures to finish for 7,177 charm points. Doing the fastest ones first, your first 300 hours of Bestiary hunting there give about 1,589 charm points; a few slow ones take hundreds of hours each, so leave those for later.
 - **Beastly** (2,000 charm points) takes about 563 hours with creatures below level 50, fastest first.
 - Join the **Paw and Fur** hunters in Port Hope from level 6 and get an **Adventurer's Stone**: the tasks pay experience and open bosses while the same kills fill your Bestiary.
 - Hunt in a party when you can: everyone who hit a creature in the 5 minutes before it died gets the kill.
@@ -214,7 +214,7 @@ Only the hunting grounds this guide sends you to. "Level" is the quest's own min
 | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest) | 0 / 100 | The Curse Spreads part; up to the Paradise Lost mission, which opens the island of Oskayaat | Last Sanctum, Murky Caverns | 5 | 200 |
 | [An Uneasy Alliance Quest](https://tibia.fandom.com/wiki/An_Uneasy_Alliance_Quest) | 0 / 70+ |  | Zao Palace Antechambers | 1 | 25 |
 | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest) | 61 / 61 |  | Sea Serpent Area | 1 | 25 |
-| [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) | 0 / 200 | Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers | Old Masonry (-1 to -2), Old Masonry (-3), Replica Dungeon | 6 | 150 |
+| [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) | 0 / 200 | Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers | Old Masonry (-3), Replica Dungeon | 5 | 125 |
 | [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) | 100 / 200 | each 8-hour visit: 10 Suspicious Devices (Market) or 10 task points | Warzone 5 | 2 | 100 |
 | [The Ape City Quest](https://tibia.fandom.com/wiki/The_Ape_City_Quest) | 0 / 130+ |  | Deeper Banuta | 1 | 25 |
 | [Twenty Miles Beneath the Sea Quest](https://tibia.fandom.com/wiki/Twenty_Miles_Beneath_the_Sea_Quest) | 0 / 100 |  | Seacrest Grounds | 9 | 240 |
@@ -550,7 +550,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Corrupted Skeleton | Trivial | 250 | 5 | 45 | [Cemetery Quarter](https://tibia.fandom.com/wiki/Cemetery_Quarter) | ? | ? | [In Service of Yalahar Quest](https://tibia.fandom.com/wiki/In_Service_of_Yalahar_Quest) |
 
 ### Levels 50–100
-124 creatures, 138,550 kills, 3,292 charm points, about 2,376 hours (16 without an estimate). Running total: 7,152 charm points, 5,201 hours.
+125 creatures, 139,550 kills, 3,317 charm points, about 2,363 hours (16 without an estimate). Running total: 7,177 charm points, 5,188 hours.
 
 **Quests**
 
@@ -645,6 +645,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Crystalcrusher | Medium | 1,000 | 25 | 80 | [Crystal Gardens](https://tibiamaps.io/map#32020,32888,9:2) | 84 | 12 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
 | Cult Believer | Medium | 1,000 | 25 | 90 | [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | 83 | 12 | [Cults of Tibia Quest](https://tibia.fandom.com/wiki/Cults_of_Tibia_Quest) |
 | Quara Predator | Medium | 1,000 | 25 | 55 | [Quara Grotto (-2 to -3)](https://tibiamaps.io/map#32208,32887,9:2) | 82 | 12 |  |
+| Renegade Knight | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 80 | 12 |  |
 | Quara Constrictor Scout | Medium | 1,000 | 25 | 70 | [Malada (-1 to -3)](https://tibiamaps.io/map#32016,32713,8:2) | 81 | 12 | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) |
 | Lizard High Guard | Medium | 1,000 | 25 | 85 | [Chaochai (Zao)](https://tibiamaps.io/map#33242,31164,7:2) | 81 | 12 |  |
 | Vampire Viscount | Medium | 1,000 | 25 | 60 | [Edron Vampire Crypt](https://tibiamaps.io/map#33109,31722,7:2) | 79 | 13 |  |
@@ -668,18 +669,18 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Ice Dragon | Medium | 1,000 | 25 | 65 | [The First Dragon's Lair](https://tibiamaps.io/map#32025,32484,11:2) | 45 | 22 |  |
 | Candy Floss Elemental | Hard | 2,500 | 50 | 95 | [Dessert Dungeons](https://tibiamaps.io/map#33398,32103,8:2) | 56 | 45 |  |
 | Baleful Bunny | Medium | 1,000 | 25 | 80 | [Percht Island](https://tibiamaps.io/map#33781,31032,7:2) | 44 | 23 |  |
+| Hero | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 43 | 23 |  |
 | Nibblemaw | Hard | 2,500 | 50 | 75 | [Chocolate Mines](https://tibiamaps.io/map#33409,32154,9:2) | 46 | 54 |  |
 | Swarmer | Medium | 1,000 | 25 | 80 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 36 | 28 |  |
 | Goggle Cake | Hard | 2,500 | 50 | 70 | [Dessert Dungeons](https://tibiamaps.io/map#33448,32158,9:2) | 45 | 55 |  |
 | Ogre Savage | Medium | 1,000 | 25 | 80 | [Krailos Steppe (ogres)](https://tibiamaps.io/map#33639,31656,7:2) | 35 | 29 |  |
 | Dragon Hatchling | Medium | 1,000 | 25 | 50 | [Dragonblaze Peaks (surface)](https://tibiamaps.io/map#33228,31305,7:2) | 34 | 30 |  |
 | Pigeon | Harmless | 25 | 1 | 80 | [Gardens of Night](https://tibiamaps.io/map#33056,32346,10:2) | 21 | 1.2 |  |
+| Blood Priest | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 31 | 32 |  |
 | Humongous Fungus | Hard | 2,500 | 50 | 85 | [Warzone 1](https://tibiamaps.io/map#33049,31938,10:2) | 37 | 68 |  |
-| Blood Priest | Medium | 1,000 | 25 | 60 | [Vampire Crypts](https://tibiamaps.io/map#32973,32442,12:2) | 29 | 35 |  |
 | Nightmare | Medium | 1,000 | 25 | 75 | [Formorgar Mines (-7)](https://tibiamaps.io/map#32146,31120,14:2) | 27 | 37 | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest), [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) |
 | Ladybug | Easy | 500 | 15 | 80 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 22 | 22 |  |
 | Noble Lion | Medium | 1,000 | 25 | 70 | [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) | 22 | 46 | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) |
-| Hero | Medium | 1,000 | 25 | 70 | [Hero Cave (Edron)](https://tibiamaps.io/map#33164,31638,7:2) | 22 | 46 |  |
 | Spidris | Medium | 1,000 | 25 | 95 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | 20 | 49 |  |
 | Merlkin | Easy | 500 | 15 | 50 | [Banuta (surface)](https://tibiamaps.io/map#32807,32542,7:2) | 17 | 30 |  |
 | Cult Scholar | Medium | 1,000 | 25 | 90 | [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | 20 | 50 | [Cults of Tibia Quest](https://tibia.fandom.com/wiki/Cults_of_Tibia_Quest) |
@@ -710,7 +711,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Execowtioner | Medium | 1,000 | 25 | 90 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | ? | ? |  |
 
 ### Levels 100–150
-86 creatures, 105,000 kills, 2,460 charm points, about 2,431 hours (10 without an estimate). Running total: 9,612 charm points, 7,632 hours.
+85 creatures, 104,000 kills, 2,435 charm points, about 2,415 hours (10 without an estimate). Running total: 9,612 charm points, 7,603 hours.
 
 **Quests**
 
@@ -782,7 +783,6 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Hellfire Fighter | Hard | 2,500 | 50 | 100 | [Demon Forge](https://tibiamaps.io/map#33192,31690,14:2) | 84 | 30 |  |
 | Werefox | Medium | 1,000 | 25 | 100 | [Last Sanctum](https://tibiamaps.io/map#33352,32003,7:2) | 67 | 15 | [Grimvale Quest](https://tibia.fandom.com/wiki/Grimvale_Quest) |
 | Terror Bird | Easy | 500 | 15 | 100 | [Forbidden Lands (surface)](https://tibiamaps.io/map#32973,32549,7:2) | 52 | 9.6 |  |
-| Renegade Knight | Medium | 1,000 | 25 | 120 | [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2) | 61 | 16 | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) |
 | Faun | Medium | 1,000 | 25 | 100 | [Feyrist Meadows (surface)](https://tibiamaps.io/map#33510,32229,7:2) | 58 | 17 | [Threatened Dreams Quest](https://tibia.fandom.com/wiki/Threatened_Dreams_Quest) |
 | Deepworm | Hard | 2,500 | 50 | 100 | [Gnome Deep Hub](https://tibiamaps.io/map#33773,32262,14:2) | 72 | 35 |  |
 | Grim Reaper | Hard | 2,500 | 50 | 100 | [Drefia (-5 to -7)](https://tibiamaps.io/map#33018,32443,12:2) | 71 | 35 |  |
@@ -826,7 +826,7 @@ With friends (team quests): [The Desert Dungeon](https://tibia.fandom.com/wiki/T
 | Seacrest Serpent | Hard | 2,500 | 50 | 130 | [Seacrest Grounds](https://tibiamaps.io/map#33550,31869,7:2) | ? | ? | [Twenty Miles Beneath the Sea Quest](https://tibia.fandom.com/wiki/Twenty_Miles_Beneath_the_Sea_Quest) |
 
 ### Levels 150–200
-55 creatures, 83,275 kills, 1,826 charm points, about 2,754 hours (7 without an estimate). Running total: 11,438 charm points, 10,386 hours.
+55 creatures, 83,275 kills, 1,826 charm points, about 2,754 hours (7 without an estimate). Running total: 11,438 charm points, 10,357 hours.
 
 **Quests**
 
@@ -902,7 +902,7 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Hive Overseer | Hard | 2,500 | 50 | 190 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | ? | ? |  |
 
 ### Levels 200–250
-36 creatures, 78,000 kills, 1,600 charm points, about 1,497 hours (10 without an estimate). Running total: 13,038 charm points, 11,883 hours.
+36 creatures, 78,000 kills, 1,600 charm points, about 1,497 hours (10 without an estimate). Running total: 13,038 charm points, 11,854 hours.
 
 **Quests**
 
@@ -956,7 +956,7 @@ With friends (team quests): [The Inquisition](https://tibia.fandom.com/wiki/The_
 | Silverfrost Sentinel | Hard | 2,500 | 50 | 240 | [Asura Citadel](https://tibia.fandom.com/wiki/Asura_Citadel) | ? | ? |  |
 
 ### Levels 250–300
-32 creatures, 70,250 kills, 1,430 charm points, about 2,568 hours (4 without an estimate). Running total: 14,468 charm points, 14,451 hours.
+32 creatures, 70,250 kills, 1,430 charm points, about 2,568 hours (4 without an estimate). Running total: 14,468 charm points, 14,422 hours.
 
 **Quests**
 
@@ -1010,7 +1010,7 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Raubritter Skirmisher | Hard | 2,500 | 50 | 275 | [Bloodfire Gorge](https://tibia.fandom.com/wiki/Bloodfire_Gorge) | ? | ? | [The Order of the Stag Quest](https://tibia.fandom.com/wiki/The_Order_of_the_Stag_Quest) |
 
 ### Levels 300–350
-31 creatures, 70,000 kills, 1,410 charm points, about 2,854 hours (3 without an estimate). Running total: 15,878 charm points, 17,305 hours.
+31 creatures, 70,000 kills, 1,410 charm points, about 2,854 hours (3 without an estimate). Running total: 15,878 charm points, 17,275 hours.
 
 **Quests**
 
@@ -1059,7 +1059,7 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Cyclursus | Hard | 2,500 | 50 | 340 | [Forsaken Crypt](https://tibia.fandom.com/wiki/Forsaken_Crypt) | ? | ? |  |
 
 ### Levels 350–400
-41 creatures, 98,000 kills, 1,975 charm points, about 2,400 hours (8 without an estimate). Running total: 17,853 charm points, 19,704 hours.
+41 creatures, 98,000 kills, 1,975 charm points, about 2,400 hours (8 without an estimate). Running total: 17,853 charm points, 19,675 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Chopper (7,200 HP).
 
@@ -1112,7 +1112,7 @@ With friends (team quests): [Heart of Destruction](https://tibia.fandom.com/wiki
 | Guardian of Tales | Hard | 2,500 | 50 | 375 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? | ? |  |
 
 ### Levels 400–450
-17 creatures, 42,500 kills, 850 charm points, about 1,213 hours (6 without an estimate). Running total: 18,703 charm points, 20,918 hours.
+17 creatures, 42,500 kills, 850 charm points, about 1,213 hours (6 without an estimate). Running total: 18,703 charm points, 20,888 hours.
 
 With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki/Ferumbras'_Ascension_Quest) (8% of the sold knights here).
 
@@ -1143,7 +1143,7 @@ With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki
 | Mitmah Seer | Hard | 2,500 | 50 | 400 | [Iksupan Last Stand](https://tibia.fandom.com/wiki/Iksupan_Last_Stand) | ? | ? |  |
 
 ### Levels 450–500
-4 creatures, 10,000 kills, 200 charm points, about 920 hours (1 without an estimate). Running total: 18,903 charm points, 21,838 hours.
+4 creatures, 10,000 kills, 200 charm points, about 920 hours (1 without an estimate). Running total: 18,903 charm points, 21,809 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Mindmasher (9,500 HP), Sugar Daddy (9,500 HP).
 
@@ -1159,7 +1159,7 @@ With friends (team quests): [Ferumbras' Ascension](https://tibia.fandom.com/wiki
 | Brain Squid | Hard | 2,500 | 50 | 450 | [Secret Library](https://tibiamaps.io/map#32177,31927,7:2) | ? | ? |  |
 
 ### Levels 500+
-83 creatures, 375,000 kills, 7,500 charm points, about 18,402 hours (42 without an estimate). Running total: 26,403 charm points, 40,240 hours.
+83 creatures, 375,000 kills, 7,500 charm points, about 18,402 hours (42 without an estimate). Running total: 26,403 charm points, 40,210 hours.
 
 **Bane bosses within reach**, placed by HP (about 20 HP a level; check each one's damage on TibiaWiki before you go): Dazed Leaf Golem (10,000 HP), Inkwing (12,000 HP), Gorga (15,000 HP), Grand Canon Dominus (15,000 HP), Preceptor Lazare (16,000 HP), Grand Commander Soeren (17,000 HP), Grand Chaplain Gaunder (18,000 HP), Sir Leonard (22,000 HP), Enusat the Onyx Wing (25,000 HP), Latrivan (25,000 HP), Thawing Dragon Lord (25,000 HP), Rakesh Moonfang (25,500 HP), Hellgorak (25,850 HP), Mozradek (28,000 HP), Tanjis (30,000 HP)…
 
@@ -1278,7 +1278,7 @@ Each class gives a title when every entry in it is done (very rare and event cre
 | Magical | Master / Mistress of Illusion | 58 | 105,515 | 2,390 | 805 | 4,426 (52 of 58) |
 | Undead | Ghosthunter / Ghosthuntress | 94 | 196,525 | 4,355 | 835 | 7,099 (66 of 94) |
 | Construct | Handyman / Handywoman | 36 | 59,045 | 1,431 | 950 | 3,038 (29 of 36) |
-| Human | Manhunter / Manhuntress | 96 | 148,525 | 3,485 | 1110 | 2,748 (67 of 96) |
+| Human | Manhunter / Manhuntress | 96 | 148,525 | 3,485 | 1110 | 2,719 (67 of 96) |
 
 ## Very rare creatures
 They show up only now and then (often one spawn, or a chance when you kill another creature), so you can't farm them: kill them when you meet them. 5 kills finish each.
@@ -1760,7 +1760,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Blood Beast | Undead | Medium | 1,000 | 25 | 80 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | 14 |
 | Blood Crab | Aquatic | Easy | 500 | 15 | 30 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | 1.7 |
 | Blood Hand | Human | Medium | 1,000 | 25 | 20 | [Drefia (-5 to -7)](https://tibiamaps.io/map#33018,32443,12:2) | 37 |
-| Blood Priest | Human | Medium | 1,000 | 25 | 60 | [Vampire Crypts](https://tibiamaps.io/map#32973,32442,12:2) | 35 |
+| Blood Priest | Human | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 32 |
 | Blue Djinn | Magical | Medium | 1,000 | 25 | 60 | [Marid Territory (Magician Quarter)](https://tibiamaps.io/map#32820,31121,7:2) | 2.3 |
 | Bluebeak | Inkborn | Hard | 2,500 | 50 | 65 | [Book World](https://tibia.fandom.com/wiki/Book_World) | ? |
 | Boar | Mammal | Easy | 500 | 15 | 20 | [Outlaw Camp](https://tibiamaps.io/map#32643,32222,7:2) | 9.6 |
@@ -2062,7 +2062,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Hellhunter Inferniarch | Demon | Hard | 2,500 | 50 | 285 | [Azzilon Catacombs](https://tibiamaps.io/map#33792,32318,11:2) | 100 |
 | Hellspawn | Demon | Medium | 1,000 | 25 | 300 | [Asura Vaults](https://tibiamaps.io/map#32812,32755,9:2) | 12 |
 | Herald of Gloom (very rare) | Demon | Medium | 5 | 50 | 10 | Edron Hero Cave around the Lightbringer's basin. | ? |
-| Hero | Human | Medium | 1,000 | 25 | 70 | [Hero Cave (Edron)](https://tibiamaps.io/map#33164,31638,7:2) | 46 |
+| Hero | Human | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 23 |
 | Hibernal Moth | Vermin | Medium | 1,000 | 25 | 150 | [Court of Winter](https://tibiamaps.io/map#33698,32127,7:2) | 33 |
 | Hideous Fungus | Plant | Hard | 2,500 | 50 | 150 | [Lower Drainage Area](https://tibiamaps.io/map#33643,31893,10:2) | 48 |
 | High Voltage Elemental | Elemental | Medium | 1,000 | 25 | 40 | [Oramond Factory Raids](https://tibiamaps.io/map#33549,31953,13:2) | ? |
@@ -2337,7 +2337,7 @@ The Bosstiary is the Bestiary for bosses. Each boss has three stages; each stage
 | Ravenous Lava Lurker | Elemental | Medium | 1,000 | 25 | 125 | [Gnome Deep Hub](https://tibiamaps.io/map#33949,32164,14:2) | 9.3 |
 | Reality Reaver | Extra Dimensional | Hard | 2,500 | 50 | 200 | [Otherworld](https://tibiamaps.io/map#32171,31368,12:2) | 30 |
 | Redeemed Soul (event) | Magical | Easy | 500 | 15 | 10 | Tainted Caves in the Green Claw Swamp (under the right conditions). | ? |
-| Renegade Knight | Human | Medium | 1,000 | 25 | 120 | [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2) | 16 |
+| Renegade Knight | Human | Medium | 1,000 | 25 | 60 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | 12 |
 | Renegade Quara Constrictor | Aquatic | Medium | 1,000 | 25 | 130 | [Seacrest Grounds](https://tibia.fandom.com/wiki/Seacrest_Grounds) | ? |
 | Renegade Quara Hydromancer | Aquatic | Medium | 1,000 | 25 | 130 | [Seacrest Grounds](https://tibia.fandom.com/wiki/Seacrest_Grounds) | ? |
 | Renegade Quara Mantassin | Aquatic | Medium | 1,000 | 25 | 130 | [Seacrest Grounds](https://tibia.fandom.com/wiki/Seacrest_Grounds) | ? |
