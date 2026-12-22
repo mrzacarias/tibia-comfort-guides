@@ -40,8 +40,8 @@ Corym Mines is popular, and the route above assumes it's free for your 3 hours e
 |---|---|---|---|
 | 20–40 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) (invisibility): ~56k XP/h, ~54k gold/h | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) (invisibility): ~56k XP/h, ~14k gold/h | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) (invisibility): ~44k XP/h, ~45k gold/h |
 | 40–60 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (invisibility): ~75k XP/h, ~152k gold/h | [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) (invisibility): ~74k XP/h, ~93k gold/h | [Krimhorn barbarians (surface)](https://tibiamaps.io/map#32028,31397,7:2) (invisibility): ~71k XP/h, ~40k gold/h |
-| 60–80 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (invisibility): ~92k XP/h, ~176k gold/h | [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) (invisibility): ~84k XP/h, ~103k gold/h | [Krimhorn barbarians (surface)](https://tibiamaps.io/map#32028,31397,7:2) (invisibility): ~82k XP/h, ~46k gold/h |
-| 80–100 | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (invisibility): ~147k XP/h, ~71k gold/h | [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) (invisibility): ~107k XP/h, ~106k gold/h | [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2): ~83k XP/h, ~25k gold/h |
+| 60–80 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (invisibility): ~92k XP/h, ~176k gold/h | [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2): ~84k XP/h, ~39k gold/h | [Ragnir barbarians](https://tibiamaps.io/map#32135,31332,7:2) (invisibility): ~84k XP/h, ~103k gold/h |
+| 80–100 | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (invisibility): ~147k XP/h, ~71k gold/h | [Corym Black Market (Liberty Bay)](https://tibiamaps.io/map#32268,32835,7:2) (invisibility): ~107k XP/h, ~106k gold/h | [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2): ~93k XP/h, ~40k gold/h |
 
 The numbers are for the route's skill at each level. If Corym Mines were taken every single day, the route would look like this:
 
@@ -61,10 +61,10 @@ The route is slower and loots less:
 | Levels | Hunting ground | Invisible | Hours | XP/h | Gold/h |
 |---|---|---|---|---|---|
 | 8–20 | Targuna missions: [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2), [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2), [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | – | 1.5 h | – | – |
-| 20–40 | [Reptile and Crustacean Caves (Tiquanda)](https://tibiamaps.io/map#32590,32694,8:2) | – | 17.5 h | ~20k | ~14k |
+| 20–40 | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | – | 15.5 h | ~44k | ~49k |
 | 40–60 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | – | 23.0 h | ~66k | ~76k |
-| 60–80 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | – | 39.0 h | ~68k | ~80k |
-| 80–100 | [Cormaya Dwarf Cave](https://tibiamaps.io/map#33345,32027,7:2) | – | 51.0 h | ~83k | ~25k |
+| 60–80 | [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | – | 32.0 h | ~91k | ~39k |
+| 80–100 | [Dark Pyramid](https://tibiamaps.io/map#33307,32286,7:2) | – | 50.0 h | ~93k | ~40k |
 
 ## Weekly tasks: only the cheap ones
 The **Task Board** gives each character 6 delivery tasks and 6 kill tasks a week, reset on Monday at server save (9 of each with the Permanent Weekly Task Expansion, 750 TC in the Store). The list is drawn for you: you can't choose or reroll it. A delivery task gives **half a level of experience up to level 82**, and 1,994 × your level after that. Kill tasks give the same, with a cap (200k experience for beginner tasks, 800k for adept).
@@ -113,13 +113,12 @@ So: save the 3 free wildcards each week. Every second week, spend 5 on Stonerefi
 ## Week by week
 | Week | Level (invisibility) | Magic level / shielding | Level (no invisibility) | Magic level / shielding |
 |---|---|---|---|---|
-| 1 | 51 | 37 / 25 | 43 | 33 / 25 |
-| 2 | 69 | 45 / 27 | 61 | 40 / 27 |
-| 3 | 81 | 49 / 27 | 72 | 44 / 27 |
-| 4 | 98 | 53 / 28 | 82 | 47 / 28 |
-| 5 | 100 (29) | 53 / 28 | 91 | 50 / 29 |
-| 6 | 100 (29) | 53 / 28 | 98 | 53 / 29 |
-| 7 | 100 (29) | 53 / 28 | 100 (44) | 53 / 29 |
+| 1 | 51 | 37 / 25 | 45 | 33 / 25 |
+| 2 | 69 | 45 / 27 | 62 | 41 / 27 |
+| 3 | 81 | 49 / 27 | 75 | 46 / 27 |
+| 4 | 98 | 53 / 28 | 85 | 49 / 28 |
+| 5 | 100 (29) | 53 / 28 | 94 | 51 / 29 |
+| 6 | 100 (29) | 53 / 28 | 100 (41) | 53 / 29 |
 
 Skills are after each day's training. Once a route reaches level 100, its column shows the day it got there.
 
@@ -129,8 +128,8 @@ Skills are after each day's training. Once a route reaches level 100, its column
 | Invisibility + weekly tasks | 29 | 87 | 53 | ~7 | 10.9M |
 | Invisible + tasks, Corym Mines always taken | 32 | 96 | 55 | ~7 | 10.1M |
 | Invisibility only | 32 | 96 | 54 | – | 12.6M |
-| No invisibility + weekly tasks | 44 | 132 | 53 | ~11 | 8.4M |
-| No invisibility, no tasks | 51 | 153 | 55 | – | 10.5M |
+| No invisibility + weekly tasks | 41 | 123 | 53 | ~7 | 8.0M |
+| No invisibility, no tasks | 45 | 135 | 54 | – | 9.4M |
 
 Invisibility is the fastest. Without it, the route takes longer and leaves less gold at the end. Gold left = loot minus potions, rings and deliveries, without gear.
 
@@ -168,13 +167,13 @@ How much the world changes the price: each sale's price compared with the median
 |---|---|---|---|---|---|
 | 2 | Invisibility + weekly tasks | 42 | ~352 | ~252 | ~252 |
 | 2 | Invisible + tasks, Corym Mines always taken | 44 | ~323 | ~221 | ~221 |
-| 2 | No invisibility + weekly tasks | 63 | ~300 | ~143 | ~143 |
+| 2 | No invisibility + weekly tasks | 58 | ~299 | ~155 | ~155 |
 | 3 | Invisibility + weekly tasks | 29 | ~369 | ~382 | ~382 |
 | 3 | Invisible + tasks, Corym Mines always taken | 32 | ~351 | ~329 | ~329 |
-| 3 | No invisibility + weekly tasks | 44 | ~316 | ~215 | ~216 |
+| 3 | No invisibility + weekly tasks | 41 | ~307 | ~225 | ~225 |
 | 5 | Invisibility + weekly tasks | 21 | ~418 | ~597 | ~598 |
 | 5 | Invisible + tasks, Corym Mines always taken | 22 | ~378 | ~515 | ~515 |
-| 5 | No invisibility + weekly tasks | 33 | ~365 | ~332 | ~332 |
+| 5 | No invisibility + weekly tasks | 29 | ~354 | ~366 | ~367 |
 
 TC per character = 0.88 × the median price at level 100 (magic level within 5 of the route's, since the price barely moves with skill there) − the 50 TC fee (counted for 1 in 5 auctions not selling) + the gold left, at 47,000 gold per Tibia Coin. At 3 hours a day that's about **382 TC a month**, and about 382 on an Optional PvP, green world (×1.00).
 
