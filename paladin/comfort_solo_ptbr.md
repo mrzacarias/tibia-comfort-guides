@@ -29,7 +29,7 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 ## Lendo as tabelas
 
-- **Duas listas por faixa:** as 5 hunts com mais Raw XP e as 5 com mais lucro. Uma hunt pode estar nas duas.
+- **Duas listas por faixa:** as 5 hunts com mais Raw XP e as 5 com mais lucro. Uma hunt pode estar nas duas. Pelo menos 3 de cada lista servem desde o primeiro level da faixa; as outras abrem antes do último level dela.
 - **Raw XP/h:** experiência por hora sem bônus de stamina, prey, boosted creature ou evento, no primeiro level em que a hunt passa na faixa e no último level da faixa.
 - **Lucro/h:** loot a preço de Market menos potions e outros supplies, nos mesmos levels.
 - **Contínuo:** o dano contínuo, em parte da sua magia de cura mais forte usada a cada segundo. Preparo, Atenção e Contínuo são do primeiro level em que a hunt passa.
@@ -65,20 +65,20 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 0 | 5% | 58k–109k | 7k–13k |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (a partir do 30) | Ankrahmun 351 / ~1.5 min | 0 | 2 | 7% | 57k–119k | 31k–64k |
+| [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) (a partir do 40) | Edron 129 / ~30 s | 0 | 2 | 15% | 51k | 117k–118k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 50k–59k | 59k–69k |
 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal in Emiliana's house | 0 | 1 | 3% | 41k–52k | 30k–38k |
-| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 0 | 2% | 38k–43k | 49k–56k |
-| [Mintwallin](https://tibiamaps.io/map#32447,32101,15:2) | Thais 221 / ~55 s | 0 | 2 | 13% | 30k–63k | 14k–28k |
 
 **Melhores para lucro**
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) (a partir do 40) | Edron 129 / ~30 s | 0 | 2 | 15% | 51k | 117k–118k |
+| [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) (a partir do 40) | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | 0 | 2 | 13% | 39k–64k | 97k–160k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 50k–59k | 59k–69k |
 | [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 0 | 2% | 38k–43k | 49k–56k |
 | [Mountain Tomb (-6 to -8)](https://tibiamaps.io/map#33132,32568,13:2) | Ankrahmun 287 / ~1.2 min | 0 | 1 | 6% | 20k–22k | 43k–48k |
-| [Ghoul Hill](https://tibiamaps.io/map#33203,31680,7:2) | Edron 306 / ~1.3 min | 0 | 2 | 2% | 15k–19k | 38k–48k |
-| [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal in Emiliana's house | 0 | 1 | 3% | 41k–52k | 30k–38k |
 
 ## Level 50–120
 
@@ -104,21 +104,21 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) (a partir do 100) | Edron 589 / ~2.5 min | 2 | 2 | 16% | 510k–553k | 147k–170k |
+| [Old Fortress, Bonebeasts (Edron)](https://tibiamaps.io/map#33224,31652,8:2) (a partir do 100) | Edron 335 / ~1.4 min | 2 | 2 | 8% | 476k–506k | 97k–107k |
 | [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | Ankrahmun 351 / ~1.5 min | 0 | 1 | 8% | 119k–180k | 64k–84k |
 | [Stone Tomb (-6 to -8)](https://tibiamaps.io/map#33282,32743,13:2) | Ankrahmun 250 / ~1.0 min | 0 | 2 | 27% | 113k–175k | 101k–144k |
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 0 | 2% | 109k–128k | 13k–11k |
-| [Chor (lizards)](https://tibiamaps.io/map#32952,32855,7:2) | Port Hope 524 / ~2.2 min | 0 | 1 | 7% | 97k–137k | 22k–23k |
-| [Venore Corym Cave](https://tibiamaps.io/map#33073,32085,7:2) | Venore 108 / ~25 s | 0 | 2 | 20% | 84k–133k | 90k–121k |
 
 **Melhores para lucro**
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 0 | 2 | 17% | 68k–105k | 316k–460k |
+| [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) (a partir do 70) | Liberty Bay 143 / ~35 s | 0 | 1 | 1% | 143k–159k | 278k–313k |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (a partir do 70) | Edron 269 / ~1.1 min | 0 | 1 | 1% | 107k–118k | 196k–223k |
 | [Lair of the Treeling Witch (Cormaya, -2)](https://tibiamaps.io/map#33338,31972,9:2) | Edron 36 / ~9 s, Captain Seahorse's boat to Cormaya, then 137 / ~34 s | 0 | 1 | 15% | 64k–91k | 160k–215k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | Carlin 173 / ~45 s | 0 | 1 | 12% | 68k–103k | 133k–182k |
-| [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold). Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | 0 | 1 | 11% | 68k–107k | 131k–184k |
-| [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) | Edron 129 / ~30 s | 0 | 1 | 13% | 51k–57k | 118k–137k |
 
 ## Level 120–200
 
@@ -144,11 +144,11 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) (a partir do 150) | Carlin 77 / ~19 s | 2 | 2 | 13% | 756k–842k | -88k a -61k |
+| [Vengoth Werewolf Cave](https://tibiamaps.io/map#32980,31497,7:2) (a partir do 150) | [Blood Brothers Quest](https://tibia.fandom.com/wiki/Blood_Brothers_Quest) (missão 4). Yalahar 158 / ~40 s, Harlow's boat to Vengoth, then 169 / ~42 s | 2 | 2 | 5% | 726k–727k | 23k–28k |
 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | Edron 589 / ~2.5 min | 2 | 2 | 14% | 553k–806k | 170k–83k |
 | [Dragonblaze Peaks (+3 to +6)](https://tibiamaps.io/map#33228,31305,4:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (iniciada: peça uma mission ao Ongulf, o que abre as portas dos elevadores). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | 2 | 2 | 15% | 533k–684k | -7k a -185k |
 | [Old Fortress, Bonebeasts (Edron)](https://tibiamaps.io/map#33224,31652,8:2) | Edron 335 / ~1.4 min | 2 | 2 | 7% | 506k–611k | 107k a -70k |
-| [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 2 | 2 | 8% | 496k–652k | 110k a -50k |
-| [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 2 | 16% | 478k–748k | 227k–213k |
 
 **Melhores para lucro**
 
@@ -183,21 +183,21 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) (a partir do 250) | Rathleton, then eastern Oramond | 2 | 2 | 17% | 1,1M | 215k–235k |
+| [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) (a partir do 250) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 2 | 2 | 12% | 1,0M–1,1M | 411k–435k |
 | [Frost Dragon Tunnel](https://tibiamaps.io/map#32106,31112,5:2) | Svargrond, on foot over the ice | 2 | 2 | 9% | 961k–973k | -150k a -146k |
 | [Oramond Marshes](https://tibiamaps.io/map#33633,31992,7:2) | Rathleton, then south into the Oramond marshes | 2 | 2 | 10% | 883k–926k | -38k a -18k |
 | [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | Carlin 77 / ~19 s | 2 | 1 | 11% | 842k–889k | -61k a -40k |
-| [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2) | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) (1.500 de reputação com o Eustacio nos Pirat Raids). Issavi ~10 / ~5 s (+ shell) | 2 | 2 | 12% | 831k–883k | -9k a 16k |
-| [Sea Serpent Area](https://tibiamaps.io/map#31929,31069,8:2) | [The Hunt for the Sea Serpent Quest](https://tibia.fandom.com/wiki/The_Hunt_for_the_Sea_Serpent_Quest). Svargrond 103 / ~26 s, Captain Haba's sea serpent boat | 2 | 2 | 12% | 812k–905k | -133k a -108k |
 
 **Melhores para lucro**
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) (a partir do 250) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 2 | 2 | 12% | 1,0M–1,1M | 411k–435k |
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 2 | 0 | 1% | 130k | 356k–358k |
 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | Gray Beach 140 / ~35 s | 2 | 2 | 13% | 785k–835k | 246k–289k |
+| [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) (a partir do 250) | Rathleton, then eastern Oramond | 2 | 2 | 17% | 1,1M | 215k–235k |
 | [Horestis Tomb (Ankrahmun, -4 to -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 2 | 1 | 4% | 457k–467k | 214k–230k |
-| [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 1 | 10% | 748k–824k | 213k–275k |
-| [Astral Shaper Ruins](https://tibiamaps.io/map#32905,32847,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Gate nos Halls of Hope) | 2 | 2 | 10% | 736k–810k | 182k–237k |
 
 ## Level 300–400
 
@@ -217,11 +217,11 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2) (a partir do 350) | [Bigfoot's Burden Quest](https://tibia.fandom.com/wiki/Bigfoot's_Burden_Quest) (as Warzones 1 a 3); [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (cada visita de 8 horas: 10 Suspicious Devices (Market) ou 10 pontos de task) | 2 | 2 | 19% | 1,3M | 128k–150k |
 | [Medusa Tower](https://tibiamaps.io/map#32860,32829,7:2) | Port Hope 387 / ~1.6 min | 2 | 2 | 22% | 1,2M–1,3M | 52k–100k |
 | [Warzone 4](https://tibiamaps.io/map#33532,32258,15:2) | [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (Gnome Deep Hub) | 2 | 2 | 20% | 1,2M–1,3M | 130k–197k |
 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | Rathleton, then eastern Oramond | 2 | 2 | 16% | 1,1M–1,3M | 235k–315k |
 | [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 2 | 2 | 11% | 1,1M–1,2M | 435k–519k |
-| [Frost Dragon Tunnel](https://tibiamaps.io/map#32106,31112,5:2) | Svargrond, on foot over the ice | 2 | 1 | 8% | 973k–1,1M | -146k a -122k |
 
 **Melhores para lucro**
 
@@ -251,11 +251,11 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Abandoned Sewers](https://tibiamaps.io/map#33392,32086,10:2) (a partir do 500) | [Dark Trails Quest](https://tibia.fandom.com/wiki/Dark_Trails_Quest). Rathleton, under the Glooth Factory | 2 | 3 | 22% | 1,7M–1,8M | 324k–383k |
 | [Asura Palace](https://tibiamaps.io/map#32953,32685,7:2) | Nenhum (Port Hope, a leste do Kha'zeel Pass) | 2 | 2 | 19% | 1,6M–1,8M | 24k–80k |
 | [Ancient Ancestorial Grounds](https://tibiamaps.io/map#33572,31417,14:2) | [The Secret Library Quest](https://tibia.fandom.com/wiki/The_Secret_Library_Quest), a parte dos deathlings (level 250) | 2 | 2 | 22% | 1,5M–1,7M | 38k–115k |
 | [Medusa Tower](https://tibiamaps.io/map#32860,32829,7:2) | Port Hope 387 / ~1.6 min | 2 | 2 | 19% | 1,3M–1,4M | 100k–154k |
 | [Warzone 6](https://tibiamaps.io/map#33829,32128,14:2) | [Bigfoot's Burden Quest](https://tibia.fandom.com/wiki/Bigfoot's_Burden_Quest) (as Warzones 1 a 3); [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (cada visita de 8 horas: 10 Suspicious Devices (Market) ou 10 pontos de task) | 2 | 2 | 19% | 1,3M–1,5M | 150k–235k |
-| [Warzone 4](https://tibiamaps.io/map#33532,32258,15:2) | [Dangerous Depths Quest](https://tibia.fandom.com/wiki/Dangerous_Depths_Quest) (Gnome Deep Hub) | 2 | 2 | 18% | 1,3M–1,5M | 197k–285k |
 
 **Melhores para lucro**
 
@@ -265,7 +265,7 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold; ela também libera as tartarugas da Marina). Liberty Bay, then a sea turtle | 2 | 0 | 0% | 132k | 367k–370k |
 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | Gray Beach 140 / ~35 s | 2 | 1 | 10% | 936k–1,0M | 365k–437k |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 2 | 0 | 8% | 925k–1,0M | 348k–425k |
-| [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) | Rathleton, then eastern Oramond | 2 | 1 | 15% | 1,3M | 315k–375k |
+| [Abandoned Sewers](https://tibiamaps.io/map#33392,32086,10:2) (a partir do 500) | [Dark Trails Quest](https://tibia.fandom.com/wiki/Dark_Trails_Quest). Rathleton, under the Glooth Factory | 2 | 3 | 22% | 1,7M–1,8M | 324k–383k |
 
 ## Level 600–800
 
