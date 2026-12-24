@@ -63,7 +63,7 @@ Every hunting ground gets two grades, from 0 (the calmest) up:
 
 | Hunting ground | Access | Prep | Hunt | Steady | Raw XP/h | Profit/h |
 |---|---|---|---|---|---|---|
-| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (from 30) | Ankrahmun 351 / ~1.5 min | 1 | 2 | 1% | 59k–151k | 24k–79k |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (from 40) | Ankrahmun 351 / ~1.5 min | 0 | 2 | 0% | 68k–151k | 36k–79k |
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: after the 5-tome first part, give Albinius 50 Marsh Stalker Feathers; no level needed). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 0 | 1% | 55k–107k | 6k–12k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (from 40) | Carlin 173 / ~45 s | 0 | 2 | 1% | 51k–82k | 99k–156k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 46k–60k | 53k–70k |
@@ -76,7 +76,7 @@ Every hunting ground gets two grades, from 0 (the calmest) up:
 | [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) (from 40) | Edron 129 / ~30 s | 0 | 2 | 3% | 49k | 119k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (from 40) | Carlin 173 / ~45 s | 0 | 2 | 1% | 51k–82k | 99k–156k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 46k–60k | 53k–70k |
-| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 0 | 1% | 35k–43k | 46k–56k |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 1 | 1% | 35k–43k | 46k–56k |
 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (Burning Heat mission, from level 12). Targuna, portal in Emiliana's house | 0 | 1 | 3% | 37k–52k | 28k–39k |
 
 ## Level 50–120
@@ -145,19 +145,19 @@ Every hunting ground gets two grades, from 0 (the calmest) up:
 |---|---|---|---|---|---|---|
 | [Yakchal Crypt](https://tibiamaps.io/map#32205,31002,14:2) (from 150) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (needed before the Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (up to mission 9 (Formorgar Mines 1)). Svargrond, on foot over the ice, then down into the Formorgar Mines | 2 | 2 | 4% | 571k | 62k–64k |
 | [Killer Caiman Cave (Farmine)](https://tibiamaps.io/map#33137,31448,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (started: ask Ongulf for a mission, which opens the doors to the elevators). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | 1 | 2 | 3% | 291k–352k | 55k–76k |
-| [Ramoa](https://tibiamaps.io/map#31931,32567,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Ramoa part: level 35, after the Goroma Volcano part (Spellbook of Dragha and three fresh corpses)). Liberty Bay 85 / ~21 s, Jack Fate's boat to Goroma, then the teleport to Ramoa | 0 | 2 | 2% | 278k–315k | 121k–135k |
-| [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (it opens the portal to the hunting ground). Darashia 172 / ~45 s | 0 | 2 | 2% | 270k–307k | 105k–120k |
+| [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) (from 150) | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (it opens the portal to the hunting ground). Darashia 172 / ~45 s | 0 | 2 | 1% | 281k–307k | 110k–120k |
 | [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (started: talk to the Corym Ratter and the Corym Servant). Venore 98 / ~25 s | 0 | 2 | 1% | 240k–252k | 134k–141k |
+| [Stone Tomb (-4 to -5)](https://tibiamaps.io/map#33282,32743,11:2) | Ankrahmun 250 / ~1.0 min | 0 | 3 | 1% | 230k–258k | 121k–139k |
 
 **Best for profit**
 
 | Hunting ground | Access | Prep | Hunt | Steady | Raw XP/h | Profit/h |
 |---|---|---|---|---|---|---|
 | [Laguna Islands, Blood Crabs](https://tibiamaps.io/map#32466,32939,11:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold; it also unlocks Marina's sea turtles). Liberty Bay, then a sea turtle | 0 | 1 | 0% | 119k–130k | 549k–599k |
-| [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 1 | 0% | 170k–189k | 350k–388k |
-| [Helheim](https://tibiamaps.io/map#32478,31179,7:2) | [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | 0 | 2 | 1% | 218k–247k | 251k–287k |
+| [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 2 | 0% | 170k–189k | 350k–388k |
 | [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (Access to Meriana part, no level needed: errands, a Rake, a Love Poem and about 1,000 gold). Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | 0 | 0 | 0% | 123k–136k | 238k–263k |
-| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | Edron 269 / ~1.1 min | 0 | 1 | 0% | 121k–132k | 235k–258k |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | Edron 269 / ~1.1 min | 0 | 2 | 0% | 121k–132k | 235k–258k |
+| [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | Carlin 173 / ~45 s | 0 | 1 | 0% | 107k–126k | 207k–245k |
 
 ## Level 200–300
 
@@ -216,11 +216,11 @@ Every hunting ground gets two grades, from 0 (the calmest) up:
 
 | Hunting ground | Access | Prep | Hunt | Steady | Raw XP/h | Profit/h |
 |---|---|---|---|---|---|---|
+| [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) (from 350) | Carlin 77 / ~19 s | 1 | 2 | 5% | 1.0M–1.1M | 255k–260k |
 | [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2) (from 350) | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) (1,500 reputation with Eustacio from the Pirat Raids). Issavi ~10 / ~5 s (+ shell) | 1 | 2 | 6% | 1.0M | 311k–316k |
-| [Astral Shaper Ruins](https://tibiamaps.io/map#32905,32847,13:2) (from 350) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Gate in the Halls of Hope) | 0 | 2 | 5% | 1.0M | 617k–636k |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 0 | 2 | 4% | 985k–1.1M | 650k–721k |
-| [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | Carlin 77 / ~19 s | 1 | 2 | 5% | 971k–1.1M | 236k–260k |
 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | Edron 589 / ~2.5 min | 0 | 2 | 4% | 933k–1.0M | 400k–440k |
+| [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 0 | 2 | 5% | 875k–964k | 558k–619k |
 
 **Best for profit**
 
@@ -260,11 +260,11 @@ Every hunting ground gets two grades, from 0 (the calmest) up:
 
 | Hunting ground | Access | Prep | Hunt | Steady | Raw XP/h | Profit/h |
 |---|---|---|---|---|---|---|
-| [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) (from 500) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 0 | 2 | 6% | 1.2M–1.3M | 814k–851k |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 0 | 1 | 5% | 1.1M–1.2M | 721k–832k |
 | [Astral Shaper Ruins](https://tibiamaps.io/map#32905,32847,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Gate in the Halls of Hope) | 0 | 2 | 5% | 1.0M–1.1M | 636k–712k |
 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | Gray Beach 140 / ~35 s | 0 | 2 | 7% | 963k–1.0M | 631k–696k |
 | [Old Masonry (-3)](https://tibiamaps.io/map#32805,31657,10:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: after the 5-tome first part, give Albinius 50 Pelvis Bones; no level needed). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 0 | 2 | 5% | 964k–1.1M | 619k–705k |
+| [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) (from 500) | Rathleton, then eastern Oramond | 0 | 2 | 8% | 1.3M–1.4M | 615k–656k |
 
 ## Level 600–800
 

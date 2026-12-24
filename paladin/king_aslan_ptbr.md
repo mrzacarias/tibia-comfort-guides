@@ -3,7 +3,7 @@
 O King Aslan (um servidor Open Tibia no cliente 15.25) tem **hunts instanciadas**: cópias privadas de hunts reais, um menu por faixa de level. Ninguém divide o respawn com você. Este guia estima quanto um paladin solo faz em cada uma, de 50 em 50 levels, com o mesmo modelo dos [guias públicos](../game_mechanics_ptbr.md#como-os-números-são-feitos), adaptado para paladin e calibrado com quatro hunts testadas (veja Hunts testadas). Mais hunts testadas deixam os números melhores.
 
 ## Resumo
-- Melhor Raw XP por hora entre as instâncias que o paladin típico aguenta com segurança: 50: 282k (Cyclop Edron); 100: 1,19M (Hero Fortress); 150: 1,85M (Hero Fortress); 200: 2,06M (Hero Fortress); 250: 2,35M (Iksupan); 300: 2,76M (Roshamuul); 400: 4,67M (Asura Mirror); 500: 5,10M (Asura Mirror); 600: 6,77M (Winter Court); 800: 7,58M (Winter Court); 1000: 8,48M (Winter Court).
+- Melhor Raw XP por hora entre as instâncias que o paladin típico aguenta com segurança: 50: 282k (Cyclop Edron); 100: 1,19M (Hero Fortress); 150: 1,85M (Hero Fortress); 200: 2,06M (Hero Fortress); 250: 2,35M (Iksupan); 300: 2,74M (Iksupan); 400: 4,67M (Asura Mirror); 500: 5,10M (Asura Mirror); 600: 6,77M (Winter Court); 800: 7,58M (Winter Court); 1000: 8,48M (Winter Court).
 - **Perigo:** um paladin tem mais ou menos dois terços da vida de um knight. Instâncias que batem forte demais ficam **Difíceis** (a sua vida cai de 40% a 80% na pior rodada, com a cura contada) ou **Mortais**. Elas continuam nas tabelas: mais levels, imbuements de proteção ou um time facilitam. O paladin testado caçou a instância de Heroes mais ou menos nos levels 201 a 227, onde ela aparece como Segura (uns 13%).
 - **Posicionamento:** os números contam no máximo 4 monstros colados em você (um meio box encostado numa parede tem 5, um box de canto 3). Kitar (andar com a puxada atrás de você) leva menos dano que qualquer box: use onde uma instância aparece como Difícil.
 - **O macro que os números usam** (o macro helper do King Aslan):
@@ -68,7 +68,7 @@ Melhor XP segura: Cyclop Edron (282k). Melhor lucro seguro: Cyclop Edron (65k).
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Difícil (48%) | Leve (69%) | 425k | 305k | 23k | 282k | 3,5 | Stonerefiner 100% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Mortal (594%) | Pesado demais (1062%) | 657k | 406k | 684k | -277k | 5,6 | **mais de uma potion por segundo: não dá para caçar assim**; Werehyaena 72%, Werehyaena Shaman 28%; mais lucro um grupo por vez: -191k/h |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Mortal (155%) | Pesado demais (235%) | 339k | 0 | 93k | -93k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -36k/h |
-| [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Mortal (104%) | Pesado demais (286%) | 272k | 143k | 135k | 8k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18%; mais lucro um grupo por vez: 36k/h |
+| [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Mortal (107%) | Pesado demais (286%) | 272k | 143k | 135k | 8k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18%; mais lucro um grupo por vez: 36k/h |
 
 Sem números aqui: Gazer Spectre.
 
@@ -107,7 +107,7 @@ Melhor XP segura: Hero Fortress (1,85M). Melhor lucro seguro: Hero Fortress (587
 |---|---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (19%) | Leve (26%) | 1,85M | 977k | 390k | 587k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (28%) | Leve (33%) | 1,42M | 0 | 427k | -427k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -266k/h |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (21%) | Leve (27%) | 1,30M | 636k | 375k | 260k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (22%) | Leve (27%) | 1,30M | 636k | 375k | 260k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (13%) | Leve (11%) | 1,19M | 608k | 336k | 272k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (10%) | Leve (6%) | 1,06M | 764k | 315k | 449k | 3,3 | Stonerefiner 100% |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (7%) | Leve (5%) | 653k | 199k | 314k | -115k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
@@ -129,7 +129,7 @@ Melhor XP segura: Hero Fortress (2,06M). Melhor lucro seguro: Hero Fortress (701
 |---|---|---|---|---|---|---|---|---|---|
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (14%) | Leve (21%) | 2,06M | 1,09M | 386k | 701k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (21%) | Leve (27%) | 1,86M | 0 | 452k | -452k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -266k/h |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (16%) | Leve (22%) | 1,39M | 678k | 362k | 316k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (17%) | Leve (22%) | 1,39M | 678k | 362k | 316k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (10%) | Leve (9%) | 1,20M | 615k | 333k | 283k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Stonerefiner](https://tibiamaps.io/map#33055,32012,11:2) | 50 | Seguro (8%) | Leve (4%) | 1,04M | 747k | 312k | 435k | 3,3 | Stonerefiner 100% |
 | [Cyclop Edron](https://tibiamaps.io/map#33251,31698,7:2) | 50 | Seguro (5%) | Leve (3%) | 644k | 196k | 303k | -106k | 3,3 | Cyclops 42%, Cyclops Drone 36%, Cyclops Smith 22% |
@@ -151,13 +151,13 @@ Melhor XP segura: Iksupan (2,35M). Melhor lucro seguro: Iksupan (1,42M).
 |---|---|---|---|---|---|---|---|---|---|
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (21%) | Leve (24%) | 2,35M | 1,83M | 408k | 1,42M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (11%) | Leve (21%) | 2,26M | 1,19M | 391k | 802k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (37%) | Leve (69%) | 2,22M | 1,45M | 540k | 905k | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (17%) | Leve (28%) | 1,68M | 0 | 426k | -426k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -269k/h |
-| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (12%) | Leve (21%) | 1,54M | 750k | 364k | 386k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
+| [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (14%) | Leve (21%) | 1,54M | 750k | 364k | 386k | 2,6 | Glooth Blob 54%, Devourer 31%, Blood Beast 8% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (8%) | Leve (8%) | 1,32M | 676k | 341k | 335k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Difícil (53%) | Leve (56%) | 3,58M | 1,49M | 478k | 1,01M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Were Lions](https://tibiamaps.io/map#33128,32251,11:2) | 150 | Difícil (67%) | Leve (60%) | 2,85M | 2,17M | 504k | 1,66M | 3,9 | Werelion 44%, Werelioness 42%, White Lion 14% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (67%) | Pesado (76%) | 2,28M | 1,37M | 551k | 818k | 3,1 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Difícil (51%) | Leve (69%) | 2,22M | 1,45M | 540k | 905k | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (57%) | Leve (52%) | 1,68M | 1,07M | 439k | 635k | 1,7 | Fury 100% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Mortal (198%) | Pesado demais (198%) | 4,86M | 1,94M | 891k | 1,05M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Mortal (101%) | Pesado (131%) | 4,34M | 2,15M | 662k | 1,48M | 5,6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
@@ -166,7 +166,7 @@ Melhor XP segura: Iksupan (2,35M). Melhor lucro seguro: Iksupan (1,42M).
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Mortal (103%) | Pesado (99%) | 2,81M | 1,40M | 600k | 796k | 3,5 | Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Mortal (112%) | Pesado (130%) | 2,23M | 1,07M | 697k | 371k | 2,9 | Adult Goanna 32%, Young Goanna 24%, Manticore 22% |
 | [Flimsy](https://tibiamaps.io/map#33494,31433,8:2) | 250 | Mortal (199%) | Pesado demais (172%) | 2,14M | 1,08M | 751k | 329k | 3,1 | Flimsy Lost Soul 59%, Mean Lost Soul 41%; recebe só 59% do dano físico e holy: as kills demoram mais |
-| [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Mortal (127%) | Pesado (119%) | 1,93M | 864k | 614k | 250k | 3,1 | Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20% |
+| [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Mortal (128%) | Pesado (119%) | 1,93M | 864k | 614k | 250k | 3,1 | Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20% |
 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 250 | Mortal (89%) | Pesado (117%) | 904k | 425k | 647k | -223k | 2,9 | Gazer Spectre 38%, Ripper Spectre 24%, Burster Spectre 21%; recebe só 41% do dano físico e holy: as kills demoram mais |
 
 ## Levels 300–350
@@ -177,13 +177,12 @@ Melhor XP segura: Iksupan (2,35M). Melhor lucro seguro: Iksupan (1,42M).
 - **Barato:** Lion Longbow (fica perto do Falcon Bow), Depth Lorica, Lion Spangenhelm, Prismatic Legs, Winged Boots, Foxtail Amulet, Butterfly Ring.
 - **Impacto:** Lion Longbow para Falcon Bow é só distance +1, uns +0,6% no level 350; gaste antes em Precision e Strike.
 
-Melhor XP segura: Roshamuul (2,76M). Melhor lucro seguro: Iksupan (1,71M).
+Melhor XP segura: Iksupan (2,74M). Melhor lucro seguro: Iksupan (1,71M).
 
 | Instância | A partir do level | Perigo | Contínuo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|---|
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (30%) | Leve (75%) | 2,76M | 1,79M | 580k | 1,21M | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (18%) | Leve (25%) | 2,74M | 2,14M | 422k | 1,71M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
-| [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (9%) | Leve (21%) | 2,61M | 1,37M | 407k | 967k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
+| [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (10%) | Leve (21%) | 2,61M | 1,37M | 407k | 967k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (14%) | Leve (29%) | 2,52M | 0 | 500k | -500k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -275k/h |
 | [West Oramond](https://tibiamaps.io/map#33527,31940,7:2) | 150 | Seguro (15%) | Leve (21%) | 1,80M | 793k | 350k | 442k | 4,2 | Glooth Blob 28%, Rot Elemental 14%, Blood Beast 13% |
 | [Ancient Scarab](https://tibiamaps.io/map#33375,32649,12:2) | 50 | Seguro (7%) | Leve (8%) | 1,42M | 728k | 347k | 381k | 3,9 | Scarab 51%, Ancient Scarab 30%, Bonebeast 19% |
@@ -191,6 +190,7 @@ Melhor XP segura: Roshamuul (2,76M). Melhor lucro seguro: Iksupan (1,71M).
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Difícil (44%) | Leve (59%) | 4,18M | 1,74M | 504k | 1,24M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Were Lions](https://tibiamaps.io/map#33128,32251,11:2) | 150 | Difícil (56%) | Leve (62%) | 3,31M | 2,52M | 531k | 1,99M | 3,9 | Werelion 44%, Werelioness 42%, White Lion 14% |
 | [Undead Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (55%) | Pesado (82%) | 2,81M | 1,68M | 593k | 1,09M | 3,1 | Undead Dragon 27%, Nightmare 20%, Dark Torturer 17% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Difícil (42%) | Leve (75%) | 2,76M | 1,79M | 580k | 1,21M | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Fury Oramond](https://tibiamaps.io/map#33666,31924,7:2) | 250 | Difícil (47%) | Leve (58%) | 2,07M | 1,32M | 469k | 856k | 1,7 | Fury 100% |
 | [Buried Cathedral](https://tibiamaps.io/map#33618,32546,13:2) | 250 | Difícil (74%) | Pesado (126%) | 1,23M | 576k | 696k | -120k | 2,9 | Gazer Spectre 38%, Ripper Spectre 24%, Burster Spectre 21%; recebe só 41% do dano físico e holy: as kills demoram mais |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Mortal (165%) | Pesado demais (211%) | 5,86M | 2,34M | 922k | 1,42M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
@@ -199,7 +199,7 @@ Melhor XP segura: Roshamuul (2,76M). Melhor lucro seguro: Iksupan (1,71M).
 | [Summer Court](https://tibiamaps.io/map#33693,32207,7:2) | 250 | Mortal (86%) | Pesado (107%) | 3,42M | 1,70M | 646k | 1,05M | 3,5 | Crazed Summer Rearguard 75%, Insane Siren 13%, Thanatursus 7% |
 | [Goanna](https://tibiamaps.io/map#33929,31576,7:2) | 250 | Mortal (93%) | Pesado (140%) | 2,73M | 1,31M | 757k | 551k | 2,9 | Adult Goanna 32%, Young Goanna 24%, Manticore 22% |
 | [Flimsy](https://tibiamaps.io/map#33494,31433,8:2) | 250 | Mortal (166%) | Pesado demais (188%) | 2,70M | 1,37M | 817k | 550k | 3,1 | Flimsy Lost Soul 59%, Mean Lost Soul 41%; recebe só 59% do dano físico e holy: as kills demoram mais |
-| [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Mortal (105%) | Pesado (130%) | 2,38M | 1,07M | 664k | 405k | 3,1 | Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20% |
+| [Kilmaresh](https://tibiamaps.io/map#33838,31617,4:2) | 250 | Mortal (106%) | Pesado (130%) | 2,38M | 1,07M | 664k | 405k | 3,1 | Burning Gladiator 39%, Priestess of the Wild Sun 31%, Black Sphinx Acolyte 20% |
 
 ## Levels 350–400
 
@@ -214,7 +214,7 @@ Melhor XP segura: Asura Mirror (4,50M). Melhor lucro seguro: Iksupan (1,74M).
 | Instância | A partir do level | Perigo | Contínuo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (37%) | Leve (57%) | 4,50M | 1,88M | 505k | 1,37M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
-| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (25%) | Leve (71%) | 2,93M | 1,91M | 575k | 1,33M | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
+| [Roshamuul](https://tibiamaps.io/map#33551,32549,7:2) | 250 | Seguro (35%) | Leve (71%) | 2,93M | 1,91M | 575k | 1,33M | 2,9 | Frazzlemaw 79%, Silencer 14%, Shock Head 7% |
 | [Iksupan](https://tibiamaps.io/map#32727,32876,7:2) | 250 | Seguro (15%) | Leve (23%) | 2,77M | 2,16M | 416k | 1,74M | 2,9 | Iks Chuka 36%, Iks Aucar 31%, Iks Pututu 23% |
 | [Ravenous Lava Lurker](https://tibiamaps.io/map#33949,32164,14:2) | 50 | Seguro (12%) | Leve (29%) | 2,74M | 0 | 498k | -498k | 2,0 | Ravenous Lava Lurker 100%; quase não dropa nada (estatísticas de loot do TibiaWiki); mais lucro um grupo por vez: -274k/h |
 | [Hero Fortress](https://tibiamaps.io/map#33322,31607,10:2) | 50 | Seguro (8%) | Leve (20%) | 2,65M | 1,40M | 402k | 998k | 4,6 | Vicious Squire 24%, Renegade Knight 23%, Vile Grandmaster 18% |
@@ -253,14 +253,14 @@ Melhor XP segura: Asura Mirror (4,67M). Melhor lucro seguro: Iksupan (1,75M).
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (77%) | Pesado (112%) | 4,65M | 2,22M | 688k | 1,53M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Difícil (68%) | Pesado (132%) | 3,86M | 1,30M | 756k | 546k | 3,0 | Sphinx 56%, Crypt Warden 44% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (58%) | Pesado (119%) | 3,72M | 2,25M | 647k | 1,60M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (70%) | Pesado (121%) | 2,96M | 2,02M | 710k | 1,31M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Difícil (67%) | Pesado (88%) | 2,17M | 1,31M | 584k | 727k | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Mortal (101%) | Pesado demais (151%) | 5,61M | 3,33M | 792k | 2,54M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Mortal (103%) | Pesado demais (151%) | 5,61M | 3,33M | 792k | 2,54M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Mortal (119%) | Pesado demais (176%) | 3,76M | 2,16M | 829k | 1,34M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Mortal (90%) | Pesado demais (153%) | 3,64M | 2,03M | 779k | 1,25M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Mortal (93%) | Pesado demais (153%) | 3,64M | 2,03M | 779k | 1,25M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Mortal (103%) | Pesado demais (213%) | 3,14M | 1,79M | 954k | 839k | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Mortal (114%) | Pesado demais (183%) | 3,11M | 2,04M | 868k | 1,17M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Mortal (94%) | Pesado (135%) | 3,00M | 1,85M | 692k | 1,15M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Mortal (96%) | Pesado (121%) | 2,96M | 2,02M | 710k | 1,31M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Mortal (99%) | Pesado (114%) | 2,26M | 1,36M | 640k | 724k | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 
 Sem números aqui: Pumin Seal, Undead Seal.
@@ -285,14 +285,14 @@ Melhor XP segura: Asura Mirror (4,76M). Melhor lucro seguro: Were Lions (2,25M).
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (68%) | Pesado (107%) | 4,85M | 2,31M | 685k | 1,63M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Difícil (60%) | Pesado (128%) | 4,09M | 1,38M | 758k | 619k | 3,0 | Sphinx 56%, Crypt Warden 44% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (51%) | Pesado (114%) | 3,89M | 2,35M | 646k | 1,70M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (80%) | Pesado (147%) | 3,81M | 2,12M | 777k | 1,35M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (62%) | Pesado (116%) | 3,11M | 2,12M | 709k | 1,41M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Difícil (59%) | Pesado (86%) | 2,30M | 1,39M | 588k | 800k | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Mortal (89%) | Pesado (144%) | 5,82M | 3,45M | 788k | 2,67M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Mortal (91%) | Pesado (144%) | 5,82M | 3,45M | 788k | 2,67M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Mortal (105%) | Pesado demais (170%) | 3,96M | 2,28M | 831k | 1,45M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Mortal (83%) | Pesado (147%) | 3,81M | 2,12M | 777k | 1,35M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Mortal (91%) | Pesado demais (205%) | 3,31M | 1,89M | 931k | 958k | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Mortal (101%) | Pesado demais (176%) | 3,25M | 2,13M | 866k | 1,26M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Mortal (84%) | Pesado (130%) | 3,13M | 1,93M | 689k | 1,24M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Mortal (85%) | Pesado (116%) | 3,11M | 2,12M | 709k | 1,41M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Mortal (88%) | Pesado (109%) | 2,37M | 1,43M | 639k | 791k | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 
 Sem números aqui: Pumin Seal, Undead Seal.
@@ -311,18 +311,18 @@ Melhor XP segura: Asura Mirror (5,10M). Melhor lucro seguro: Were Lions (2,40M).
 |---|---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (24%) | Leve (51%) | 5,10M | 2,13M | 499k | 1,63M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Difícil (48%) | Pesado (117%) | 6,31M | 3,12M | 695k | 2,43M | 5,6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (80%) | Pesado (139%) | 6,09M | 3,61M | 785k | 2,82M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (50%) | Pesado (83%) | 5,59M | 3,46M | 604k | 2,85M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Difícil (46%) | Pesado (87%) | 5,33M | 3,24M | 592k | 2,65M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (61%) | Pesado (103%) | 5,07M | 2,42M | 683k | 1,73M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Difícil (51%) | Pesado (102%) | 5,07M | 2,54M | 650k | 1,89M | 5,1 | Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Difícil (54%) | Pesado (124%) | 4,31M | 1,45M | 759k | 694k | 3,0 | Sphinx 56%, Crypt Warden 44% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (46%) | Pesado (110%) | 4,06M | 2,45M | 645k | 1,81M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (71%) | Pesado (141%) | 3,98M | 2,22M | 775k | 1,44M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (74%) | Pesado (141%) | 3,98M | 2,22M | 775k | 1,44M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (75%) | Pesado (125%) | 3,30M | 2,03M | 689k | 1,34M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (55%) | Pesado (113%) | 3,28M | 2,24M | 711k | 1,53M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (76%) | Pesado (113%) | 3,28M | 2,24M | 711k | 1,53M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (79%) | Pesado (106%) | 2,50M | 1,51M | 640k | 866k | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Difícil (53%) | Pesado (82%) | 2,41M | 1,45M | 587k | 867k | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Mortal (82%) | Pesado (139%) | 6,09M | 3,61M | 785k | 2,82M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Mortal (94%) | Pesado demais (164%) | 4,14M | 2,38M | 828k | 1,55M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Mortal (82%) | Pesado demais (198%) | 3,49M | 1,99M | 928k | 1,06M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Mortal (91%) | Pesado demais (170%) | 3,41M | 2,23M | 864k | 1,37M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
@@ -343,17 +343,17 @@ Melhor XP segura: Asura Mirror (5,14M). Melhor lucro seguro: Were Lions (2,49M).
 |---|---|---|---|---|---|---|---|---|---|
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (22%) | Leve (47%) | 5,14M | 2,14M | 496k | 1,65M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Difícil (44%) | Pesado (112%) | 6,52M | 3,23M | 694k | 2,53M | 5,6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (72%) | Pesado (133%) | 6,32M | 3,75M | 782k | 2,96M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (74%) | Pesado (133%) | 6,32M | 3,75M | 782k | 2,96M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (45%) | Pesado (79%) | 5,72M | 3,54M | 600k | 2,94M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Difícil (41%) | Pesado (84%) | 5,57M | 3,39M | 591k | 2,80M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Difícil (46%) | Pesado (99%) | 5,31M | 2,67M | 650k | 2,02M | 5,1 | Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (55%) | Pesado (99%) | 5,28M | 2,51M | 681k | 1,83M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Difícil (49%) | Pesado (117%) | 4,37M | 1,47M | 749k | 723k | 3,0 | Sphinx 56%, Crypt Warden 44% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Difícil (41%) | Pesado (106%) | 4,23M | 2,56M | 644k | 1,91M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (64%) | Pesado (137%) | 4,15M | 2,31M | 774k | 1,54M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (67%) | Pesado (137%) | 4,15M | 2,31M | 774k | 1,54M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (74%) | Pesado demais (192%) | 3,65M | 2,09M | 928k | 1,16M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (68%) | Pesado (121%) | 3,44M | 2,12M | 690k | 1,43M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (50%) | Pesado (108%) | 3,40M | 2,32M | 707k | 1,61M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (69%) | Pesado (108%) | 3,40M | 2,32M | 707k | 1,61M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (71%) | Pesado (102%) | 2,62M | 1,58M | 641k | 937k | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Difícil (47%) | Pesado (80%) | 2,51M | 1,52M | 588k | 929k | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Mortal (85%) | Pesado demais (159%) | 4,34M | 2,50M | 830k | 1,67M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
@@ -373,17 +373,17 @@ Melhor XP segura: Winter Court (6,77M). Melhor lucro seguro: Prison -3 (2,92M).
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (38%) | Pesado (81%) | 5,77M | 3,51M | 589k | 2,92M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (20%) | Leve (46%) | 5,33M | 2,22M | 491k | 1,73M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (37%) | Pesado (103%) | 4,40M | 2,66M | 644k | 2,02M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (66%) | Pesado (128%) | 6,53M | 3,87M | 777k | 3,09M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (67%) | Pesado (128%) | 6,53M | 3,87M | 777k | 3,09M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Difícil (41%) | Pesado (76%) | 5,86M | 3,63M | 597k | 3,03M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (50%) | Pesado (96%) | 5,47M | 2,61M | 679k | 1,93M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Difícil (42%) | Pesado (94%) | 5,44M | 2,73M | 644k | 2,08M | 5,1 | Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Catacombs](https://tibiamaps.io/map#33867,31444,9:2) | 250 | Difícil (44%) | Pesado (115%) | 4,60M | 1,55M | 752k | 799k | 3,0 | Sphinx 56%, Crypt Warden 44% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Difícil (78%) | Pesado demais (154%) | 4,51M | 2,60M | 829k | 1,77M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (59%) | Pesado (132%) | 4,28M | 2,39M | 771k | 1,62M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (61%) | Pesado (132%) | 4,28M | 2,39M | 771k | 1,62M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (67%) | Pesado demais (186%) | 3,82M | 2,18M | 928k | 1,26M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Difícil (75%) | Pesado demais (157%) | 3,66M | 2,40M | 859k | 1,54M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (62%) | Pesado (116%) | 3,55M | 2,18M | 687k | 1,50M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (45%) | Pesado (105%) | 3,54M | 2,42M | 706k | 1,71M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (62%) | Pesado (105%) | 3,54M | 2,42M | 706k | 1,71M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (65%) | Pesado (99%) | 2,72M | 1,64M | 640k | 999k | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Difícil (43%) | Pesado (78%) | 2,64M | 1,59M | 590k | 1,00M | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 
@@ -405,13 +405,13 @@ Melhor XP segura: Winter Court (6,99M). Melhor lucro seguro: Were Hyenas (3,29M)
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (34%) | Pesado (100%) | 4,59M | 2,77M | 644k | 2,13M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (39%) | Leve (75%) | 2,74M | 1,66M | 591k | 1,07M | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (74%) | Pesado demais (155%) | 7,68M | 3,07M | 850k | 2,22M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (60%) | Pesado (124%) | 6,77M | 4,02M | 776k | 3,24M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (62%) | Pesado (124%) | 6,77M | 4,02M | 776k | 3,24M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (46%) | Pesado (92%) | 5,68M | 2,70M | 677k | 2,03M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Difícil (71%) | Pesado (149%) | 4,70M | 2,71M | 829k | 1,88M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (54%) | Pesado (128%) | 4,48M | 2,50M | 772k | 1,73M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (56%) | Pesado (128%) | 4,48M | 2,50M | 772k | 1,73M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (62%) | Pesado demais (180%) | 4,00M | 2,29M | 929k | 1,36M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Difícil (69%) | Pesado demais (152%) | 3,80M | 2,49M | 856k | 1,63M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (41%) | Pesado (102%) | 3,72M | 2,54M | 707k | 1,83M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (57%) | Pesado (102%) | 3,72M | 2,54M | 707k | 1,83M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (57%) | Pesado (113%) | 3,71M | 2,28M | 687k | 1,59M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (60%) | Pesado (96%) | 2,86M | 1,72M | 643k | 1,08M | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 
@@ -431,16 +431,16 @@ Melhor XP segura: Winter Court (7,21M). Melhor lucro seguro: Were Hyenas (3,35M)
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (35%) | Pesado (90%) | 5,85M | 2,93M | 644k | 2,29M | 5,1 | Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (16%) | Leve (43%) | 5,62M | 2,34M | 489k | 1,85M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (32%) | Pesado (98%) | 4,72M | 2,85M | 642k | 2,21M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (38%) | Pesado (100%) | 3,80M | 2,59M | 705k | 1,89M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (37%) | Leve (75%) | 2,85M | 1,72M | 591k | 1,13M | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (69%) | Pesado demais (153%) | 7,93M | 3,17M | 848k | 2,32M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (56%) | Pesado (121%) | 6,92M | 4,11M | 770k | 3,34M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (57%) | Pesado (121%) | 6,92M | 4,11M | 770k | 3,34M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Difícil (43%) | Pesado (91%) | 5,83M | 2,78M | 674k | 2,10M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Difícil (66%) | Pesado (147%) | 4,86M | 2,80M | 830k | 1,97M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (50%) | Pesado (126%) | 4,61M | 2,57M | 771k | 1,80M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (52%) | Pesado (126%) | 4,61M | 2,57M | 771k | 1,80M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (57%) | Pesado demais (178%) | 4,14M | 2,36M | 928k | 1,43M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Difícil (64%) | Pesado (150%) | 3,93M | 2,57M | 857k | 1,72M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (52%) | Pesado (112%) | 3,84M | 2,36M | 688k | 1,67M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (53%) | Pesado (100%) | 3,80M | 2,59M | 705k | 1,89M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (55%) | Pesado (95%) | 2,95M | 1,78M | 643k | 1,14M | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 
 Sem números aqui: Pumin Seal, Undead Seal.
@@ -460,14 +460,14 @@ Melhor XP segura: Winter Court (7,37M). Melhor lucro seguro: Were Hyenas (3,35M)
 | [Nimmersatt's Dragons](https://tibiamaps.io/map#33213,31068,14:2) | 400 | Seguro (33%) | Pesado (86%) | 6,00M | 3,01M | 639k | 2,37M | 5,1 | Dragolisk 40%, Wardragon 35%, Mega Dragon 25% |
 | [Asura Mirror](https://tibiamaps.io/map#32953,32685,7:2) | 250 | Seguro (15%) | Leve (41%) | 5,76M | 2,40M | 489k | 1,91M | 4,3 | Dawnfire Asura 40%, Midnight Asura 31%, Hellspawn 28% |
 | [Plague Seal](https://tibiamaps.io/map#33226,31446,13:2) | 400 | Seguro (29%) | Pesado (95%) | 4,87M | 2,94M | 641k | 2,30M | 4,7 | Grimeleech 45%, Plaguesmith 41%, Hellflayer 14% |
-| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Seguro (35%) | Pesado (97%) | 3,95M | 2,70M | 704k | 1,99M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Energy Library](https://tibiamaps.io/map#32446,32772,12:2) | 400 | Seguro (34%) | Leve (72%) | 2,94M | 1,77M | 590k | 1,18M | 2,5 | Energetic Book 39%, Knowledge Elemental 23%, Brain Squid 22% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (64%) | Pesado (148%) | 8,20M | 3,28M | 847k | 2,43M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (52%) | Pesado (118%) | 7,17M | 4,26M | 770k | 3,48M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (53%) | Pesado (118%) | 7,17M | 4,26M | 770k | 3,48M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Fire Library](https://tibiamaps.io/map#32675,32713,12:2) | 400 | Difícil (62%) | Pesado (142%) | 5,01M | 2,88M | 827k | 2,06M | 3,1 | Rage Squid 41%, Burning Book 38%, Guardian of Tales 14% |
-| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (46%) | Pesado (122%) | 4,77M | 2,66M | 769k | 1,89M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
+| [Ingol -3](https://tibiamaps.io/map#33757,32543,10:2) | 400 | Difícil (48%) | Pesado (122%) | 4,77M | 2,66M | 769k | 1,89M | 3,5 | Boar Man 31%, Carnivostrich 27%, Liodile 26% |
 | [Jugger Seal](https://tibiamaps.io/map#33399,32451,13:2) | 400 | Difícil (53%) | Pesado demais (171%) | 4,27M | 2,44M | 924k | 1,51M | 3,8 | Vexclaw 40%, Juggernaut 35%, Hellflayer 25% |
 | [Ingol -2](https://tibiamaps.io/map#33757,32543,7:2) | 400 | Difícil (59%) | Pesado (145%) | 4,04M | 2,65M | 853k | 1,79M | 3,6 | Rhindeer 35%, Crape Man 33%, Harpy 23% |
+| [Falcon Bastion](https://tibiamaps.io/map#33362,31343,7:2) | 400 | Difícil (49%) | Pesado (97%) | 3,95M | 2,70M | 704k | 1,99M | 3,4 | Falcon Knight 49%, Falcon Paladin 43%, Sandcrawler 7% |
 | [Infernal Seal](https://tibiamaps.io/map#33650,32680,14:2) | 400 | Difícil (49%) | Pesado (107%) | 3,91M | 2,41M | 681k | 1,73M | 3,5 | Vexclaw 44%, Hellfire Fighter 25%, Hellhound 13% |
 | [Ice Library](https://tibiamaps.io/map#32549,32596,14:2) | 400 | Difícil (51%) | Pesado (92%) | 3,07M | 1,85M | 643k | 1,21M | 2,3 | Icecold Book 45%, Squid Warden 28%, Animated Feather 27% |
 
@@ -485,11 +485,11 @@ Melhor XP segura: Winter Court (7,58M). Melhor lucro seguro: Prison -3 (3,39M).
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (27%) | Leve (72%) | 6,53M | 3,97M | 582k | 3,39M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Were Hyenas](https://tibiamaps.io/map#33156,32524,11:2) | 50 | Seguro (30%) | Leve (65%) | 6,40M | 3,96M | 575k | 3,38M | 5,6 | Werehyaena 72%, Werehyaena Shaman 28% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (60%) | Pesado (142%) | 8,37M | 3,34M | 837k | 2,51M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (48%) | Pesado (114%) | 7,41M | 4,39M | 768k | 3,63M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (50%) | Pesado (114%) | 7,41M | 4,39M | 768k | 3,63M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Gnomprona Monster Graveyard](https://tibiamaps.io/map#33602,32821,14:2) | 800 | Mortal (105%) | Pesado demais (275%) | 7,87M | 4,81M | 1,55M | 3,26M | 6,8 | **mais de uma potion por segundo: não dá para caçar assim**; Sulphur Spouter 31%, Undertaker 23%, Sulphider 16% |
 | [Gnomprona Sparkling Pools](https://tibiamaps.io/map#33556,32961,14:2) | 800 | Mortal (101%) | Pesado demais (327%) | 6,60M | 3,85M | 1,85M | 2,00M | 6,1 | **mais de uma potion por segundo: não dá para caçar assim**; Gore Horn 28%, Hulking Prehemoth 28%, Gorerilla 22% |
 | [Rotten Blood - Putrefactory](https://tibiamaps.io/map#34100,31688,14:2) | 800 | Mortal (207%) | Pesado demais (571%) | 6,50M | 3,47M | 3,52M | -57k | 3,9 | **mais de uma potion por segundo: não dá para caçar assim**; Sopping Carcass 35%, Oozing Carcass 30%, Meandering Mushroom 28%; mais lucro com puxadas de até 2: 20k/h |
-| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (172%) | Pesado demais (388%) | 5,90M | 3,99M | 2,26M | 1,73M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
+| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (175%) | Pesado demais (388%) | 5,90M | 3,99M | 2,26M | 1,73M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
 | [Gnomprona Crystal Enigma](https://tibiamaps.io/map#33732,32887,14:2) | 800 | Mortal (133%) | Pesado demais (349%) | 5,73M | 3,64M | 2,05M | 1,58M | 6,5 | **mais de uma potion por segundo: não dá para caçar assim**; Noxious Ripptor 26%, Mercurial Menace 24%, Mantosaurus 23% |
 | [Rotten Blood - Darklight Core](https://tibiamaps.io/map#34118,31880,14:2) | 800 | Mortal (161%) | Pesado demais (437%) | 5,10M | 2,59M | 2,59M | -6k | 3,6 | **mais de uma potion por segundo: não dá para caçar assim**; Walking Pillar 34%, Darklight Striker 28%, Darklight Matter 25%; mais lucro com puxadas de até 2: 110k/h |
 | [Rotten Wasteland](https://tibiamaps.io/map#33975,31044,11:2) | 800 | Mortal (191%) | Pesado demais (485%) | 5,06M | 4,02M | 2,90M | 1,12M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Mould Phantom 42%, Rotten Golem 37%, Branchy Crawler 21% |
@@ -511,11 +511,11 @@ Melhor XP segura: Winter Court (7,86M). Melhor lucro seguro: Prison -3 (3,48M).
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (25%) | Leve (69%) | 6,66M | 4,06M | 578k | 3,48M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (34%) | Pesado (83%) | 6,44M | 3,07M | 671k | 2,40M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (56%) | Pesado (138%) | 8,70M | 3,48M | 838k | 2,64M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (45%) | Pesado (109%) | 7,58M | 4,50M | 762k | 3,73M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (46%) | Pesado (109%) | 7,58M | 4,50M | 762k | 3,73M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Gnomprona Monster Graveyard](https://tibiamaps.io/map#33602,32821,14:2) | 800 | Mortal (99%) | Pesado demais (266%) | 8,09M | 4,94M | 1,52M | 3,43M | 6,8 | **mais de uma potion por segundo: não dá para caçar assim**; Sulphur Spouter 31%, Undertaker 23%, Sulphider 16% |
 | [Gnomprona Sparkling Pools](https://tibiamaps.io/map#33556,32961,14:2) | 800 | Mortal (95%) | Pesado demais (317%) | 6,82M | 3,97M | 1,82M | 2,15M | 6,1 | **mais de uma potion por segundo: não dá para caçar assim**; Gore Horn 28%, Hulking Prehemoth 28%, Gorerilla 22% |
 | [Rotten Blood - Putrefactory](https://tibiamaps.io/map#34100,31688,14:2) | 800 | Mortal (194%) | Pesado demais (553%) | 6,71M | 3,58M | 3,48M | 96k | 3,9 | **mais de uma potion por segundo: não dá para caçar assim**; Sopping Carcass 35%, Oozing Carcass 30%, Meandering Mushroom 28%; mais lucro com puxadas de até 2: 132k/h |
-| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (161%) | Pesado demais (378%) | 6,12M | 4,14M | 2,24M | 1,90M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
+| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (164%) | Pesado demais (378%) | 6,12M | 4,14M | 2,24M | 1,90M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
 | [Gnomprona Crystal Enigma](https://tibiamaps.io/map#33732,32887,14:2) | 800 | Mortal (125%) | Pesado demais (338%) | 5,90M | 3,75M | 2,03M | 1,72M | 6,5 | **mais de uma potion por segundo: não dá para caçar assim**; Noxious Ripptor 26%, Mercurial Menace 24%, Mantosaurus 23% |
 | [Rotten Blood - Darklight Core](https://tibiamaps.io/map#34118,31880,14:2) | 800 | Mortal (151%) | Pesado demais (425%) | 5,29M | 2,68M | 2,57M | 111k | 3,6 | **mais de uma potion por segundo: não dá para caçar assim**; Walking Pillar 34%, Darklight Striker 28%, Darklight Matter 25%; mais lucro com puxadas de até 2: 204k/h |
 | [Rotten Wasteland](https://tibiamaps.io/map#33975,31044,11:2) | 800 | Mortal (180%) | Pesado demais (471%) | 5,23M | 4,16M | 2,87M | 1,28M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Mould Phantom 42%, Rotten Golem 37%, Branchy Crawler 21% |
@@ -537,11 +537,11 @@ Melhor XP segura: Winter Court (8,16M). Melhor lucro seguro: Prison -3 (3,55M).
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (24%) | Leve (68%) | 6,78M | 4,12M | 582k | 3,54M | 4,9 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (32%) | Pesado (80%) | 6,59M | 3,14M | 667k | 2,47M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (52%) | Pesado (133%) | 8,84M | 3,53M | 831k | 2,70M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (42%) | Pesado (106%) | 7,76M | 4,61M | 759k | 3,85M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (44%) | Pesado (106%) | 7,76M | 4,61M | 759k | 3,85M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Gnomprona Monster Graveyard](https://tibiamaps.io/map#33602,32821,14:2) | 800 | Mortal (93%) | Pesado demais (258%) | 8,32M | 5,09M | 1,51M | 3,58M | 6,8 | **mais de uma potion por segundo: não dá para caçar assim**; Sulphur Spouter 31%, Undertaker 23%, Sulphider 16% |
 | [Gnomprona Sparkling Pools](https://tibiamaps.io/map#33556,32961,14:2) | 800 | Mortal (89%) | Pesado demais (311%) | 7,10M | 4,14M | 1,83M | 2,31M | 6,1 | **mais de uma potion por segundo: não dá para caçar assim**; Gore Horn 28%, Hulking Prehemoth 28%, Gorerilla 22% |
 | [Rotten Blood - Putrefactory](https://tibiamaps.io/map#34100,31688,14:2) | 800 | Mortal (183%) | Pesado demais (540%) | 6,96M | 3,71M | 3,48M | 233k | 3,9 | **mais de uma potion por segundo: não dá para caçar assim**; Sopping Carcass 35%, Oozing Carcass 30%, Meandering Mushroom 28% |
-| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (152%) | Pesado demais (367%) | 6,32M | 4,28M | 2,23M | 2,05M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
+| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (155%) | Pesado demais (367%) | 6,32M | 4,28M | 2,23M | 2,05M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
 | [Gnomprona Crystal Enigma](https://tibiamaps.io/map#33732,32887,14:2) | 800 | Mortal (118%) | Pesado demais (328%) | 6,07M | 3,86M | 2,01M | 1,84M | 6,5 | **mais de uma potion por segundo: não dá para caçar assim**; Noxious Ripptor 26%, Mercurial Menace 24%, Mantosaurus 23% |
 | [Rotten Blood - Darklight Core](https://tibiamaps.io/map#34118,31880,14:2) | 800 | Mortal (143%) | Pesado demais (411%) | 5,44M | 2,76M | 2,54M | 216k | 3,6 | **mais de uma potion por segundo: não dá para caçar assim**; Walking Pillar 34%, Darklight Striker 28%, Darklight Matter 25%; mais lucro com puxadas de até 2: 288k/h |
 | [Rotten Wasteland](https://tibiamaps.io/map#33975,31044,11:2) | 800 | Mortal (170%) | Pesado demais (459%) | 5,41M | 4,30M | 2,86M | 1,44M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Mould Phantom 42%, Rotten Golem 37%, Branchy Crawler 21% |
@@ -555,19 +555,19 @@ Sem números aqui: Crypt PT, Crypt Solo.
 
 **Gear:** Falcon Bow, Falcon Coif, Falcon Greaves, Depth Lorica ou Gnome Armor, Winged Boots, Foxtail Amulet, guardian gems, com tiers da Forge (cada tier soma onslaught, ruse ou momentum). **Rotação, imbuements:** igual ao 600–800.
 
-Melhor XP segura: Winter Court (8,36M). Melhor lucro seguro: True Asura (3,99M).
+Melhor XP segura: Winter Court (8,36M). Melhor lucro seguro: Prison -3 (3,66M).
 
 | Instância | A partir do level | Perigo | Contínuo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (24%) | Pesado (89%) | 8,36M | 4,14M | 679k | 3,46M | 5,6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (40%) | Pesado (105%) | 8,01M | 4,75M | 759k | 3,99M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (22%) | Leve (65%) | 6,95M | 4,23M | 573k | 3,66M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (30%) | Pesado (79%) | 6,79M | 3,24M | 668k | 2,57M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (50%) | Pesado (130%) | 9,01M | 3,60M | 827k | 2,77M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Difícil (41%) | Pesado (105%) | 8,01M | 4,75M | 759k | 3,99M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Gnomprona Monster Graveyard](https://tibiamaps.io/map#33602,32821,14:2) | 800 | Mortal (88%) | Pesado demais (255%) | 8,58M | 5,24M | 1,50M | 3,74M | 6,8 | **mais de uma potion por segundo: não dá para caçar assim**; Sulphur Spouter 31%, Undertaker 23%, Sulphider 16% |
 | [Gnomprona Sparkling Pools](https://tibiamaps.io/map#33556,32961,14:2) | 800 | Mortal (84%) | Pesado demais (307%) | 7,29M | 4,25M | 1,81M | 2,44M | 6,1 | **mais de uma potion por segundo: não dá para caçar assim**; Gore Horn 28%, Hulking Prehemoth 28%, Gorerilla 22% |
 | [Rotten Blood - Putrefactory](https://tibiamaps.io/map#34100,31688,14:2) | 800 | Mortal (174%) | Pesado demais (534%) | 7,17M | 3,82M | 3,46M | 357k | 3,9 | **mais de uma potion por segundo: não dá para caçar assim**; Sopping Carcass 35%, Oozing Carcass 30%, Meandering Mushroom 28% |
-| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (144%) | Pesado demais (364%) | 6,52M | 4,41M | 2,22M | 2,19M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
+| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (147%) | Pesado demais (364%) | 6,52M | 4,41M | 2,22M | 2,19M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
 | [Gnomprona Crystal Enigma](https://tibiamaps.io/map#33732,32887,14:2) | 800 | Mortal (112%) | Pesado demais (324%) | 6,25M | 3,97M | 2,00M | 1,97M | 6,5 | **mais de uma potion por segundo: não dá para caçar assim**; Noxious Ripptor 26%, Mercurial Menace 24%, Mantosaurus 23% |
 | [Rotten Blood - Darklight Core](https://tibiamaps.io/map#34118,31880,14:2) | 800 | Mortal (135%) | Pesado demais (407%) | 5,62M | 2,85M | 2,54M | 313k | 3,6 | **mais de uma potion por segundo: não dá para caçar assim**; Walking Pillar 34%, Darklight Striker 28%, Darklight Matter 25%; mais lucro com puxadas de até 2: 366k/h |
 | [Rotten Wasteland](https://tibiamaps.io/map#33975,31044,11:2) | 800 | Mortal (161%) | Pesado demais (452%) | 5,56M | 4,42M | 2,84M | 1,58M | 4,4 | **mais de uma potion por segundo: não dá para caçar assim**; Mould Phantom 42%, Rotten Golem 37%, Branchy Crawler 21% |
@@ -586,14 +586,14 @@ Melhor XP segura: Winter Court (8,48M). Melhor lucro seguro: True Asura (4,10M).
 | Instância | A partir do level | Perigo | Contínuo | Raw XP/h | Loot/h | Supplies/h | Lucro/h | Box | Notas |
 |---|---|---|---|---|---|---|---|---|---|
 | [Winter Court](https://tibiamaps.io/map#33698,32127,7:2) | 250 | Seguro (22%) | Pesado (85%) | 8,48M | 4,20M | 673k | 3,53M | 5,6 | Crazed Winter Vanguard 44%, Crazed Winter Rearguard 39%, Thanatursus 10% |
-| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (38%) | Pesado (101%) | 8,19M | 4,86M | 754k | 4,10M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
+| [True Asura](https://tibiamaps.io/map#32812,32755,9:2) | 400 | Seguro (39%) | Pesado (101%) | 8,19M | 4,86M | 754k | 4,10M | 4,8 | True Midnight Asura 29%, Hellspawn 24%, True Dawnfire Asura 23% |
 | [Prison -3](https://tibiamaps.io/map#33575,32418,10:2) | 250 | Seguro (21%) | Leve (63%) | 7,20M | 4,38M | 572k | 3,81M | 4,6 | Demon Outcast 49%, Dark Torturer 24%, Energy Elemental 15% |
 | [Cobra Bastion](https://tibiamaps.io/map#33301,32647,7:2) | 400 | Seguro (29%) | Pesado (76%) | 6,96M | 3,32M | 665k | 2,65M | 4,4 | Cobra Assassin 43%, Cobra Scout 38%, Cobra Vizier 19% |
 | [Nagas](https://tibiamaps.io/map#33623,32764,8:2) | 250 | Difícil (47%) | Pesado (125%) | 9,20M | 3,68M | 819k | 2,86M | 6,2 | Naga Warrior 45%, Makara 33%, Naga Archer 22% |
 | [Gnomprona Sparkling Pools](https://tibiamaps.io/map#33556,32961,14:2) | 800 | Difícil (80%) | Pesado demais (299%) | 7,52M | 4,38M | 1,79M | 2,59M | 6,1 | **mais de uma potion por segundo: não dá para caçar assim**; Gore Horn 28%, Hulking Prehemoth 28%, Gorerilla 22% |
 | [Gnomprona Monster Graveyard](https://tibiamaps.io/map#33602,32821,14:2) | 800 | Mortal (84%) | Pesado demais (247%) | 8,78M | 5,37M | 1,46M | 3,90M | 6,8 | **mais de uma potion por segundo: não dá para caçar assim**; Sulphur Spouter 31%, Undertaker 23%, Sulphider 16% |
 | [Rotten Blood - Putrefactory](https://tibiamaps.io/map#34100,31688,14:2) | 800 | Mortal (165%) | Pesado demais (517%) | 7,37M | 3,93M | 3,42M | 506k | 3,9 | **mais de uma potion por segundo: não dá para caçar assim**; Sopping Carcass 35%, Oozing Carcass 30%, Meandering Mushroom 28% |
-| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (137%) | Pesado demais (353%) | 6,73M | 4,55M | 2,20M | 2,35M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
+| [Ebb and Flow](https://tibiamaps.io/map#33894,31020,8:2) | 800 | Mortal (139%) | Pesado demais (353%) | 6,73M | 4,55M | 2,20M | 2,35M | 4,9 | **mais de uma potion por segundo: não dá para caçar assim**; Turbulent Elemental 38%, Bony Sea Devil 30%, Capricious Phantom 27% |
 | [Gnomprona Crystal Enigma](https://tibiamaps.io/map#33732,32887,14:2) | 800 | Mortal (106%) | Pesado demais (315%) | 6,44M | 4,09M | 1,98M | 2,11M | 6,5 | **mais de uma potion por segundo: não dá para caçar assim**; Noxious Ripptor 26%, Mercurial Menace 24%, Mantosaurus 23% |
 | [Rotten Blood - Darklight Core](https://tibiamaps.io/map#34118,31880,14:2) | 800 | Mortal (128%) | Pesado demais (396%) | 5,81M | 2,94M | 2,51M | 430k | 3,6 | **mais de uma potion por segundo: não dá para caçar assim**; Walking Pillar 34%, Darklight Striker 28%, Darklight Matter 25%; mais lucro com puxadas de até 2: 459k/h |
 | [Rotten Blood - Gloom Pillars](https://tibiamaps.io/map#33810,31824,14:2) | 800 | Mortal (143%) | Pesado demais (438%) | 5,75M | 3,63M | 2,83M | 801k | 3,5 | **mais de uma potion por segundo: não dá para caçar assim**; Darklight Construct 33%, Darklight Emitter 31%, Wandering Pillar 23% |

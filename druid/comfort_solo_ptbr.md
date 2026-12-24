@@ -63,8 +63,8 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (a partir do 40) | Ankrahmun 351 / ~1.5 min | 0 | 2 | 0% | 67k–147k | 36k–75k |
 | [Replica Dungeon](https://tibiamaps.io/map#32786,32818,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Portal: depois da primeira parte (5 tomos), entregue 50 Marsh Stalker Feathers ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Energy Portal in the Halls of Hope | 0 | 0 | 1% | 57k–107k | 7k–13k |
-| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) (a partir do 30) | Ankrahmun 351 / ~1.5 min | 0 | 2 | 1% | 57k–147k | 28k–75k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (a partir do 40) | Carlin 173 / ~45 s | 0 | 2 | 1% | 51k–81k | 98k–151k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 46k–60k | 54k–70k |
 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal in Emiliana's house | 0 | 1 | 2% | 42k–52k | 31k–39k |
@@ -76,7 +76,7 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) (a partir do 40) | Edron 129 / ~30 s | 0 | 2 | 3% | 50k | 121k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) (a partir do 40) | Carlin 173 / ~45 s | 0 | 2 | 1% | 51k–81k | 98k–151k |
 | [Aragonia (Targuna)](https://tibiamaps.io/map#33513,32720,7:2) | Targuna, then Sterling's sea turtle (free) | 0 | 1 | 2% | 46k–60k | 54k–70k |
-| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 0 | 1% | 35k–43k | 46k–56k |
+| [Hidden Lizard Temple (Targuna)](https://tibiamaps.io/map#31936,31863,7:2) | Targuna depot, on the island | 0 | 1 | 1% | 35k–43k | 46k–56k |
 | [Crimson Court (Targuna)](https://tibiamaps.io/map#31962,31898,5:2) | [Targuna Quest](https://tibia.fandom.com/wiki/Targuna_Quest) (missão Burning Heat, a partir do level 12). Targuna, portal in Emiliana's house | 0 | 1 | 2% | 42k–52k | 31k–39k |
 
 ## Level 50–120
@@ -115,7 +115,7 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
 | [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) (a partir do 100) | Liberty Bay 143 / ~35 s | 0 | 2 | 0% | 152k–168k | 313k–346k |
-| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (a partir do 70) | Edron 269 / ~1.1 min | 0 | 2 | 1% | 107k–122k | 209k–237k |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) (a partir do 100) | Edron 269 / ~1.1 min | 0 | 2 | 0% | 112k–122k | 219k–237k |
 | [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold). Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | 0 | 2 | 1% | 90k–123k | 167k–234k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | Carlin 173 / ~45 s | 0 | 2 | 1% | 81k–107k | 151k–199k |
 | [Edron Wyvern Hill](https://tibiamaps.io/map#33221,31769,7:2) | Edron 129 / ~30 s | 0 | 2 | 2% | 50k–54k | 121k–99k |
@@ -143,21 +143,21 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
-| [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (ela abre o portal para a hunt). Darashia 172 / ~45 s | 1 | 2 | 1% | 292k–340k | 96k–120k |
+| [Lion's Rock (Darashia)](https://tibiamaps.io/map#33138,32358,7:2) (a partir do 150) | [Lion's Rock Quest](https://tibia.fandom.com/wiki/Lion's_Rock_Quest) (ela abre o portal para a hunt). Darashia 172 / ~45 s | 1 | 2 | 1% | 295k–340k | 99k–120k |
 | [Yakchal Crypt](https://tibiamaps.io/map#32205,31002,14:2) (a partir do 150) | [Barbarian Test Quest](https://tibia.fandom.com/wiki/Barbarian_Test_Quest) (exigida antes da Ice Islands Quest); [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) (até a missão 9 (Formorgar Mines 1)). Svargrond, on foot over the ice, then down into the Formorgar Mines | 2 | 2 | 7% | 291k | -33k a -4k |
-| [Ramoa](https://tibiamaps.io/map#31931,32567,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte de Ramoa: level 35, depois da parte do vulcão de Goroma (Spellbook of Dragha e três corpos frescos)). Liberty Bay 85 / ~21 s, Jack Fate's boat to Goroma, then the teleport to Ramoa | 1 | 2 | 3% | 268k–294k | 102k–117k |
 | [Corym Mines (Venore)](https://tibiamaps.io/map#33055,32012,11:2) | [Hidden Threats Quest](https://tibia.fandom.com/wiki/Hidden_Threats_Quest) (iniciada: fale com o Corym Ratter e o Corym Servant). Venore 98 / ~25 s | 0 | 2 | 1% | 251k–255k | 128k–126k |
-| [Dragonblaze Peaks (surface)](https://tibiamaps.io/map#33228,31305,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (iniciada: peça uma mission ao Ongulf, o que abre as portas dos elevadores). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | 1 | 2 | 2% | 249k–283k | 92k–113k |
+| [Stone Tomb (-4 to -5)](https://tibiamaps.io/map#33282,32743,11:2) | Ankrahmun 250 / ~1.0 min | 0 | 3 | 1% | 233k–262k | 116k–133k |
+| [Forbidden Temple (Ankrahmun, -1 to -2)](https://tibiamaps.io/map#33315,32675,8:2) | Ankrahmun 351 / ~1.5 min | 0 | 1 | 0% | 192k–214k | 102k–115k |
 
 **Melhores para lucro**
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
-| [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 1 | 0% | 168k–189k | 346k–388k |
-| [Helheim](https://tibiamaps.io/map#32478,31179,7:2) | [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | 0 | 2 | 1% | 222k–254k | 250k–292k |
-| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | Edron 269 / ~1.1 min | 0 | 1 | 0% | 122k–133k | 237k–260k |
+| [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 2 | 0% | 168k–189k | 346k–388k |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | Edron 269 / ~1.1 min | 0 | 2 | 0% | 122k–133k | 237k–260k |
 | [Meriana Gargoyle Cave](https://tibiamaps.io/map#32389,32604,7:2) | [The Shattered Isles Quest](https://tibia.fandom.com/wiki/The_Shattered_Isles_Quest) (parte Access to Meriana, sem level mínimo: tarefas, um Rake, um Love Poem e uns 1.000 gold). Liberty Bay 9 / ~2 s, Captain Waverider's boat to Meriana (say "Peg Leg"), then 48 / ~12 s | 0 | 0 | 0% | 123k–136k | 234k–257k |
 | [Forest Fury Camp (Carlin)](https://tibiamaps.io/map#32444,31718,7:2) | Carlin 173 / ~45 s | 0 | 1 | 0% | 107k–129k | 199k–250k |
+| [Tarpit Tomb (-6 to -8)](https://tibiamaps.io/map#33233,32705,13:2) | Ankrahmun 241 / ~1.0 min | 0 | 2 | 1% | 141k–159k | 184k–206k |
 
 ## Level 200–300
 
@@ -184,8 +184,8 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) (a partir do 250) | Edron 589 / ~2.5 min | 1 | 2 | 4% | 946k–950k | 392k–395k |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) (a partir do 250) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 2 | 6% | 776k–793k | 456k–473k |
 | [Old Masonry (-1 to -2)](https://tibiamaps.io/map#32805,31657,8:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Death Portal: depois da primeira parte (5 tomos), entregue 50 Pelvis Bones ao Albinius; sem level mínimo). Thais 193 / ~48 s, then the Death Portal in the Halls of Hope | 1 | 2 | 3% | 705k–730k | 204k–217k |
-| [Muggy Plains (Zao)](https://tibiamaps.io/map#33270,31165,7:2) | [The New Frontier Quest](https://tibia.fandom.com/wiki/The_New_Frontier_Quest) (iniciada: peça uma mission ao Ongulf, o que abre as portas dos elevadores). Edron, then 3–4+ min: boat to Cormaya, steamboat to Farmine, the elevator and several exani hur ledges | 1 | 2 | 3% | 633k–642k | 203k–211k |
 | [Old Fortress, Bonebeasts (Edron)](https://tibiamaps.io/map#33224,31652,8:2) | Edron 335 / ~1.4 min | 1 | 2 | 2% | 611k | 164k–166k |
+| [Horestis Tomb (Ankrahmun, -4 to -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 0 | 2 | 2% | 476k–478k | 468k–473k |
 
 **Melhores para lucro**
 
@@ -195,7 +195,7 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) (a partir do 250) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 2 | 6% | 776k–793k | 456k–473k |
 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) (a partir do 250) | Edron 589 / ~2.5 min | 1 | 2 | 4% | 946k–950k | 392k–395k |
 | [Cult Cave (Liberty Bay, -3 to -4)](https://tibiamaps.io/map#32359,32721,10:2) | Liberty Bay 143 / ~35 s | 0 | 1 | 0% | 189k | 388k–389k |
-| [Helheim](https://tibiamaps.io/map#32478,31179,7:2) | [The Ice Islands Quest](https://tibia.fandom.com/wiki/The_Ice_Islands_Quest) | 0 | 1 | 1% | 254k–255k | 292k–294k |
+| [Forgotten Tomb (Edron)](https://tibiamaps.io/map#33313,31718,7:2) | Edron 269 / ~1.1 min | 0 | 1 | 0% | 133k | 260k |
 
 ## Level 300–400
 
@@ -215,11 +215,11 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
+| [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) (a partir do 350) | Carlin 77 / ~19 s | 1 | 2 | 6% | 1,0M–1,1M | 239k–247k |
 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) (a partir do 350) | Gray Beach 140 / ~35 s | 0 | 2 | 7% | 981k–991k | 629k–639k |
-| [Forbidden Temple (Carlin)](https://tibiamaps.io/map#32404,31790,7:2) | Carlin 77 / ~19 s | 1 | 2 | 6% | 971k–1,1M | 223k–247k |
-| [Exotic Cave](https://tibiamaps.io/map#33919,31470,7:2) (a partir do 350) | [A Pirate's Tail Quest](https://tibia.fandom.com/wiki/A_Pirate's_Tail_Quest) (1.500 de reputação com o Eustacio nos Pirat Raids). Issavi ~10 / ~5 s (+ shell) | 1 | 2 | 7% | 960k | 271k–273k |
 | [Old Fortress, Heroes (Edron)](https://tibiamaps.io/map#33300,31560,9:2) | Edron 589 / ~2.5 min | 0 | 2 | 4% | 950k–1,0M | 395k–441k |
 | [Fenrock Dragon Lair](https://tibiamaps.io/map#32600,31394,15:2) | [The Hidden City of Beregar Quest](https://tibia.fandom.com/wiki/The_Hidden_City_of_Beregar_Quest) (iniciada). Yalahar 192 / ~48 s, Maris's boat to Fenrock | 2 | 2 | 5% | 880k | 95k–100k |
+| [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 2 | 6% | 793k–896k | 473k–545k |
 
 **Melhores para lucro**
 
@@ -259,11 +259,11 @@ Cada hunt ganha duas notas, de 0 (a mais tranquila) pra cima:
 
 | Hunt | Acesso | Preparo | Atenção | Contínuo | Raw XP/h | Lucro/h |
 |---|---|---|---|---|---|---|
-| [Deeplings Library (Fiehonja)](https://tibiamaps.io/map#33457,31196,13:2) (a partir do 500) | [Liquid Black Quest](https://tibia.fandom.com/wiki/Liquid_Black_Quest). Gray Beach 82 / ~20 s (Fiehonja entrance) | 0 | 2 | 6% | 1,2M | 809k–822k |
 | [The Hive (Gray Beach)](https://tibiamaps.io/map#33519,31258,7:2) | Gray Beach 140 / ~35 s | 0 | 2 | 7% | 991k–1,0M | 639k–684k |
 | [Oramond Minotaur Camp](https://tibiamaps.io/map#33701,31929,7:2) (a partir do 500) | Rathleton, then eastern Oramond | 1 | 2 | 9% | 1,3M | 554k–572k |
 | [Astral Shaper Dungeon](https://tibiamaps.io/map#32780,32685,14:2) | Thais 193 / ~48 s, then the Holy Portal in the Halls of Hope | 1 | 1 | 6% | 896k–929k | 545k–575k |
 | [Horestis Tomb (Ankrahmun, -4 to -5)](https://tibiamaps.io/map#33062,32731,11:2) | Ankrahmun 170 / ~40 s | 0 | 1 | 2% | 520k–525k | 514k–524k |
+| [Astral Shaper Ruins](https://tibiamaps.io/map#32905,32847,13:2) | [Forgotten Knowledge Quest](https://tibia.fandom.com/wiki/Forgotten_Knowledge_Quest) (Energy Gate nos Halls of Hope) | 1 | 2 | 6% | 894k–936k | 512k–547k |
 
 ## Level 600–800
 
